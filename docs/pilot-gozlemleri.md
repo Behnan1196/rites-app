@@ -711,3 +711,8 @@ Sonuç: `dil-ogrenimi.md`; → kararlar.md (Dil öğrenimi modülü). Deneme sü
 Ne dedi: "Kartı açınca kelimeyi hemen okuyor ama başını kaçırıyor, yeniden dinleyince tam söylüyor. Kartı okuyor ve biliyorsam, göster demeden de biliyorum diyebilsem iyi olur. Örnek cümleyi okuttuğumda genelde tam okuyor, bazen başını kaçırıyor. Bu paketlerin aslında telefonda olması şart değil, supabaseden de okuyabilir, hatta sen supabase tablosuna erişebilsen iyi olurdu." Seçimler: paketler Supabase'de, uygulama indirir; Supabase bağlayıcısını bağlayacak; ilerlemesi de Supabase'e gitsin (yalnız kendisininki). Ayrıca Apple'ın ITMS-90725 uyarısı (Nisan 2027'den sonra iOS 27 SDK).
 Nerede: Rusça › çalışma; Supabase
 Sonuç: → kararlar.md (Dil: sunucuda paketler ve ilerleme). Ses: önceki okumayı durdurmakla yenisini başlatmak çakışıyordu, kart açılınca da hemen okunuyordu; düzeltildi.
+
+### P-140 · 8 Aralık 2026 · Behnan
+Ne dedi: "Tamam, supabase'i de bağladım"
+Nerede: Supabase (dil tabloları)
+Sonuç: Tablolar kurulmuştu; ilerleme sunucuya gelmiş (30 kelime, 12'si çalışılmış). İlk paket "Temel 1" (100 kelime) `dil_paket`e yazıldı; kaynak `sunucu/dil-paketleri/`.

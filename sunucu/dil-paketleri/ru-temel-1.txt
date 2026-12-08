@@ -1,0 +1,100 @@
+мы | biz | zamir | | Мы до́ма. | Biz evdeyiz.
+вы | siz | zamir | | Вы из Ту́рции? | Türkiye'den misiniz? | resmî "siz" de
+они́ | onlar | zamir | | Они́ мои́ друзья́. | Onlar benim arkadaşlarım.
+оно́ | o (nötr) | zamir | | Где молоко́? — Оно́ там. | Süt nerede? — Orada.
+мой | benim | zamir | | Э́то мой дом. | Bu benim evim. | моя́ (d), моё (n), мои́ (çoğul)
+твой | senin | zamir | | Э́то твой телефо́н? | Bu senin telefonun mu? | твоя́ (d), твоё (n), твои́ (çoğul)
+наш | bizim | zamir | | Наш го́род краси́вый. | Şehrimiz güzel. | на́ша (d), на́ше (n), на́ши (çoğul)
+э́то | bu, şu | zamir | | Э́то мой брат. | Bu benim kardeşim. | "Bu …dır" demek için
+что | ne; ki | zamir | | Что э́то? | Bu ne? | okunuşu: "şto"
+кто | kim | zamir | | Кто э́то? | Bu kim?
+как | nasıl | zarf | | Как дела́? | Nasılsın? (İşler nasıl?)
+когда́ | ne zaman | zarf | | Когда́ ты рабо́таешь? | Ne zaman çalışıyorsun?
+почему́ | neden | zarf | | Почему́ ты не спишь? | Neden uyumuyorsun?
+ско́лько | ne kadar, kaç | zarf | | Ско́лько э́то сто́ит? | Bu ne kadar?
+куда́ | nereye | zarf | | Куда́ ты идёшь? | Nereye gidiyorsun?
+здесь | burada | zarf | | Я живу́ здесь. | Burada yaşıyorum.
+там | orada | zarf | | Он там. | O orada.
+сейча́с | şimdi | zarf | | Я сейча́с до́ма. | Şimdi evdeyim.
+сего́дня | bugün | zarf | | Сего́дня хо́лодно. | Bugün hava soğuk. | okunuşu: "sivódnya"
+за́втра | yarın | zarf | | До за́втра! | Yarın görüşürüz!
+вчера́ | dün | zarf | | Вчера́ я был до́ма. | Dün evdeydim.
+всегда́ | her zaman | zarf | | Он всегда́ рад. | O her zaman memnun.
+о́чень | çok | zarf | | Спаси́бо, о́чень вку́сно. | Teşekkürler, çok lezzetli.
+то́же | de, da | zarf | | Я то́же. | Ben de.
+уже́ | artık, çoktan | zarf | | Я уже́ зна́ю. | Artık biliyorum.
+ещё | daha; henüz | zarf | | Ещё ча́ю? | Biraz daha çay?
+не | değil; -me, -ma | ifade | | Э́то не мой дом. | Bu benim evim değil.
+и | ve | bağlaç | | Чай и ко́фе. | Çay ve kahve.
+а | ya, ise (karşılaştırma) | bağlaç | | Я до́ма, а ты? | Ben evdeyim, ya sen?
+но | ama, fakat | bağlaç | | Хочу́, но не могу́. | İstiyorum ama yapamıyorum.
+и́ли | veya; mı | bağlaç | | Чай и́ли ко́фе? | Çay mı kahve mi?
+в | -de; -e (içinde, içine) | edat | | Я в Москве́. | Moskova'dayım. | yer bildirirken isim -е alır
+на | üstünde; -e, -de | edat | | Кни́га на столе́. | Kitap masanın üstünde.
+с | ile | edat | | Ко́фе с молоко́м. | Sütlü kahve.
+без | -sız, -siz | edat | | Ко́фе без молока́. | Sütsüz kahve.
+для | için | edat | | Э́то для тебя́. | Bu senin için.
+из | -den (içinden) | edat | | Я из Ту́рции. | Türkiye'denim.
+у | yanında; у меня́ = bende | edat | | У меня́ есть соба́ка. | Bir köpeğim var.
+есть | var; yemek | fiil | | У тебя́ есть вре́мя? | Vaktin var mı? | "yemek" anlamında: я ем, ты ешь
+мочь | -ebilmek | fiil | | Я могу́ помо́чь. | Yardım edebilirim. | я могу́, ты мо́жешь
+жить | yaşamak, oturmak | fiil | | Где ты живёшь? | Nerede yaşıyorsun? | я живу́, ты живёшь
+люби́ть | sevmek | fiil | | Я люблю́ тебя́. | Seni seviyorum.
+ду́мать | düşünmek | fiil | | Я ду́маю, что да. | Sanırım evet.
+ви́деть | görmek | fiil | | Я тебя́ ви́жу. | Seni görüyorum. | tamamlanmış: уви́деть
+смотре́ть | bakmak, izlemek | fiil | | Мы смо́трим фильм. | Film izliyoruz. | tamamlanmış: посмотре́ть
+слу́шать | dinlemek | fiil | | Я слу́шаю му́зыку. | Müzik dinliyorum.
+понима́ть | anlamak | fiil | | Я не понима́ю. | Anlamıyorum. | tamamlanmış: поня́ть
+рабо́тать | çalışmak | fiil | | Я рабо́таю до́ма. | Evde çalışıyorum.
+спать | uyumak | fiil | | Я сплю во́семь часо́в. | Sekiz saat uyuyorum.
+пить | içmek | fiil | | Что ты бу́дешь пить? | Ne içeceksin? | я пью, ты пьёшь
+сказа́ть | söylemek (bir kez) | fiil | | Скажи́те, пожа́луйста… | Söyler misiniz, lütfen… | говори́ть'nin tamamlanmışı
+дать | vermek | fiil | | Да́йте, пожа́луйста, воды́. | Biraz su verir misiniz, lütfen. | süren: дава́ть
+е́хать | gitmek (araçla) | fiil | | Мы е́дем домо́й. | Eve gidiyoruz (araçla). | yürüyerek: идти́
+стоя́ть | durmak, ayakta olmak | fiil | | Он стои́т у окна́. | Pencerenin yanında duruyor.
+сиде́ть | oturmak | fiil | | Я сижу́ до́ма. | Evde oturuyorum.
+ждать | beklemek | fiil | | Я жду тебя́. | Seni bekliyorum.
+нра́виться | hoşa gitmek | fiil | | Мне нра́вится Москва́. | Moskova'yı beğeniyorum. | beğenen kişi: мне, тебе́
+хорошо́ | iyi; tamam | zarf | | Всё хорошо́. | Her şey yolunda.
+пло́хо | kötü | zarf | | Мне пло́хо. | Kendimi kötü hissediyorum.
+мно́го | çok (miktar) | zarf | | У меня́ мно́го рабо́ты. | Çok işim var.
+ма́ло | az | zarf | | У нас ма́ло вре́мени. | Az vaktimiz var.
+мо́жно | olur; -ebilir miyim | zarf | | Мо́жно? | Olur mu?
+на́до | gerek | zarf | | Мне на́до идти́. | Gitmem gerek.
+оди́н | bir | sayı | | Оди́н ко́фе, пожа́луйста. | Bir kahve, lütfen. | одна́ (d), одно́ (n)
+два | iki | sayı | | Два биле́та. | İki bilet. | две (d)
+три | üç | sayı | | Три дня. | Üç gün.
+четы́ре | dört | sayı | | Четы́ре часа́. | Saat dört.
+пять | beş | sayı | | Пять мину́т. | Beş dakika.
+шесть | altı | sayı | | В шесть часо́в. | Saat altıda.
+семь | yedi | sayı | | Семь дней. | Yedi gün.
+во́семь | sekiz | sayı | | В во́семь утра́. | Sabah sekizde.
+де́вять | dokuz | sayı | | Де́вять лет. | Dokuz yıl.
+де́сять | on | sayı | | Де́сять рубле́й. | On ruble.
+сто | yüz | sayı | | Сто лет. | Yüz yıl.
+ты́сяча | bin | sayı | | Ты́сяча рубле́й. | Bin ruble.
+мать | anne | isim | d | Моя́ мать врач. | Annem doktor. | gündelik: ма́ма
+оте́ц | baba | isim | e | Мой оте́ц инжене́р. | Babam mühendis. | gündelik: па́па
+жена́ | eş (kadın) | isim | d | Э́то моя́ жена́. | Bu benim eşim.
+муж | koca, eş (erkek) | isim | e | Её муж до́ма. | Kocası evde.
+сын | oğul | isim | e | У меня́ есть сын. | Bir oğlum var.
+дочь | kız evlat | isim | d | Его́ дочь у́чится. | Kızı okuyor. | его́ okunuşu: "yivó"
+брат | erkek kardeş | isim | e | Мой брат живёт здесь. | Erkek kardeşim burada yaşıyor.
+сестра́ | kız kardeş | isim | d | У меня́ есть сестра́. | Bir kız kardeşim var.
+семья́ | aile | isim | d | Моя́ семья́ больша́я. | Ailem kalabalık.
+ребёнок | çocuk | isim | e | Ребёнок спит. | Çocuk uyuyor. | çoğulu: де́ти
+соба́ка | köpek | isim | d | Моя́ соба́ка лю́бит гуля́ть. | Köpeğim yürüyüşe çıkmayı sever.
+ко́шка | kedi | isim | d | Ко́шка спит. | Kedi uyuyor.
+чай | çay | isim | e | Чай без са́хара, пожа́луйста. | Şekersiz çay, lütfen.
+ко́фе | kahve | isim | e | Ко́фе о́чень горя́чий. | Kahve çok sıcak. | -е ile bitse de eril
+сок | meyve suyu | isim | e | Апельси́новый сок, пожа́луйста. | Portakal suyu, lütfen.
+мя́со | et | isim | n | Я не ем мя́со. | Et yemiyorum.
+ры́ба | balık | isim | d | Сего́дня на у́жин ры́ба. | Bugün akşam yemeğinde balık var.
+сыр | peynir | isim | e | Хлеб с сы́ром. | Peynirli ekmek.
+яйцо́ | yumurta | isim | n | Одно́ яйцо́, пожа́луйста. | Bir yumurta, lütfen.
+я́блоко | elma | isim | n | Я ем я́блоко. | Elma yiyorum.
+магази́н | mağaza, dükkân | isim | e | Магази́н закры́т. | Mağaza kapalı.
+ры́нок | pazar | isim | e | Мы идём на ры́нок. | Pazara gidiyoruz.
+у́лица | sokak, cadde | isim | d | Я живу́ на э́той у́лице. | Bu sokakta oturuyorum.
+маши́на | araba | isim | d | У нас но́вая маши́на. | Yeni bir arabamız var.
+телефо́н | telefon | isim | e | Где мой телефо́н? | Telefonum nerede?
