@@ -903,3 +903,12 @@ Kart modelinin bir sonraki adımı. Çeşitler alan alan tasarlanır; pilotta il
   - — Öneri (P-138: "sen benim ne bildiğimi göreceksin")
 - **İlk adım:** plan belgesi (`dil-ogrenimi.md`) ve 30 kelimelik deneme paketi. Telefonun sesi ve vurgusu bununla denenecek; sonra 300–400 kelimelik ilk paket. Ajandada günlük madde ("Rusça · 15 kart"), fiil çekimi ve hâl gösterimi sonraki aşamalarda. — Ürün sahibi (P-138)
 - **Ses:** telefonun Rusça sesi (`expo-speech`). Yeni yerel modül olduğu için **yeni derleme gerekir**; o zamana kadar kartlar sessiz çalışır. Vurgu yanlış okunursa ses dosyası düşünülecek. — Öneri (P-138)
+
+## Dil: sunucuda paketler ve ilerleme (8 Aralık, P-139)
+
+- **Kartta göstermeden "Biliyorum":** Dinle'nin altında **Göster · Biliyorum**. — Ürün sahibi (P-139)
+- **Sesin başı kesilmesin:** kart açılınca okuma yarım saniye sonra başlar; okuma sürerken yenisi istenirse önce durdurulur, kısa beklenir, sonra okunur. Telefonda denenecek. — Öneri (P-139)
+- **Kelime paketleri Supabase'de** (`dil_paket`, `dil_paket_kelime`): içerik, kişisel değil; oturumsuz da okunur, uygulamadan yazılmaz. Rusça ekranında **Paketler** listesi (ad, kelime sayısı, **Ekle** / Eklendi ✓). Yapıştırma ve deneme paketi duruyor. — Ürün sahibi (P-139)
+- **Paketleri Claude yazar:** ürün sahibi Supabase bağlayıcısını bağlar; Claude yalnız dil tablolarına yazar. — Ürün sahibi (P-139); sınır: Öneri
+- **İlerleme sunucuda (istisna):** oturum açıksa dağarcık (kelime, anlam, paket, durum, ara, tekrar sayısı, sıradaki gün) `dil_ilerleme` tablosuna yazılır; yalnız kişinin kendisi okur (bağlayıcıyla Claude da). Değişince 4 sn sonra tamamı tek işlemde yazılır (telefonda olmayan silinir). "Kişisel veri telefonda" ilkesine ürün sahibinin onayıyla istisna; sağlık verisi değil. Telefon yine asıl yer; sunucudaki kopya okumak için. — Ürün sahibi (P-139)
+- **Apple ITMS-90725:** Nisan 2027'den sonra yüklenen derlemeler iOS 27 SDK (Xcode 27) ile yapılmalı. Şimdilik bir şey gerekmez; o tarihten önce EAS derleme görüntüsü / Expo SDK güncellenecek. — Not (P-139)

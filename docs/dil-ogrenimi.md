@@ -85,6 +85,12 @@ Claude telefondaki veriyi göremez; kişisel veri telefonda kalır kuralı da s�
   - `veri/dil.ts`: veritabanı işlemleri.
   - Ekranlar: `app/(sekmeler)/yasam/dil/`, çalışma ekranı `app/dil/calis.tsx`.
 
+## 7. Sunucu (P-139)
+
+- Paketler Supabase'de; Rusça ekranında **Paketler** listesinden eklenir. Claude paketleri Supabase bağlayıcısıyla yazar.
+- İlerleme (oturum açıksa) kişinin kendi `dil_ilerleme` satırlarına gider; Claude dağarcığı oradan okur. "Dağarcığımı paylaş" yine duruyor.
+- Kartta göstermeden **Biliyorum** denebilir.
+
 ## Açık sorular
 
 - Yazmada yanlış cevap verilince "Aslında biliyordum" diye düzeltme olsun mu?

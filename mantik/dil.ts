@@ -239,3 +239,53 @@ export function dagarcikMetni(kelimeler: readonly Kelime[], dil: DilKodu, bugun:
   }
   return satirlar.join('\n');
 }
+
+// ── Sunucu (P-139) ─────────────────────────────────────────────────────────
+
+/** Sunucudaki ilerleme tablosuna giden satır (`dil_ilerleme_yaz`). */
+export interface IlerlemeSatiri {
+  sade: string;
+  kelime: string;
+  anlam: string;
+  paket: string;
+  durum: KelimeDurumu;
+  aralik: number;
+  gorulme: number;
+  hata: number;
+  sonraki: Gun | null;
+}
+
+export function ilerlemeSatirlari(kelimeler: readonly Kelime[]): IlerlemeSatiri[] {
+  return kelimeler.map((k) => ({
+    sade: sade(k.kelime),
+    kelime: k.kelime,
+    anlam: k.anlam,
+    paket: k.paket,
+    durum: kelimeDurumu(k),
+    aralik: k.aralik,
+    gorulme: k.gorulme,
+    hata: k.hata,
+    sonraki: k.sonraki,
+  }));
+}
+
+/** Sunucudaki paket kelimesi → paket bilgisi (paket metniyle aynı denetimden geçmeden; içerik güvenilir). */
+export function sunucuKelimesi(s: {
+  kelime: string;
+  anlam: string;
+  tur: string;
+  cins: string;
+  ornek: string;
+  ornek_anlam: string;
+  not_metni: string;
+}): KelimeBilgisi {
+  return {
+    kelime: s.kelime.normalize('NFC'),
+    anlam: s.anlam,
+    tur: s.tur,
+    cins: s.cins === 'e' || s.cins === 'd' || s.cins === 'n' ? s.cins : '',
+    ornek: s.ornek.normalize('NFC'),
+    ornekAnlam: s.ornek_anlam,
+    not: s.not_metni,
+  };
+}

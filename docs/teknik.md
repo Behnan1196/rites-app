@@ -285,3 +285,10 @@ Yeni bir ürünün pilot kullanıcılarının verisini taşıyabilmesi için bu 
   - `app/(sekmeler)/yasam/dil/index.tsx` (Rusça) ve `kelimeler.tsx`;
   - çalışma ekranı `app/dil/calis.tsx` (sekmesiz; sıra bir kez kurulur, "Tekrar" denen kart 3 kart sonra yeniden gelir).
   - Kiril yazı sistem yazı tipiyle gösterilir (`bilesen/dil/RusYazi.tsx`), çünkü Atkinson'da Kiril harfleri yok.
+
+## Dil: sunucu (P-139, 8 Aralık)
+
+- Sunucu: `dil_paket` (id, dil, ad, açıklama, sıra, aktif), `dil_paket_kelime` (paket, sıra, kelime, anlam, tür, cins, örnek, örnek_anlam, not_metni); anon ve authenticated yalnız okur (aktif paketler). `dil_ilerleme` (kullanıcı, dil, sade, kelime, anlam, paket, durum, aralik, gorulme, hata, sonraki); yalnız sahibi okur, yazma `dil_ilerleme_yaz(p_dil, p_satirlar jsonb)` ile (o dilin satırları silinip yeniden yazılır). SQL: `sunucu/guncelleme-p139.sql` (sema.sql'in son bölümü); `npm run sunucu-denemesi` dener.
+- Uygulama: `sunucu/dil.ts` (`dilPaketleri`, `paketIndir`, `ilerlemeYaz`); `mantik/dil.ts` `ilerlemeSatirlari`, `sunucuKelimesi`. Rusça ekranında `useIlerlemeEsitleme` (oturum açıksa dağarcığın imzası değişince 4 sn sonra yazar; aynı imza yeniden gitmez). Eklenen paket yerelde paket adıyla tutulur ("Eklendi ✓" adla bakar).
+- Ses: `seslendir(metin, dil, yavas, gecikme)` okuma sürüyorsa önce durdurur, 150 ms bekler; arka arkaya istekte yalnız sonuncusu okunur. Kart açılışında 450 ms gecikme (`ACILIS_BEKLEMESI`).
+- Apple ITMS-90725 (build 14 ile geldi): Nisan 2027'den sonra yükleme için iOS 27 SDK (Xcode 27) gerekir.

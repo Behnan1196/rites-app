@@ -25,15 +25,36 @@ export function sesVarMi(): boolean {
   return speech() !== null;
 }
 
-/** Metni okur; vurgu işareti kaldırılır. Ses yoksa false. */
-export function seslendir(metin: string, dil: DilKodu, yavas = false): boolean {
+/** Kart açılınca okumadan önce bekleme (ekran geçişi ve ses oturumu açılırken başı kesilmesin). */
+export const ACILIS_BEKLEMESI = 450;
+/** Önceki okuma durdurulduktan sonra bekleme: hemen başlayan okumanın başı durdurmayla kesiliyordu (P-139). */
+const DURDURMA_BEKLEMESI = 150;
+
+let sonIstek = 0;
+const bekle = (ms: number) => new Promise<void>((tamam) => setTimeout(tamam, ms));
+
+/**
+ * Metni okur; vurgu işareti kaldırılır. Ses yoksa false. Okuma sürüyorsa önce durdurulur ve kısa
+ * beklenir; arka arkaya basılırsa yalnız sonuncusu okunur.
+ */
+export function seslendir(metin: string, dil: DilKodu, yavas = false, gecikme = 0): boolean {
   const s = speech();
   if (!s) return false;
-  void s.stop();
-  s.speak(vurgusuz(metin), { language: SES_DILI[dil], rate: yavas ? 0.6 : 0.85 });
+  const no = ++sonIstek;
+  void (async () => {
+    if (gecikme > 0) await bekle(gecikme);
+    if (no !== sonIstek) return;
+    if (await s.isSpeakingAsync().catch(() => false)) {
+      await s.stop();
+      await bekle(DURDURMA_BEKLEMESI);
+      if (no !== sonIstek) return;
+    }
+    s.speak(vurgusuz(metin), { language: SES_DILI[dil], rate: yavas ? 0.6 : 0.85 });
+  })();
   return true;
 }
 
 export function sesiDurdur(): void {
+  sonIstek++;
   void speech()?.stop();
 }

@@ -706,3 +706,8 @@ Sonuç: Yöntemi anlatması istendi; P-138.
 Ne dedi: "Rites yapısına direk uyacağını sanmıyorum. … senden ilk dağarcık için uygun olacak 300-400 çok kullanılan kelimelerden bir paket hazırlamanı isteyeceğim. Ankiyi tam bilmesem de ona benzer kartlar hazırlayacağız. Kartı açtığımda önce dinle diyecek, basınca kelimeyi okuyacak, ben de yazma alıştırması olarak o kelimeyi klavyeden yazacağım, doğru ise biliyorum olarak işaretlenecek. … Bu şekilde bildiğim gerçek dağarcık ortaya çıkmaya başlayacak, yani sen benim ne bildiğimi göreceksin. … Youtube'da kelimeler, örnek cümleler ile ilgili binlerce video var ama onlar benim dağarcığımı bilemeyeceği için, bir süre sonra yarar yerine sıkıcı olup uzaklaştırıyor" Seçimle
 Nerede: Programlar › Rusça (yeni)
 Sonuç: `dil-ogrenimi.md`; → kararlar.md (Dil öğrenimi modülü). Deneme sürümü uygulamada (30 kelime).
+
+### P-139 · 8 Aralık 2026 · Behnan · iPhone, 1.6.0 (14)
+Ne dedi: "Kartı açınca kelimeyi hemen okuyor ama başını kaçırıyor, yeniden dinleyince tam söylüyor. Kartı okuyor ve biliyorsam, göster demeden de biliyorum diyebilsem iyi olur. Örnek cümleyi okuttuğumda genelde tam okuyor, bazen başını kaçırıyor. Bu paketlerin aslında telefonda olması şart değil, supabaseden de okuyabilir, hatta sen supabase tablosuna erişebilsen iyi olurdu." Seçimler: paketler Supabase'de, uygulama indirir; Supabase bağlayıcısını bağlayacak; ilerlemesi de Supabase'e gitsin (yalnız kendisininki). Ayrıca Apple'ın ITMS-90725 uyarısı (Nisan 2027'den sonra iOS 27 SDK).
+Nerede: Rusça › çalışma; Supabase
+Sonuç: → kararlar.md (Dil: sunucuda paketler ve ilerleme). Ses: önceki okumayı durdurmakla yenisini başlatmak çakışıyordu, kart açılınca da hemen okunuyordu; düzeltildi.

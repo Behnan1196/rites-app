@@ -1,11 +1,12 @@
 // Rusça (P-138; `docs/dil-ogrenimi.md`): Programlar → Rusça. Bugünkü kartlar ve "Çalışmaya başla";
 // dağarcık (Biliyorum · Öğreniyorum · Zorlandıklarım · Henüz görmediklerim); paket ekleme (Claude'un
 // hazırladığı metni yapıştırma ya da 30 kelimelik deneme paketi); dağarcığı Claude'a yapıştırılacak
-// metin olarak paylaşma; yazma ve günlük yeni kelime ayarı.
+// metin olarak paylaşma; yazma ve günlük yeni kelime ayarı. P-139: paketler sunucudan iner;
+// oturum açıksa ilerleme kişinin kendi sunucu satırlarına yazılır (Claude oradan okur).
 
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { router } from 'expo-router';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Pressable, Share, StyleSheet, TextInput, View } from 'react-native';
 
 import { AltSayfa } from '@/bilesen/AltSayfa';
@@ -26,9 +27,15 @@ import {
   paketOku,
   VARSAYILAN_GUNLUK_YENI,
   type DilKodu,
+  type Kelime,
   type KelimeDurumu,
+  type Paket,
 } from '@/mantik/dil';
 import { DENEME_PAKETI, DENEME_PAKETI_ADI } from '@/mantik/dilPaketleri';
+import { dilPaketleri, ilerlemeYaz, paketIndir, type SunucuPaketi } from '@/sunucu/dil';
+import { sunucu } from '@/sunucu/istemci';
+import { useOturum } from '@/sunucu/oturum';
+import { useSunucu } from '@/sunucu/useSunucu';
 import { ayarYaz } from '@/veri/ayar';
 import { kelimeler, paketiEkle } from '@/veri/dil';
 import { useAyar, useSorgu } from '@/veri/kancalar';
@@ -38,6 +45,35 @@ import { useVeri } from '@/veri/VeriSaglayici';
 
 const DIL: DilKodu = 'ru';
 const DURUMLAR: KelimeDurumu[] = ['biliyor', 'ogreniyor', 'zor', 'yeni'];
+/** İlerleme değişince sunucuya yazmadan önce bekleme (çalışırken her cevapta gitmesin). */
+const ESITLEME_BEKLEMESI = 4000;
+/** Son gönderilen dağarcığın imzası (ekran yeniden açılınca aynısı gitmesin). */
+let sonImza = '';
+
+function imza(kelimeler: readonly Kelime[]): string {
+  return kelimeler.map((k) => `${k.id}:${k.aralik}:${k.hata}:${k.sonraki ?? ''}`).join('|');
+}
+
+/** P-139: oturum açıksa dağarcık değişince ilerleme sunucuya yazılır. */
+function useIlerlemeEsitleme(kelimelerListesi: readonly Kelime[] | undefined) {
+  const oturum = useOturum();
+  const acik = oturum.durum === 'var';
+  const simdiki = kelimelerListesi ? imza(kelimelerListesi) : null;
+  useEffect(() => {
+    if (!acik || simdiki === null || simdiki === sonImza || !kelimelerListesi) return;
+    const zaman = setTimeout(() => {
+      ilerlemeYaz(DIL, kelimelerListesi).then(
+        () => {
+          sonImza = simdiki;
+        },
+        (e: unknown) => console.warn('Dil ilerlemesi yazılamadı', e),
+      );
+    }, ESITLEME_BEKLEMESI);
+    return () => clearTimeout(zaman);
+    // imza değişince yeniden kurulur; liste aynı imzayla yeniden gelirse beklemez.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [acik, simdiki]);
+}
 
 export default function Rusca() {
   const { kapi } = useVeri();
@@ -49,15 +85,27 @@ export default function Rusca() {
   const [paketAcik, setPaketAcik] = useState(false);
   const [paylasAcik, setPaylasAcik] = useState(false);
   const [metin, setMetin] = useState('');
+  const sunucuPaketleri = useSunucu(sunucu ? () => dilPaketleri(DIL) : null, 'dil-paketleri');
+  const [inen, setInen] = useState<string | null>(null);
+  useIlerlemeEsitleme(liste.veri);
 
   const hepsi = liste.veri ?? [];
+  const eklenenPaketler = new Set(hepsi.map((k) => k.paket));
   const bugunku = bugunkuKartlar(hepsi, bugun, gunlukYeni);
   const sayilar = durumSayilari(hepsi);
   const denemeVar = hepsi.some((k) => k.paket === DENEME_PAKETI_ADI);
   const okunan = metin.trim() ? paketOku(metin) : null;
 
-  const ekle = (paketMetni: string) => {
-    const p = paketOku(paketMetni);
+  const ekle = (paketMetni: string) => paketiKaydet(paketOku(paketMetni));
+
+  const sunucudanEkle = (p: SunucuPaketi) => {
+    setInen(p.id);
+    paketIndir(p)
+      .then(paketiKaydet, () => kisaMesaj('Şu an bağlanamıyor; biraz sonra yeniden dene.'))
+      .finally(() => setInen(null));
+  };
+
+  const paketiKaydet = (p: Paket) => {
     if (p.kelimeler.length === 0) {
       kisaMesaj('Pakette kelime bulunamadı.');
       return;
@@ -82,7 +130,8 @@ export default function Rusca() {
             bilmediklerin sık gelir.
           </Yazi>
           <Yazi tur="ikincil">
-            Kelime paketlerini Claude hazırlar; sen buraya yapıştırırsın. Önce 30 kelimelik denemeyle başlayabilirsin.
+            Kelime paketlerini Claude hazırlar; aşağıdaki paketlerden birini ekle ya da önce 30 kelimelik denemeyle
+            başla.
           </Yazi>
           <Dugme tur="ana" etiket="Deneme paketini ekle (30 kelime)" onPress={() => ekle(DENEME_PAKETI)} />
           <Dugme tur="ikincil" etiket="Paket yapıştır" onPress={() => setPaketAcik(true)} />
@@ -150,6 +199,37 @@ export default function Rusca() {
             </View>
           </Bolum>
         </>
+      )}
+
+      {(sunucuPaketleri.veri ?? []).length > 0 && (
+        <View style={stiller.paketler}>
+          <Yazi tur="bolumBasligi" accessibilityRole="header">
+            Paketler
+          </Yazi>
+          {(sunucuPaketleri.veri ?? []).map((p) => {
+            const eklendi = eklenenPaketler.has(p.ad);
+            return (
+              <View key={p.id} style={stiller.paketSatiri}>
+                <View style={stiller.esnek}>
+                  <Yazi tur="kartBasligi">{p.ad}</Yazi>
+                  <Yazi tur="ikincil">{[`${p.sayi} kelime`, p.aciklama].filter(Boolean).join(' · ')}</Yazi>
+                </View>
+                {eklendi ? (
+                  <Yazi tur="etiket" renk={renk.ana} kalinlik="yariKalin">
+                    Eklendi ✓
+                  </Yazi>
+                ) : (
+                  <Dugme
+                    tur="vurgu"
+                    etiket={inen === p.id ? 'İniyor…' : 'Ekle'}
+                    pasif={inen !== null}
+                    onPress={() => sunucudanEkle(p)}
+                  />
+                )}
+              </View>
+            );
+          })}
+        </View>
       )}
 
       <AltSayfa
@@ -244,5 +324,16 @@ const stiller = StyleSheet.create({
   },
   dagarcikMetni: { padding: 12, borderRadius: 12, backgroundColor: renk.zemin },
   ortala: { textAlign: 'center' },
+  paketler: { gap: 8 },
+  paketSatiri: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    backgroundColor: renk.yuzey,
+    borderWidth: 1,
+    borderColor: renk.cizgi,
+    borderRadius: olcu.kose.kart,
+    padding: olcu.kartIci,
+  },
   esnek: { flex: 1 },
 });

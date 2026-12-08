@@ -10,7 +10,7 @@ import { Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { RusYazi } from '@/bilesen/dil/RusYazi';
-import { sesiDurdur, sesVarMi, seslendir } from '@/bilesen/dil/seslendir';
+import { ACILIS_BEKLEMESI, sesiDurdur, sesVarMi, seslendir } from '@/bilesen/dil/seslendir';
 import { Dugme } from '@/bilesen/Dugme';
 import { olcu, renk } from '@/bilesen/tema';
 import { Yazi } from '@/bilesen/Yazi';
@@ -64,7 +64,7 @@ export default function DilCalismasi() {
 
   // Kart açılınca kelime bir kez okunur.
   useEffect(() => {
-    if (simdikiKelime) seslendir(simdikiKelime, DIL);
+    if (simdikiKelime) seslendir(simdikiKelime, DIL, false, ACILIS_BEKLEMESI);
   }, [simdikiId, simdikiKelime]);
   useEffect(() => () => sesiDurdur(), []);
 
@@ -185,7 +185,13 @@ export default function DilCalismasi() {
               </View>
             )}
 
-            {asama === 'dinle' && !yazma && <Dugme tur="ana" etiket="Göster" onPress={() => setAsama('goster')} />}
+            {/* P-139: biliyorsan göstermeden geç. */}
+            {asama === 'dinle' && !yazma && (
+              <View style={stiller.ikili}>
+                <Dugme tur="ikincil" etiket="Göster" onPress={() => setAsama('goster')} style={stiller.esnek} />
+                <Dugme tur="ana" etiket="Biliyorum" onPress={() => cevap(true)} style={stiller.esnek} />
+              </View>
+            )}
 
             {asama === 'goster' && (
               <View style={stiller.arka}>

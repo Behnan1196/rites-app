@@ -429,4 +429,17 @@ await hataBekle('bağlantı adres olmalı', () => olarak(anne, () => q(`select b
 await olarak(anne, () => q(`select bulusma_duzenle($1, 'Görüntülü', '2099-02-01', '20:00', '', '')`, [gb]));
 esit('bağlantı kaldırılır', (await tek(cocuk, 'select bulusmalarim() b')).b.find(x => x.id === gb).baglanti, '');
 
+// P-139: dil paketleri herkese okunur, yazılamaz; ilerleme yalnız sahibine.
+await q(`insert into dil_paket (id, ad) values ('ru-temel-1', 'Temel 1'), ('ru-gizli', 'Gizli')`);
+await q(`update dil_paket set aktif = false where id = 'ru-gizli'`);
+await q(`insert into dil_paket_kelime (paket, sira, kelime, anlam, cins) values ('ru-temel-1', 1, 'дом', 'ev', 'e'), ('ru-gizli', 1, 'кот', 'kedi', 'e')`);
+esit('paketler oturumsuz okunur (aktif olanlar)', (await (async () => { await ex(`set role anon;`); try { return (await q('select id from dil_paket')).rows.map(r => r.id); } finally { await ex('reset role;'); } })()), ['ru-temel-1']);
+esit('pasif paketin kelimeleri görünmez', (await olarak(ali, () => q('select kelime from dil_paket_kelime'))).rows.map(r => r.kelime), ['дом']);
+await hataBekle('paket uygulamadan yazılamaz', () => olarak(ali, () => q(`insert into dil_paket (id, ad) values ('x', 'x')`)), 'permission');
+esit('ilerleme yazılır', (await tek(ali, `select dil_ilerleme_yaz('ru', '[{"sade":"дом","kelime":"дом","durum":"biliyor","aralik":8,"sonraki":"2099-01-01"},{"sade":"да","kelime":"да","durum":"yeni"}]'::jsonb) n`)).n, 2);
+esit('yeniden yazınca telefonda olmayan silinir', (await tek(ali, `select dil_ilerleme_yaz('ru', '[{"sade":"дом","kelime":"дом","durum":"biliyor"}]'::jsonb) n`)).n, 1);
+esit('sahibi okur', (await olarak(ali, () => q('select kelime, durum from dil_ilerleme'))).rows, [{ kelime: 'дом', durum: 'biliyor' }]);
+esit('başkası okuyamaz', (await olarak(ayse, () => q('select count(*)::int n from dil_ilerleme'))).rows[0].n, 0);
+await hataBekle('doğrudan yazılamaz', () => olarak(ayse, () => q(`insert into dil_ilerleme (kullanici, dil, sade, kelime, durum) values ($1, 'ru', 'x', 'x', 'yeni')`, [ayse])), 'permission');
+
 console.log(hatalar ? `${hatalar} HATA` : 'HEPSİ TAMAM');
