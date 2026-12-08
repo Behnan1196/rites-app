@@ -3,6 +3,7 @@
 // türü, cinsiyeti, örnek cümle ve Türkçesi. Biliyorum / Tekrar; "Tekrar" denen kart birkaç kart
 // sonra yeniden gelir. Bitince kısa özet. P-142: Yazarak çalış açıksa yazımın ayrı takvimi;
 // seçenekler Atla (yazımını henüz bilmiyorum; birkaç gün sonra) · Göster (öğren, yeniden sorulur) · Denetle.
+// P-143: çalışma hep yazarak (iz hep 'yazim'); anlamın dalları eski kayıtlar için duruyor.
 
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { router } from 'expo-router';
@@ -43,7 +44,6 @@ export default function DilCalismasi() {
   const ust = useSafeAreaInsets();
   const liste = useSorgu(['dil'], (o) => kelimeler(o, DIL), []);
   const gunlukYeni = useAyar('dil_gunluk_yeni');
-  const yazmaAyari = useAyar('dil_yazma');
 
   const [sira, setSira] = useState<string[] | null>(null);
   const [iz, setIz] = useState<Iz>('anlam');
@@ -56,8 +56,9 @@ export default function DilCalismasi() {
   const [yaziSonucu, setYaziSonucu] = useState<boolean | null>(null);
 
   // Çalışma sırası bir kez, veri gelince kurulur (sonraki cevaplar sırayı değiştirmesin).
-  if (sira === null && !liste.yukleniyor && !gunlukYeni.yukleniyor && !yazmaAyari.yukleniyor) {
-    const secilen: Iz = yazmaAyari.veri === true ? 'yazim' : 'anlam';
+  // P-143: bilmek yazabilmektir; çalışma hep yazarak (yazımın takvimi).
+  if (sira === null && !liste.yukleniyor && !gunlukYeni.yukleniyor) {
+    const secilen: Iz = 'yazim';
     const kartlar = bugunkuKartlar(
       liste.veri.map((k) => izGorunumu(k, secilen)),
       bugun,
@@ -158,9 +159,9 @@ export default function DilCalismasi() {
 
         {simdiki && (
           <View style={stiller.kart}>
-            {(yazma || izGorunumu(simdiki, iz).sonraki === null) && (
+            {izGorunumu(simdiki, iz).sonraki === null && (
               <Yazi tur="kutuBasligi" renk={renk.vurguYazi} style={stiller.ortala}>
-                {yazma ? (izGorunumu(simdiki, iz).sonraki === null ? 'Yazım · ilk kez' : 'Yazım') : 'Yeni kelime'}
+                Yeni kelime
               </Yazi>
             )}
 

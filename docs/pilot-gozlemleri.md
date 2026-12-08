@@ -726,3 +726,8 @@ Sonuç: → kararlar.md (Dil: sınırsız; sesin başı). P-139'daki bekleme yet
 Ne dedi: "Hoparlörden dinliyordum, şu an düzeldi, biraz gecikme vermişsin. Bu arada bu kelimelerin çoğunu biliyorum, daha çok yazma çalışacağım. Yazımını henüz bilmediğim kelimeleri atlayacağım, bunun için kart açılınca çıkan seçenekleri gözden geçirelim, bir de anlamını bildiğim, yazabildiğim, bilmediğim diye ayrımlı olarak istatistikleri görsem daha iyi olacak. Bence bir 100'lük paket daha ekleyebilirsin, burada önceliğim gündelik olarak yaptığım şeyleri tarif edebilmek, kısa sohbetler yapabilmek" Seçimler: anlam ve yazım ayrı iki tekrar sırası; yazarken Atla · Göster · Denetle (üçü birden); istatistik Yazabildiğim · Anlamını bildiğim · Bilmediğim · Yeni.
 Nerede: Rusça › çalışma, istatistik; Supabase paketleri
 Sonuç: Ses düzeldi (P-141'in ısınma okuması). → kararlar.md (Dil: yazımın ayrı takvimi). "Temel 2" (100 kelime: günlük işler, kısa sohbet) Supabase'e yazıldı.
+
+### P-143 · 8 Aralık 2026 · Behnan · iPhone, 1.6.0 (14)
+Ne dedi: "supabase tablosunda 200 kelime var, telefonda 230, supabase'i eşitlesek iyi olabilir. Yazım çalışmaları iyi gidiyor, acaba diyorum, yazımını yapmadan o kelimeyi biliyorum diye işaretlemesek mi, bu beni yazmaya zorlar ve iyi olabilir. Özellikle ismin halleri gibi gramer konularında daha rahat olabilirim. Bir de dağarcığımı, bildiğim fiil, isim gibi grup toplamları ile görmek daha yönlendirici olabilir, belki başka detay gruplama da olabilir" Seçimler: her zaman yazarak; gruplar "Bildiğim (yazmayı kapsar), Öğreniyorum, Yeni"; türe göre ve fiillerde tamamlanmış / süren çifti.
+Nerede: Rusça › çalışma, istatistik; Supabase paketleri
+Sonuç: Deneme paketi de Supabase'e yazıldı (230 = 230). → kararlar.md (Dil: bilmek yazabilmektir).

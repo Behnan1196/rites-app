@@ -8,5 +8,6 @@ Yazmadan önce denetim (depo kökünden): `python3 sunucu/dil-paketleri/denetle.
 
 | Paket | Kimlik | Kelime | İçerik |
 |---|---|---|---|
+| Deneme | `ru-deneme` | 30 | İlk deneme: en sık 30 kelime (uygulamada da gömülü) |
 | Temel 1 | `ru-temel-1` | 100 | Zamirler, soru sözcükleri, sayılar, aile, yiyecek ve sık fiiller |
 | Temel 2 | `ru-temel-2` | 100 | Günlük işler ve kısa sohbet: selamlaşma, gün ve zaman, ev, sık fiiller |

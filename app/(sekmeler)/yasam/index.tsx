@@ -30,13 +30,12 @@ export default function Programlar() {
   const bugunGun = useBugun();
   const rusca = useSorgu(['dil'], (o) => kelimeler(o, 'ru'), []).veri ?? [];
   const gunlukYeni = useAyar('dil_gunluk_yeni').veri ?? VARSAYILAN_GUNLUK_YENI;
-  const ruscaIz = useAyar('dil_yazma').veri === true ? 'yazim' : 'anlam';
   const ruscaMetni =
     rusca.length === 0
       ? 'Kelime kartlarıyla kendi kendine dil çalışması'
       : `Bugün: ${bugunMetni(
           bugunkuKartlar(
-            rusca.map((k) => izGorunumu(k, ruscaIz)),
+            rusca.map((k) => izGorunumu(k, 'yazim')),
             bugunGun,
             gunlukYeni,
           ),

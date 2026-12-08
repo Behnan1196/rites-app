@@ -141,33 +141,74 @@ export function atla(k: TekrarAlanlari, bugun: Gun): TekrarAlanlari {
   return { ...k, aralik: 0, sonraki: gunEkle(bugun, ATLA_ARALIK), ilk: k.ilk ?? bugun };
 }
 
-/** P-142: istatistik ve Kelimelerim grupları. */
-export type OgrenmeGrubu = 'yazabiliyor' | 'anlam' | 'bilmiyor' | 'yeni';
+/**
+ * İstatistik ve Kelimelerim grupları. P-143: bilmek yazabilmektir; "Bildiğim" yazımda son cevabı
+ * doğru olanlar. Çalışılmış (yazımda ya da eskiden anlamda) ama bilinmeyenler "Öğreniyorum".
+ */
+export type OgrenmeGrubu = 'bildigim' | 'ogreniyor' | 'yeni';
 
-export const GRUPLAR: OgrenmeGrubu[] = ['yazabiliyor', 'anlam', 'bilmiyor', 'yeni'];
+export const GRUPLAR: OgrenmeGrubu[] = ['bildigim', 'ogreniyor', 'yeni'];
 
 export const GRUP_ADI: Record<OgrenmeGrubu, string> = {
-  yazabiliyor: 'Yazabildiğim',
-  anlam: 'Anlamını bildiğim',
-  bilmiyor: 'Bilmediğim',
+  bildigim: 'Bildiğim',
+  ogreniyor: 'Öğreniyorum',
   yeni: 'Yeni',
 };
 
-/**
- * Son cevaplara göre: yazımda son cevap doğruysa "Yazabildiğim"; değilse anlamda son cevap
- * Biliyorum'sa "Anlamını bildiğim"; hiç cevaplanmadıysa "Yeni"; öbürleri "Bilmediğim".
- */
 export function ogrenmeGrubu(k: Kelime): OgrenmeGrubu {
-  if (k.yazim.aralik > 0) return 'yazabiliyor';
-  if (k.aralik > 0) return 'anlam';
+  if (k.yazim.aralik > 0) return 'bildigim';
   if (k.sonraki === null && k.yazim.sonraki === null) return 'yeni';
-  return 'bilmiyor';
+  return 'ogreniyor';
 }
 
 export function grupSayilari(kelimeler: readonly Kelime[]): Record<OgrenmeGrubu, number> {
-  const s: Record<OgrenmeGrubu, number> = { yazabiliyor: 0, anlam: 0, bilmiyor: 0, yeni: 0 };
+  const s: Record<OgrenmeGrubu, number> = { bildigim: 0, ogreniyor: 0, yeni: 0 };
   for (const k of kelimeler) s[ogrenmeGrubu(k)]++;
   return s;
+}
+
+/** P-143: türe göre dağarcık (bildiğin / toplam). Edat ve bağlaç, ifade ve ünlem birlikte. */
+export const TUR_GRUPLARI: { ad: string; turler: string[] }[] = [
+  { ad: 'Fiil', turler: ['fiil'] },
+  { ad: 'İsim', turler: ['isim'] },
+  { ad: 'Sıfat', turler: ['sıfat'] },
+  { ad: 'Zarf', turler: ['zarf'] },
+  { ad: 'Zamir', turler: ['zamir'] },
+  { ad: 'Edat, bağlaç', turler: ['edat', 'bağlaç'] },
+  { ad: 'Sayı', turler: ['sayı'] },
+  { ad: 'Kalıp, ifade', turler: ['ifade', 'ünlem'] },
+];
+
+export interface TurSatiri {
+  ad: string;
+  toplam: number;
+  bildigim: number;
+}
+
+export function turDagilimi(kelimeler: readonly Kelime[]): TurSatiri[] {
+  const bilinen = new Set(TUR_GRUPLARI.flatMap((g) => g.turler));
+  const satirlar = TUR_GRUPLARI.map((g) => {
+    const grup = kelimeler.filter((k) => g.turler.includes(k.tur));
+    return { ad: g.ad, toplam: grup.length, bildigim: grup.filter((k) => ogrenmeGrubu(k) === 'bildigim').length };
+  });
+  const oburleri = kelimeler.filter((k) => !bilinen.has(k.tur));
+  if (oburleri.length > 0)
+    satirlar.push({
+      ad: 'Diğer',
+      toplam: oburleri.length,
+      bildigim: oburleri.filter((k) => ogrenmeGrubu(k) === 'bildigim').length,
+    });
+  return satirlar.filter((s) => s.toplam > 0);
+}
+
+/** P-143: notunda tamamlanmış / süren çifti yazan fiil. */
+export function ciftliFiilMi(k: Pick<Kelime, 'tur' | 'not'>): boolean {
+  return k.tur === 'fiil' && /tamamlanmış|süren:/.test(k.not);
+}
+
+export function fiilCiftleri(kelimeler: readonly Kelime[]): { toplam: number; bildigim: number } {
+  const ciftli = kelimeler.filter(ciftliFiilMi);
+  return { toplam: ciftli.length, bildigim: ciftli.filter((k) => ogrenmeGrubu(k) === 'bildigim').length };
 }
 
 /** Cevaba göre kelimenin yeni tekrar durumu. */
@@ -298,6 +339,10 @@ export function durumSayilari(kelimeler: readonly Kelime[]): Record<KelimeDurumu
 export function dagarcikMetni(kelimeler: readonly Kelime[], dil: DilKodu, bugun: Gun): string {
   const sirali = [...kelimeler].sort((a, b) => a.sira - b.sira);
   const satirlar = [`${DIL_ADI[dil]} dağarcığım (Rites, ${uzunTarih(bugun)}) · ${kelimeler.length} kelime`];
+  const turler = turDagilimi(kelimeler)
+    .map((s) => `${s.ad} ${s.bildigim}/${s.toplam}`)
+    .join(' · ');
+  if (turler) satirlar.push(`Türe göre bildiklerim: ${turler}`);
   for (const g of GRUPLAR) {
     const grup = sirali.filter((k) => ogrenmeGrubu(k) === g);
     if (grup.length === 0) continue;

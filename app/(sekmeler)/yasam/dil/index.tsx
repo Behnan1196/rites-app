@@ -1,7 +1,7 @@
 // Rusça (P-138; `docs/dil-ogrenimi.md`): Programlar → Rusça. Bugünkü kartlar ve "Çalışmaya başla";
 // dağarcık (Biliyorum · Öğreniyorum · Zorlandıklarım · Henüz görmediklerim); paket ekleme (Claude'un
 // hazırladığı metni yapıştırma ya da 30 kelimelik deneme paketi); dağarcığı Claude'a yapıştırılacak
-// metin olarak paylaşma; yazma ve günlük yeni kelime ayarı. P-139: paketler sunucudan iner;
+// metin olarak paylaşma; günlük yeni kelime ayarı (P-143: çalışma hep yazarak; türe göre bildiklerin). P-139: paketler sunucudan iner;
 // oturum açıksa ilerleme kişinin kendi sunucu satırlarına yazılır (Claude oradan okur).
 
 import Ionicons from '@expo/vector-icons/Ionicons';
@@ -14,7 +14,7 @@ import { RusYazi } from '@/bilesen/dil/RusYazi';
 import { Dugme } from '@/bilesen/Dugme';
 import { EkranKabi } from '@/bilesen/EkranKabi';
 import { useKisaMesaj } from '@/bilesen/KisaMesaj';
-import { AcKapa, Bolum, SecenekHapi } from '@/bilesen/Secim';
+import { Bolum, SecenekHapi } from '@/bilesen/Secim';
 import { olcu, renk } from '@/bilesen/tema';
 import { Yazi } from '@/bilesen/Yazi';
 import {
@@ -24,6 +24,8 @@ import {
   GRUP_ADI,
   GRUPLAR,
   grupSayilari,
+  turDagilimi,
+  fiilCiftleri,
   izGorunumu,
   GUNLUK_YENI_SECENEKLERI,
   gunlukYeniMetni,
@@ -53,7 +55,10 @@ let sonImza = '';
 
 function imza(kelimeler: readonly Kelime[]): string {
   return kelimeler
-    .map((k) => `${k.id}:${k.aralik}:${k.hata}:${k.sonraki ?? ''}:${k.yazim.aralik}:${k.yazim.hata}:${k.yazim.sonraki ?? ''}`)
+    .map(
+      (k) =>
+        `${k.id}:${k.aralik}:${k.hata}:${k.sonraki ?? ''}:${k.yazim.aralik}:${k.yazim.hata}:${k.yazim.sonraki ?? ''}`,
+    )
     .join('|');
 }
 
@@ -84,7 +89,6 @@ export default function Rusca() {
   const kisaMesaj = useKisaMesaj();
   const liste = useSorgu(['dil'], (o) => kelimeler(o, DIL), []);
   const gunlukYeni = useAyar('dil_gunluk_yeni').veri ?? VARSAYILAN_GUNLUK_YENI;
-  const yazma = useAyar('dil_yazma').veri === true;
   const [paketAcik, setPaketAcik] = useState(false);
   const [paylasAcik, setPaylasAcik] = useState(false);
   const [metin, setMetin] = useState('');
@@ -94,13 +98,15 @@ export default function Rusca() {
 
   const hepsi = liste.veri ?? [];
   const eklenenPaketler = new Set(hepsi.map((k) => k.paket));
-  // P-142: Yazarak çalış açıksa bugünkü kartlar yazımın takviminden.
+  // P-143: çalışma hep yazarak; bugünkü kartlar yazımın takviminden.
   const bugunku = bugunkuKartlar(
-    hepsi.map((k) => izGorunumu(k, yazma ? 'yazim' : 'anlam')),
+    hepsi.map((k) => izGorunumu(k, 'yazim')),
     bugun,
     gunlukYeni,
   );
   const sayilar = grupSayilari(hepsi);
+  const turler = turDagilimi(hepsi);
+  const ciftler = fiilCiftleri(hepsi);
   const denemeVar = hepsi.some((k) => k.paket === DENEME_PAKETI_ADI);
   const okunan = metin.trim() ? paketOku(metin) : null;
 
@@ -149,7 +155,7 @@ export default function Rusca() {
       {hepsi.length > 0 && (
         <>
           <Bolum style={stiller.bolum}>
-            <Yazi tur="kutuBasligi">{yazma ? 'Bugün · yazarak' : 'Bugün'}</Yazi>
+            <Yazi tur="kutuBasligi">Bugün</Yazi>
             <Yazi tur="bolumBasligi">{bugunMetni(bugunku)}</Yazi>
             <Dugme
               tur="ana"
@@ -172,7 +178,7 @@ export default function Rusca() {
             <View style={stiller.sayilar}>
               {GRUPLAR.map((g) => (
                 <View key={g} style={stiller.sayi}>
-                  <Yazi tur="bolumBasligi" renk={g === 'yazabiliyor' ? renk.ana : renk.yazi}>
+                  <Yazi tur="bolumBasligi" renk={g === 'bildigim' ? renk.ana : renk.yazi}>
                     {String(sayilar[g])}
                   </Yazi>
                   <Yazi tur="etiket" style={stiller.ortala}>
@@ -183,17 +189,36 @@ export default function Rusca() {
             </View>
           </Pressable>
 
+          {/* P-143: türe göre bildiklerin. */}
+          <Bolum style={stiller.bolum}>
+            <Yazi tur="kutuBasligi" accessibilityRole="header">
+              Türe göre bildiklerin
+            </Yazi>
+            {turler.map((s) => (
+              <View
+                key={s.ad}
+                style={stiller.turSatiri}
+                accessible
+                accessibilityLabel={`${s.ad}: ${s.toplam} kelimenin ${s.bildigim} tanesini biliyorsun`}
+              >
+                <View style={stiller.turUst}>
+                  <Yazi style={stiller.esnek}>{s.ad}</Yazi>
+                  <Yazi tur="ikincil">{`${s.bildigim} / ${s.toplam}`}</Yazi>
+                </View>
+                <View style={stiller.cubuk}>
+                  <View style={[stiller.cubukDolu, { width: `${Math.round((100 * s.bildigim) / s.toplam)}%` }]} />
+                </View>
+                {s.ad === 'Fiil' && ciftler.toplam > 0 && (
+                  <Yazi tur="etiket">{`Tamamlanmış / süren çifti olan fiiller: ${ciftler.bildigim} / ${ciftler.toplam}`}</Yazi>
+                )}
+              </View>
+            ))}
+          </Bolum>
+
           <Dugme tur="ikincil" etiket="Dağarcığımı paylaş" onPress={() => setPaylasAcik(true)} />
           <Dugme tur="ikincil" etiket="Paket ekle" onPress={() => setPaketAcik(true)} />
 
           <Bolum style={stiller.bolum}>
-            <View style={stiller.ayarSatiri}>
-              <View style={stiller.esnek}>
-                <Yazi kalinlik="yariKalin">Yazarak çalış</Yazi>
-                <Yazi tur="ikincil">Dinledikten sonra kelimeyi klavyeyle yaz; doğruysa biliyorsun.</Yazi>
-              </View>
-              <AcKapa acik={yazma} etiket="Yazarak çalış" onDegis={(a) => void ayarYaz(kapi, 'dil_yazma', a)} />
-            </View>
             <Yazi kalinlik="yariKalin">Günde yeni kelime</Yazi>
             <View style={stiller.cipler}>
               {GUNLUK_YENI_SECENEKLERI.map((n) => (
@@ -316,7 +341,6 @@ const stiller = StyleSheet.create({
   dagarcikBaslik: { flexDirection: 'row', alignItems: 'center' },
   sayilar: { flexDirection: 'row', justifyContent: 'space-between', gap: 4 },
   sayi: { flex: 1, alignItems: 'center', gap: 2 },
-  ayarSatiri: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   cipler: { flexDirection: 'row', gap: 8, flexWrap: 'wrap' },
   sayfa: { gap: 12, paddingBottom: 16 },
   paketGirisi: {
@@ -343,5 +367,9 @@ const stiller = StyleSheet.create({
     borderRadius: olcu.kose.kart,
     padding: olcu.kartIci,
   },
+  turSatiri: { gap: 4 },
+  turUst: { flexDirection: 'row', alignItems: 'center', gap: 8 },
+  cubuk: { height: 8, borderRadius: 4, backgroundColor: renk.cizgi, overflow: 'hidden' },
+  cubukDolu: { height: 8, borderRadius: 4, backgroundColor: renk.ana },
   esnek: { flex: 1 },
 });

@@ -2,7 +2,9 @@ import {
   atla,
   BOS_TEKRAR,
   bugunkuKartlar,
+  fiilCiftleri,
   grupSayilari,
+  turDagilimi,
   izGorunumu,
   ogrenmeGrubu,
   bugunMetni,
@@ -128,23 +130,44 @@ describe('Paket (P-138)', () => {
   });
 });
 
-describe('Dağarcık metni (P-138, P-142)', () => {
-  it('gruplara göre: yazabildiğim, anlamını bildiğim, bilmediğim, yeni', () => {
+describe('Dağarcık metni (P-138, P-143)', () => {
+  it('gruplara göre: bildiğim (yazabildiğim), öğreniyorum, yeni; türe göre özet', () => {
     const m = dagarcikMetni(
       [
-        k(1, { kelime: 'да', sonraki: BUGUN, aralik: 3, yazim: { ...BOS_TEKRAR, aralik: 1, sonraki: BUGUN } }),
-        k(2, { kelime: 'нет' }),
-        k(3, { kelime: 'дом', sonraki: BUGUN, aralik: 1 }),
-        k(4, { kelime: 'сыр', sonraki: BUGUN, aralik: 0, hata: 1 }),
+        k(1, {
+          kelime: 'да',
+          tur: 'ifade',
+          sonraki: BUGUN,
+          aralik: 3,
+          yazim: { ...BOS_TEKRAR, aralik: 1, sonraki: BUGUN },
+        }),
+        k(2, { kelime: 'нет', tur: 'ifade' }),
+        k(3, { kelime: 'дом', tur: 'isim', sonraki: BUGUN, aralik: 1 }),
       ],
       'ru',
       BUGUN,
     );
     expect(m).toContain('Rusça dağarcığım');
-    expect(m).toContain('Yazabildiğim (1):\nда');
-    expect(m).toContain('Anlamını bildiğim (1):\nдом');
-    expect(m).toContain('Bilmediğim (1):\nсыр');
+    expect(m).toContain('Türe göre bildiklerim: İsim 0/1 · Kalıp, ifade 1/2');
+    expect(m).toContain('Bildiğim (1):\nда');
+    expect(m).toContain('Öğreniyorum (1):\nдом');
     expect(m).toContain('Yeni (1):\nнет');
+  });
+
+  it('türe göre dağılım ve fiil çiftleri', () => {
+    const bil = { ...BOS_TEKRAR, aralik: 3, sonraki: BUGUN };
+    const liste = [
+      k(1, { tur: 'fiil', not: 'tamamlanmış: прочита́ть', yazim: bil }),
+      k(2, { tur: 'fiil', not: 'я могу́' }),
+      k(3, { tur: 'fiil', not: 'süren: дава́ть' }),
+      k(4, { tur: 'edat', yazim: bil }),
+      k(5, { tur: 'bağlaç' }),
+    ];
+    expect(turDagilimi(liste)).toEqual([
+      { ad: 'Fiil', toplam: 3, bildigim: 1 },
+      { ad: 'Edat, bağlaç', toplam: 2, bildigim: 1 },
+    ]);
+    expect(fiilCiftleri(liste)).toEqual({ toplam: 2, bildigim: 1 });
   });
 });
 
@@ -155,8 +178,9 @@ describe('Yazımın takvimi (P-142)', () => {
     expect(bugunkuKartlar([izGorunumu(y, 'yazim')], BUGUN, 10)).toHaveLength(1);
     const a = atla(y.yazim, BUGUN);
     expect(a).toMatchObject({ gorulme: 0, hata: 0, aralik: 0, sonraki: '2026-12-11', ilk: BUGUN });
-    expect(ogrenmeGrubu({ ...y, yazim: a })).toBe('anlam');
-    expect(ogrenmeGrubu(k(2, { yazim: a }))).toBe('bilmiyor');
-    expect(grupSayilari([y, k(2)])).toEqual({ yazabiliyor: 0, anlam: 1, bilmiyor: 0, yeni: 1 });
+    // P-143: yazmadan bilinmez; anlamda bilinen ama yazılmamış "Öğreniyorum".
+    expect(ogrenmeGrubu({ ...y, yazim: a })).toBe('ogreniyor');
+    expect(ogrenmeGrubu(k(2, { yazim: a }))).toBe('ogreniyor');
+    expect(grupSayilari([y, k(2)])).toEqual({ bildigim: 0, ogreniyor: 1, yeni: 1 });
   });
 });

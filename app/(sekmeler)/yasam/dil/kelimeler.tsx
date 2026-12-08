@@ -22,7 +22,7 @@ import { useVeri } from '@/veri/VeriSaglayici';
 
 const DIL: DilKodu = 'ru';
 /** P-142: önce çalışılması gerekenler. */
-const SIRA: OgrenmeGrubu[] = ['bilmiyor', 'anlam', 'yazabiliyor', 'yeni'];
+const SIRA: OgrenmeGrubu[] = ['ogreniyor', 'bildigim', 'yeni'];
 
 export default function Kelimelerim() {
   const { kapi } = useVeri();
