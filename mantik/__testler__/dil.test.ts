@@ -90,6 +90,8 @@ describe('Aralıklı tekrar (P-138)', () => {
     expect(r.map((x) => x.id)).toEqual(['k3', 'k1', 'k5', 'k6']);
     expect(bugunMetni(r)).toBe('2 tekrar · 2 yeni');
     expect(bugunMetni([])).toBe('Bugünlük bitti');
+    // P-141: 0 sınırsız.
+    expect(bugunkuKartlar(liste, BUGUN, 0).map((x) => x.id)).toEqual(['k3', 'k1', 'k5', 'k6', 'k7']);
   });
 
   it('Tekrar denen kart birkaç kart sonra yeniden gelir', () => {

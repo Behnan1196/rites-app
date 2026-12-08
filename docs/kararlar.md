@@ -912,3 +912,8 @@ Kart modelinin bir sonraki adımı. Çeşitler alan alan tasarlanır; pilotta il
 - **Paketleri Claude yazar:** ürün sahibi Supabase bağlayıcısını bağlar; Claude yalnız dil tablolarına yazar. — Ürün sahibi (P-139); sınır: Öneri
 - **İlerleme sunucuda (istisna):** oturum açıksa dağarcık (kelime, anlam, paket, durum, ara, tekrar sayısı, sıradaki gün) `dil_ilerleme` tablosuna yazılır; yalnız kişinin kendisi okur (bağlayıcıyla Claude da). Değişince 4 sn sonra tamamı tek işlemde yazılır (telefonda olmayan silinir). "Kişisel veri telefonda" ilkesine ürün sahibinin onayıyla istisna; sağlık verisi değil. Telefon yine asıl yer; sunucudaki kopya okumak için. — Ürün sahibi (P-139)
 - **Apple ITMS-90725:** Nisan 2027'den sonra yüklenen derlemeler iOS 27 SDK (Xcode 27) ile yapılmalı. Şimdilik bir şey gerekmez; o tarihten önce EAS derleme görüntüsü / Expo SDK güncellenecek. — Not (P-139)
+
+## Dil: günde yeni kelime sınırsız; sesin başı (8 Aralık, P-141)
+
+- **Günde yeni kelime:** 5 · 10 · 20 · 50 · **Sınırsız** (ayarda 0). 15 kalktı. — Ürün sahibi (P-141: sınırsız); seçenekler: Öneri
+- **Sesin başı hâlâ kesiliyordu:** telefonun ses çıkışı uykudan uyanırken ilk sesin başı gidiyor. Her okumadan önce duyulmayan (ses düzeyi 0) kısa bir okuma çıkışı uyandırır, asıl metin ardından gelir. Telefonda denenecek; yetmezse pakete ses dosyası. — Öneri (P-141)

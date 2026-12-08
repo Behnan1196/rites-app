@@ -49,7 +49,13 @@ export const DURUM_ADI: Record<KelimeDurumu, string> = {
 
 export const CINS_ADI: Record<string, string> = { e: 'eril', d: 'dişil', n: 'nötr' };
 
-export const GUNLUK_YENI_SECENEKLERI = [5, 10, 15, 20] as const;
+/** P-141: 0 = sınırsız. */
+export const GUNLUK_YENI_SECENEKLERI = [5, 10, 20, 50, 0] as const;
+export const SINIRSIZ = 0;
+
+export function gunlukYeniMetni(n: number): string {
+  return n <= SINIRSIZ ? 'Sınırsız' : String(n);
+}
 export const VARSAYILAN_GUNLUK_YENI = 10;
 
 /** Biliyorum sayılması için en az ara (gün). */
@@ -132,7 +138,7 @@ export function bugunkuKartlar(kelimeler: readonly Kelime[], bugun: Gun, gunlukY
     .filter((k) => vadesiGeldiMi(k, bugun))
     .sort((a, b) => (a.sonraki! < b.sonraki! ? -1 : a.sonraki! > b.sonraki! ? 1 : a.sira - b.sira));
   const bugunBaslanan = kelimeler.filter((k) => k.ilk === bugun).length;
-  const kalan = Math.max(0, gunlukYeni - bugunBaslanan);
+  const kalan = gunlukYeni <= SINIRSIZ ? Infinity : Math.max(0, gunlukYeni - bugunBaslanan);
   const yeniler = kelimeler
     .filter((k) => k.sonraki === null)
     .sort((a, b) => a.sira - b.sira)

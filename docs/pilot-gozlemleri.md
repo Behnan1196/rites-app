@@ -716,3 +716,8 @@ Sonuç: → kararlar.md (Dil: sunucuda paketler ve ilerleme). Ses: önceki okuma
 Ne dedi: "Tamam, supabase'i de bağladım"
 Nerede: Supabase (dil tabloları)
 Sonuç: Tablolar kurulmuştu; ilerleme sunucuya gelmiş (30 kelime, 12'si çalışılmış). İlk paket "Temel 1" (100 kelime) `dil_paket`e yazıldı; kaynak `sunucu/dil-paketleri/`.
+
+### P-141 · 8 Aralık 2026 · Behnan · iPhone, 1.6.0 (14)
+Ne dedi: "Güzel, yalnız günde en fazla 20 sınırına takıldım, sınırsız seçeneği de olabilir. Hala sesler eksik gelebiliyor, örnekleri de ilk çalıştırışta eksik olabiliyor."
+Nerede: Rusça › Günde yeni kelime; çalışma (ses)
+Sonuç: → kararlar.md (Dil: sınırsız; sesin başı). P-139'daki bekleme yetmedi.

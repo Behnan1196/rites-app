@@ -24,6 +24,7 @@ import {
   DURUM_ADI,
   durumSayilari,
   GUNLUK_YENI_SECENEKLERI,
+  gunlukYeniMetni,
   paketOku,
   VARSAYILAN_GUNLUK_YENI,
   type DilKodu,
@@ -191,7 +192,7 @@ export default function Rusca() {
               {GUNLUK_YENI_SECENEKLERI.map((n) => (
                 <SecenekHapi
                   key={n}
-                  etiket={String(n)}
+                  etiket={gunlukYeniMetni(n)}
                   secili={gunlukYeni === n}
                   onPress={() => void ayarYaz(kapi, 'dil_gunluk_yeni', n)}
                 />
