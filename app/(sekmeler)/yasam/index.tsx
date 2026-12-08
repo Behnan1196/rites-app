@@ -13,7 +13,7 @@ import { Yazi } from '@/bilesen/Yazi';
 import { ProgramSatiri } from '@/bilesen/yasam/parcalar';
 import { useProgramFormu } from '@/bilesen/yasam/ProgramFormu';
 import { useProgramlar } from '@/bilesen/yasam/useProgramlar';
-import { bugunkuKartlar, bugunMetni, VARSAYILAN_GUNLUK_YENI } from '@/mantik/dil';
+import { bugunkuKartlar, bugunMetni, izGorunumu, VARSAYILAN_GUNLUK_YENI } from '@/mantik/dil';
 import { kutuphaneSayiMetni } from '@/mantik/kutuphane';
 import { yildizMetni } from '@/mantik/program';
 import { kelimeler } from '@/veri/dil';
@@ -30,10 +30,17 @@ export default function Programlar() {
   const bugunGun = useBugun();
   const rusca = useSorgu(['dil'], (o) => kelimeler(o, 'ru'), []).veri ?? [];
   const gunlukYeni = useAyar('dil_gunluk_yeni').veri ?? VARSAYILAN_GUNLUK_YENI;
+  const ruscaIz = useAyar('dil_yazma').veri === true ? 'yazim' : 'anlam';
   const ruscaMetni =
     rusca.length === 0
       ? 'Kelime kartlarıyla kendi kendine dil çalışması'
-      : `Bugün: ${bugunMetni(bugunkuKartlar(rusca, bugunGun, gunlukYeni))} · ${rusca.length} kelime`;
+      : `Bugün: ${bugunMetni(
+          bugunkuKartlar(
+            rusca.map((k) => izGorunumu(k, ruscaIz)),
+            bugunGun,
+            gunlukYeni,
+          ),
+        )} · ${rusca.length} kelime`;
   const programFormu = useProgramFormu((id) => router.push({ pathname: '/yasam/program/[id]', params: { id } }));
 
   const uygulananlar = ozetler.filter((o) => o.durum === 'uygulaniyor');

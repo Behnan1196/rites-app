@@ -5,7 +5,7 @@ import { paketOku } from '@/mantik/dil';
 import { DENEME_PAKETI } from '@/mantik/dilPaketleri';
 import { YEDEK_TABLOLARI } from '@/mantik/yedek';
 
-import { cevapYaz, kelimeler, kelimeyiSifirla, paketiEkle } from '../dil';
+import { atlaYaz, cevapYaz, kelimeler, kelimeyiSifirla, paketiEkle } from '../dil';
 import { gocleriUygula } from '../gocler';
 import { kapiOlustur, okuyucuOlustur, type Kapi, type Okuyucu } from '../kapi';
 import { yayinOlustur } from '../yayin';
@@ -40,8 +40,19 @@ describe('Dil kelimeleri (P-138)', () => {
     const [k] = await kelimeler(oku, 'ru');
     await cevapYaz(kapi, oku, k!.id, true, BUGUN);
     expect((await kelimeler(oku, 'ru'))[0]).toMatchObject({ aralik: 3, sonraki: '2026-12-11', ilk: BUGUN });
+    // P-142: yazım ayrı takvim.
+    await cevapYaz(kapi, oku, k!.id, false, BUGUN, 'yazim');
+    expect((await kelimeler(oku, 'ru'))[0]).toMatchObject({ aralik: 3, yazim: { aralik: 0, hata: 1, sonraki: BUGUN } });
+    await atlaYaz(kapi, oku, k!.id, BUGUN);
+    expect((await kelimeler(oku, 'ru'))[0]!.yazim).toMatchObject({ hata: 1, sonraki: '2026-12-11' });
     await kelimeyiSifirla(kapi, k!.id);
-    expect((await kelimeler(oku, 'ru'))[0]).toMatchObject({ aralik: 0, sonraki: null, ilk: null, gorulme: 0 });
+    expect((await kelimeler(oku, 'ru'))[0]).toMatchObject({
+      aralik: 0,
+      sonraki: null,
+      ilk: null,
+      gorulme: 0,
+      yazim: { gorulme: 0, sonraki: null },
+    });
     expect(YEDEK_TABLOLARI).toContain('dil_kelime');
   });
 });

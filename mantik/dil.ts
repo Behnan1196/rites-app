@@ -36,6 +36,24 @@ export interface Kelime extends KelimeBilgisi {
   sonraki: Gun | null;
   /** İlk çalışıldığı gün (günlük yeni kelime sınırı için). */
   ilk: Gun | null;
+  /** P-142: yazımın ayrı tekrar takvimi (Yazarak çalış). Üstteki alanlar anlamın takvimi. */
+  yazim: TekrarAlanlari;
+}
+
+/** Hangi takvim: anlam (dinle, göster) ya da yazım (dinle, yaz). */
+export type Iz = 'anlam' | 'yazim';
+
+export const BOS_TEKRAR: TekrarAlanlari = { gorulme: 0, hata: 0, aralik: 0, sonraki: null, ilk: null };
+
+/** Kelimeyi seçilen takvimin alanlarıyla verir (yazımda tekrar alanları yazımınkiler). */
+export function izGorunumu(k: Kelime, iz: Iz): Kelime {
+  return iz === 'anlam' ? k : { ...k, ...k.yazim };
+}
+
+export function izAlanlari(k: Kelime, iz: Iz): TekrarAlanlari {
+  return iz === 'anlam'
+    ? { gorulme: k.gorulme, hata: k.hata, aralik: k.aralik, sonraki: k.sonraki, ilk: k.ilk }
+    : k.yazim;
 }
 
 export type KelimeDurumu = 'yeni' | 'ogreniyor' | 'biliyor' | 'zor';
@@ -108,7 +126,49 @@ export function harfKarsilastir(
 
 // ── Aralıklı tekrar ────────────────────────────────────────────────────────
 
-export type TekrarAlanlari = Pick<Kelime, 'gorulme' | 'hata' | 'aralik' | 'sonraki' | 'ilk'>;
+export interface TekrarAlanlari {
+  gorulme: number;
+  hata: number;
+  aralik: number;
+  sonraki: Gun | null;
+  ilk: Gun | null;
+}
+
+/** P-142: "Atla" (yazımını henüz bilmiyorum): denenmiş sayılmaz, birkaç gün sonra yeniden sorulur. */
+export const ATLA_ARALIK = 3;
+
+export function atla(k: TekrarAlanlari, bugun: Gun): TekrarAlanlari {
+  return { ...k, aralik: 0, sonraki: gunEkle(bugun, ATLA_ARALIK), ilk: k.ilk ?? bugun };
+}
+
+/** P-142: istatistik ve Kelimelerim grupları. */
+export type OgrenmeGrubu = 'yazabiliyor' | 'anlam' | 'bilmiyor' | 'yeni';
+
+export const GRUPLAR: OgrenmeGrubu[] = ['yazabiliyor', 'anlam', 'bilmiyor', 'yeni'];
+
+export const GRUP_ADI: Record<OgrenmeGrubu, string> = {
+  yazabiliyor: 'Yazabildiğim',
+  anlam: 'Anlamını bildiğim',
+  bilmiyor: 'Bilmediğim',
+  yeni: 'Yeni',
+};
+
+/**
+ * Son cevaplara göre: yazımda son cevap doğruysa "Yazabildiğim"; değilse anlamda son cevap
+ * Biliyorum'sa "Anlamını bildiğim"; hiç cevaplanmadıysa "Yeni"; öbürleri "Bilmediğim".
+ */
+export function ogrenmeGrubu(k: Kelime): OgrenmeGrubu {
+  if (k.yazim.aralik > 0) return 'yazabiliyor';
+  if (k.aralik > 0) return 'anlam';
+  if (k.sonraki === null && k.yazim.sonraki === null) return 'yeni';
+  return 'bilmiyor';
+}
+
+export function grupSayilari(kelimeler: readonly Kelime[]): Record<OgrenmeGrubu, number> {
+  const s: Record<OgrenmeGrubu, number> = { yazabiliyor: 0, anlam: 0, bilmiyor: 0, yeni: 0 };
+  for (const k of kelimeler) s[ogrenmeGrubu(k)]++;
+  return s;
+}
 
 /** Cevaba göre kelimenin yeni tekrar durumu. */
 export function cevapla(k: TekrarAlanlari, biliyorum: boolean, bugun: Gun): TekrarAlanlari {
@@ -234,14 +294,14 @@ export function durumSayilari(kelimeler: readonly Kelime[]): Record<KelimeDurumu
   return s;
 }
 
-/** Claude'a yapıştırılacak dağarcık metni (kelimeler vurgulu, paket sırasıyla). */
+/** Claude'a yapıştırılacak dağarcık metni (kelimeler vurgulu, paket sırasıyla; P-142 grupları). */
 export function dagarcikMetni(kelimeler: readonly Kelime[], dil: DilKodu, bugun: Gun): string {
   const sirali = [...kelimeler].sort((a, b) => a.sira - b.sira);
   const satirlar = [`${DIL_ADI[dil]} dağarcığım (Rites, ${uzunTarih(bugun)}) · ${kelimeler.length} kelime`];
-  for (const d of ['biliyor', 'ogreniyor', 'zor', 'yeni'] as const) {
-    const grup = sirali.filter((k) => kelimeDurumu(k) === d);
+  for (const g of GRUPLAR) {
+    const grup = sirali.filter((k) => ogrenmeGrubu(k) === g);
     if (grup.length === 0) continue;
-    satirlar.push('', `${DURUM_ADI[d]} (${grup.length}):`, grup.map((k) => k.kelime).join(', '));
+    satirlar.push('', `${GRUP_ADI[g]} (${grup.length}):`, grup.map((k) => k.kelime).join(', '));
   }
   return satirlar.join('\n');
 }
@@ -255,6 +315,11 @@ export interface IlerlemeSatiri {
   anlam: string;
   paket: string;
   durum: KelimeDurumu;
+  /** P-142 */
+  grup: OgrenmeGrubu;
+  yazim_aralik: number;
+  yazim_hata: number;
+  yazim_sonraki: Gun | null;
   aralik: number;
   gorulme: number;
   hata: number;
@@ -268,6 +333,10 @@ export function ilerlemeSatirlari(kelimeler: readonly Kelime[]): IlerlemeSatiri[
     anlam: k.anlam,
     paket: k.paket,
     durum: kelimeDurumu(k),
+    grup: ogrenmeGrubu(k),
+    yazim_aralik: k.yazim.aralik,
+    yazim_hata: k.yazim.hata,
+    yazim_sonraki: k.yazim.sonraki,
     aralik: k.aralik,
     gorulme: k.gorulme,
     hata: k.hata,

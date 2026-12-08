@@ -1,5 +1,10 @@
 import {
+  atla,
+  BOS_TEKRAR,
   bugunkuKartlar,
+  grupSayilari,
+  izGorunumu,
+  ogrenmeGrubu,
   bugunMetni,
   cevapla,
   dagarcikMetni,
@@ -35,6 +40,7 @@ function k(sira: number, ek: Partial<Kelime> = {}): Kelime {
     aralik: 0,
     sonraki: null,
     ilk: null,
+    yazim: BOS_TEKRAR,
     ...ek,
   };
 }
@@ -122,21 +128,35 @@ describe('Paket (P-138)', () => {
   });
 });
 
-describe('Dağarcık metni (P-138)', () => {
-  it('durumlara göre gruplanır', () => {
+describe('Dağarcık metni (P-138, P-142)', () => {
+  it('gruplara göre: yazabildiğim, anlamını bildiğim, bilmediğim, yeni', () => {
     const m = dagarcikMetni(
       [
-        k(1, { kelime: 'да', sonraki: BUGUN, aralik: 8 }),
+        k(1, { kelime: 'да', sonraki: BUGUN, aralik: 3, yazim: { ...BOS_TEKRAR, aralik: 1, sonraki: BUGUN } }),
         k(2, { kelime: 'нет' }),
         k(3, { kelime: 'дом', sonraki: BUGUN, aralik: 1 }),
+        k(4, { kelime: 'сыр', sonraki: BUGUN, aralik: 0, hata: 1 }),
       ],
       'ru',
       BUGUN,
     );
     expect(m).toContain('Rusça dağarcığım');
-    expect(m).toContain('Biliyorum (1):\nда');
-    expect(m).toContain('Öğreniyorum (1):\nдом');
-    expect(m).toContain('Henüz görmediklerim (1):\nнет');
-    expect(m).not.toContain('Zorlandıklarım');
+    expect(m).toContain('Yazabildiğim (1):\nда');
+    expect(m).toContain('Anlamını bildiğim (1):\nдом');
+    expect(m).toContain('Bilmediğim (1):\nсыр');
+    expect(m).toContain('Yeni (1):\nнет');
+  });
+});
+
+describe('Yazımın takvimi (P-142)', () => {
+  it('yazım ayrı takvim; atla denenmiş sayılmaz, 3 gün sonra', () => {
+    const y = k(1, { sonraki: '2026-12-20', aralik: 8, yazim: { ...BOS_TEKRAR } });
+    expect(bugunkuKartlar([y], BUGUN, 10)).toHaveLength(0);
+    expect(bugunkuKartlar([izGorunumu(y, 'yazim')], BUGUN, 10)).toHaveLength(1);
+    const a = atla(y.yazim, BUGUN);
+    expect(a).toMatchObject({ gorulme: 0, hata: 0, aralik: 0, sonraki: '2026-12-11', ilk: BUGUN });
+    expect(ogrenmeGrubu({ ...y, yazim: a })).toBe('anlam');
+    expect(ogrenmeGrubu(k(2, { yazim: a }))).toBe('bilmiyor');
+    expect(grupSayilari([y, k(2)])).toEqual({ yazabiliyor: 0, anlam: 1, bilmiyor: 0, yeni: 1 });
   });
 });

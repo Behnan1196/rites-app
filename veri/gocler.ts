@@ -423,6 +423,17 @@ export const GOCLER: readonly Goc[] = [
       CREATE UNIQUE INDEX IF NOT EXISTS dil_kelime_sade ON dil_kelime (dil, sade);
     `,
   },
+  {
+    // P-142 (8 Aralık): yazımın ayrı tekrar takvimi (Yazarak çalış); anlamınki eski sütunlarda.
+    surum: 35,
+    sql: `
+      ALTER TABLE dil_kelime ADD COLUMN y_gorulme INTEGER NOT NULL DEFAULT 0;
+      ALTER TABLE dil_kelime ADD COLUMN y_hata INTEGER NOT NULL DEFAULT 0;
+      ALTER TABLE dil_kelime ADD COLUMN y_aralik INTEGER NOT NULL DEFAULT 0;
+      ALTER TABLE dil_kelime ADD COLUMN y_sonraki TEXT;
+      ALTER TABLE dil_kelime ADD COLUMN y_ilk TEXT;
+    `,
+  },
 ];
 
 /** Göç listesi 1'den başlayıp birer birer artıyor mu? (Yazım hatasına karşı.) */

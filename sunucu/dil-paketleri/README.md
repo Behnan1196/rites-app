@@ -4,8 +4,9 @@ Supabase'deki `dil_paket` / `dil_paket_kelime` tablolarının kaynağı. Her dos
 
 `kelime | anlam | tür | cins (e/d/n) | örnek | örneğin anlamı | not`
 
-Yazmadan önce denetim (depo kökünden): `python3 sunucu/dil-paketleri/denetle.py sunucu/dil-paketleri/ru-temel-1.txt` (Latin harf, vurgu, tür, cins, tekrar ve deneme paketindeki kelimeler).
+Yazmadan önce denetim (depo kökünden): `python3 sunucu/dil-paketleri/denetle.py sunucu/dil-paketleri/ru-temel-2.txt` (Latin harf, vurgu, tür, cins, tekrar; deneme paketinde ve öbür paketlerde olan kelimeler). SQL: `python3 sql.py ru-temel-2.txt ru-temel-2 "Temel 2" "açıklama" 2`.
 
 | Paket | Kimlik | Kelime | İçerik |
 |---|---|---|---|
 | Temel 1 | `ru-temel-1` | 100 | Zamirler, soru sözcükleri, sayılar, aile, yiyecek ve sık fiiller |
+| Temel 2 | `ru-temel-2` | 100 | Günlük işler ve kısa sohbet: selamlaşma, gün ve zaman, ev, sık fiiller |

@@ -1,7 +1,8 @@
 // Dil çalışması (P-138; `docs/dil-ogrenimi.md` §2): bugünkü kartlar tek tek. Kart açılınca kelime
 // okunur (Dinle); yazma açıksa klavyeyle yazılır ve denetlenir; Göster'de kelime vurgulu, anlamı,
 // türü, cinsiyeti, örnek cümle ve Türkçesi. Biliyorum / Tekrar; "Tekrar" denen kart birkaç kart
-// sonra yeniden gelir. Bitince kısa özet.
+// sonra yeniden gelir. Bitince kısa özet. P-142: Yazarak çalış açıksa yazımın ayrı takvimi;
+// seçenekler Atla (yazımını henüz bilmiyorum; birkaç gün sonra) · Göster (öğren, yeniden sorulur) · Denetle.
 
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { router } from 'expo-router';
@@ -18,14 +19,16 @@ import {
   bugunkuKartlar,
   DIL_ADI,
   harfKarsilastir,
+  izGorunumu,
   siraIlerlet,
   turMetni,
   VARSAYILAN_GUNLUK_YENI,
   yaziDogruMu,
   type DilKodu,
+  type Iz,
   type Kelime,
 } from '@/mantik/dil';
-import { cevapYaz, kelimeler } from '@/veri/dil';
+import { atlaYaz, cevapYaz, kelimeler } from '@/veri/dil';
 import { useAyar, useSorgu } from '@/veri/kancalar';
 import { useBugun } from '@/veri/useBugun';
 import { useVeri } from '@/veri/VeriSaglayici';
@@ -40,9 +43,11 @@ export default function DilCalismasi() {
   const ust = useSafeAreaInsets();
   const liste = useSorgu(['dil'], (o) => kelimeler(o, DIL), []);
   const gunlukYeni = useAyar('dil_gunluk_yeni');
-  const yazma = useAyar('dil_yazma').veri === true;
+  const yazmaAyari = useAyar('dil_yazma');
 
   const [sira, setSira] = useState<string[] | null>(null);
+  const [iz, setIz] = useState<Iz>('anlam');
+  const [atlanan, setAtlanan] = useState(0);
   const [toplam, setToplam] = useState(0);
   const [ilkSeferde, setIlkSeferde] = useState(0);
   const [tekrarlanan, setTekrarlanan] = useState<string[]>([]);
@@ -51,11 +56,18 @@ export default function DilCalismasi() {
   const [yaziSonucu, setYaziSonucu] = useState<boolean | null>(null);
 
   // Çalışma sırası bir kez, veri gelince kurulur (sonraki cevaplar sırayı değiştirmesin).
-  if (sira === null && !liste.yukleniyor && !gunlukYeni.yukleniyor) {
-    const kartlar = bugunkuKartlar(liste.veri, bugun, gunlukYeni.veri ?? VARSAYILAN_GUNLUK_YENI);
+  if (sira === null && !liste.yukleniyor && !gunlukYeni.yukleniyor && !yazmaAyari.yukleniyor) {
+    const secilen: Iz = yazmaAyari.veri === true ? 'yazim' : 'anlam';
+    const kartlar = bugunkuKartlar(
+      liste.veri.map((k) => izGorunumu(k, secilen)),
+      bugun,
+      gunlukYeni.veri ?? VARSAYILAN_GUNLUK_YENI,
+    );
+    setIz(secilen);
     setSira(kartlar.map((k) => k.id));
     setToplam(kartlar.length);
   }
+  const yazma = iz === 'yazim';
 
   const kelimeHaritasi = new Map((liste.veri ?? []).map((k) => [k.id, k]));
   const simdiki: Kelime | undefined = sira?.[0] ? kelimeHaritasi.get(sira[0]) : undefined;
@@ -70,12 +82,21 @@ export default function DilCalismasi() {
 
   const cevap = (biliyorum: boolean) => {
     if (!simdiki || !sira) return;
-    void cevapYaz(kapi, oku, simdiki.id, biliyorum, bugun);
+    void cevapYaz(kapi, oku, simdiki.id, biliyorum, bugun, iz);
     const ilkKez = !tekrarlanan.includes(simdiki.id);
     if (biliyorum && ilkKez) setIlkSeferde((n) => n + 1);
     if (!biliyorum && ilkKez) setTekrarlanan((t) => [...t, simdiki.id]);
     setSira(siraIlerlet(sira, simdiki.id, biliyorum));
     setAsama('dinle');
+    setYazilan('');
+    setYaziSonucu(null);
+  };
+
+  const atlaBunu = () => {
+    if (!simdiki || !sira) return;
+    void atlaYaz(kapi, oku, simdiki.id, bugun);
+    setAtlanan((n) => n + 1);
+    setSira(siraIlerlet(sira, simdiki.id, true));
     setYazilan('');
     setYaziSonucu(null);
   };
@@ -120,7 +141,14 @@ export default function DilCalismasi() {
           <View style={stiller.bitis}>
             <Ionicons name="checkmark-circle" size={56} color={renk.ana} />
             <Yazi tur="bolumBasligi">Bugünlük bitti</Yazi>
-            <Yazi>{`${toplam} kelime çalıştın; ${ilkSeferde} tanesini ilk seferde bildin.`}</Yazi>
+            <Yazi>
+              {yazma
+                ? `${toplam} kelime; ${ilkSeferde} tanesini ilk seferde doğru yazdın.`
+                : `${toplam} kelime çalıştın; ${ilkSeferde} tanesini ilk seferde bildin.`}
+            </Yazi>
+            {atlanan > 0 && (
+              <Yazi tur="ikincil">{`${atlanan} kelimeyi atladın; birkaç gün sonra yeniden sorulacak.`}</Yazi>
+            )}
             {tekrarlanan.length > 0 && (
               <Yazi tur="ikincil">{`${tekrarlanan.length} kelime yarın yeniden gelecek.`}</Yazi>
             )}
@@ -130,9 +158,9 @@ export default function DilCalismasi() {
 
         {simdiki && (
           <View style={stiller.kart}>
-            {simdiki.sonraki === null && (
+            {(yazma || izGorunumu(simdiki, iz).sonraki === null) && (
               <Yazi tur="kutuBasligi" renk={renk.vurguYazi} style={stiller.ortala}>
-                Yeni kelime
+                {yazma ? (izGorunumu(simdiki, iz).sonraki === null ? 'Yazım · ilk kez' : 'Yazım') : 'Yeni kelime'}
               </Yazi>
             )}
 
@@ -179,7 +207,14 @@ export default function DilCalismasi() {
                 />
                 <Yazi tur="etiket">Klavyeyi 🌐 ile Rusçaya çevir. Vurgu işareti gerekmez.</Yazi>
                 <View style={stiller.ikili}>
-                  <Dugme tur="ikincil" etiket="Bilmiyorum" onPress={() => setAsama('goster')} style={stiller.esnek} />
+                  <Dugme
+                    tur="ikincil"
+                    etiket="Atla"
+                    onPress={atlaBunu}
+                    style={stiller.esnek}
+                    erisimIpucu="Yazımını henüz bilmiyorum; birkaç gün sonra yeniden sor"
+                  />
+                  <Dugme tur="ikincil" etiket="Göster" onPress={() => setAsama('goster')} style={stiller.esnek} />
                   <Dugme tur="ana" etiket="Denetle" onPress={denetle} pasif={!yazilan.trim()} style={stiller.esnek} />
                 </View>
               </View>
@@ -239,7 +274,10 @@ export default function DilCalismasi() {
                   </RusYazi>
                 )}
 
-                {yaziSonucu === null ? (
+                {yazma && yaziSonucu === null ? (
+                  // Yazmadan gösterildi: yazımda "Tekrar" sayılır, birkaç kart sonra yeniden yazılır.
+                  <Dugme tur="ana" etiket="Devam" onPress={() => cevap(false)} />
+                ) : yaziSonucu === null ? (
                   <View style={stiller.ikili}>
                     <Dugme tur="ikincil" etiket="Tekrar" onPress={() => cevap(false)} style={stiller.esnek} />
                     <Dugme tur="ana" etiket="Biliyorum" onPress={() => cevap(true)} style={stiller.esnek} />

@@ -21,15 +21,16 @@ import {
   bugunkuKartlar,
   bugunMetni,
   dagarcikMetni,
-  DURUM_ADI,
-  durumSayilari,
+  GRUP_ADI,
+  GRUPLAR,
+  grupSayilari,
+  izGorunumu,
   GUNLUK_YENI_SECENEKLERI,
   gunlukYeniMetni,
   paketOku,
   VARSAYILAN_GUNLUK_YENI,
   type DilKodu,
   type Kelime,
-  type KelimeDurumu,
   type Paket,
 } from '@/mantik/dil';
 import { DENEME_PAKETI, DENEME_PAKETI_ADI } from '@/mantik/dilPaketleri';
@@ -45,14 +46,15 @@ import { useBugun } from '@/veri/useBugun';
 import { useVeri } from '@/veri/VeriSaglayici';
 
 const DIL: DilKodu = 'ru';
-const DURUMLAR: KelimeDurumu[] = ['biliyor', 'ogreniyor', 'zor', 'yeni'];
 /** İlerleme değişince sunucuya yazmadan önce bekleme (çalışırken her cevapta gitmesin). */
 const ESITLEME_BEKLEMESI = 4000;
 /** Son gönderilen dağarcığın imzası (ekran yeniden açılınca aynısı gitmesin). */
 let sonImza = '';
 
 function imza(kelimeler: readonly Kelime[]): string {
-  return kelimeler.map((k) => `${k.id}:${k.aralik}:${k.hata}:${k.sonraki ?? ''}`).join('|');
+  return kelimeler
+    .map((k) => `${k.id}:${k.aralik}:${k.hata}:${k.sonraki ?? ''}:${k.yazim.aralik}:${k.yazim.hata}:${k.yazim.sonraki ?? ''}`)
+    .join('|');
 }
 
 /** P-139: oturum açıksa dağarcık değişince ilerleme sunucuya yazılır. */
@@ -92,8 +94,13 @@ export default function Rusca() {
 
   const hepsi = liste.veri ?? [];
   const eklenenPaketler = new Set(hepsi.map((k) => k.paket));
-  const bugunku = bugunkuKartlar(hepsi, bugun, gunlukYeni);
-  const sayilar = durumSayilari(hepsi);
+  // P-142: Yazarak çalış açıksa bugünkü kartlar yazımın takviminden.
+  const bugunku = bugunkuKartlar(
+    hepsi.map((k) => izGorunumu(k, yazma ? 'yazim' : 'anlam')),
+    bugun,
+    gunlukYeni,
+  );
+  const sayilar = grupSayilari(hepsi);
   const denemeVar = hepsi.some((k) => k.paket === DENEME_PAKETI_ADI);
   const okunan = metin.trim() ? paketOku(metin) : null;
 
@@ -142,7 +149,7 @@ export default function Rusca() {
       {hepsi.length > 0 && (
         <>
           <Bolum style={stiller.bolum}>
-            <Yazi tur="kutuBasligi">Bugün</Yazi>
+            <Yazi tur="kutuBasligi">{yazma ? 'Bugün · yazarak' : 'Bugün'}</Yazi>
             <Yazi tur="bolumBasligi">{bugunMetni(bugunku)}</Yazi>
             <Dugme
               tur="ana"
@@ -155,7 +162,7 @@ export default function Rusca() {
           <Pressable
             onPress={() => router.push('/yasam/dil/kelimeler')}
             accessibilityRole="button"
-            accessibilityLabel={`Kelimelerim: ${DURUMLAR.map((d) => `${DURUM_ADI[d]} ${sayilar[d]}`).join(', ')}`}
+            accessibilityLabel={`Kelimelerim: ${GRUPLAR.map((g) => `${GRUP_ADI[g]} ${sayilar[g]}`).join(', ')}`}
             style={({ pressed }) => [stiller.dagarcik, pressed && { opacity: 0.75 }]}
           >
             <View style={stiller.dagarcikBaslik}>
@@ -163,13 +170,13 @@ export default function Rusca() {
               <Ionicons name="chevron-forward" size={20} color={renk.soluk} />
             </View>
             <View style={stiller.sayilar}>
-              {DURUMLAR.map((d) => (
-                <View key={d} style={stiller.sayi}>
-                  <Yazi tur="bolumBasligi" renk={d === 'zor' && sayilar.zor > 0 ? renk.vurguYazi : renk.yazi}>
-                    {String(sayilar[d])}
+              {GRUPLAR.map((g) => (
+                <View key={g} style={stiller.sayi}>
+                  <Yazi tur="bolumBasligi" renk={g === 'yazabiliyor' ? renk.ana : renk.yazi}>
+                    {String(sayilar[g])}
                   </Yazi>
                   <Yazi tur="etiket" style={stiller.ortala}>
-                    {d === 'yeni' ? 'Yeni' : DURUM_ADI[d]}
+                    {GRUP_ADI[g]}
                   </Yazi>
                 </View>
               ))}

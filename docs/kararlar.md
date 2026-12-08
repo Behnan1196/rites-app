@@ -917,3 +917,10 @@ Kart modelinin bir sonraki adımı. Çeşitler alan alan tasarlanır; pilotta il
 
 - **Günde yeni kelime:** 5 · 10 · 20 · 50 · **Sınırsız** (ayarda 0). 15 kalktı. — Ürün sahibi (P-141: sınırsız); seçenekler: Öneri
 - **Sesin başı hâlâ kesiliyordu:** telefonun ses çıkışı uykudan uyanırken ilk sesin başı gidiyor. Her okumadan önce duyulmayan (ses düzeyi 0) kısa bir okuma çıkışı uyandırır, asıl metin ardından gelir. Telefonda denenecek; yetmezse pakete ses dosyası. — Öneri (P-141)
+
+## Dil: yazımın ayrı takvimi, yeni istatistik, Temel 2 (8 Aralık, P-142)
+
+- **Anlam ve yazım ayrı iki tekrar sırası:** her kelimenin bir anlam, bir yazım takvimi var. Yazarak çalış açıkken bugünkü kartlar yazımın takviminden gelir ("Bugün · yazarak"); kapalıyken anlamınkinden. Biri öbürünü bozmaz. Yerel göç 35: `dil_kelime.y_*`. — Ürün sahibi (P-142)
+- **Yazarken seçenekler: Atla · Göster · Denetle.** Atla: yazımını henüz bilmiyorum; denenmiş sayılmaz, 3 gün sonra yeniden sorulur. Göster: kelime ve anlamı görünür, "Devam" ile yazımda Tekrar sayılır (birkaç kart sonra yeniden yazılır). Denetle: doğru/yanlış, Devam. Bitişte "N kelimeyi atladın". — Ürün sahibi (P-142: üçü birden); ayrıntılar: Öneri
+- **İstatistik ve Kelimelerim grupları:** Yazabildiğim (yazımda son cevap doğru) · Anlamını bildiğim (yazamadığın ama anlamda son cevap Biliyorum) · Bilmediğim (çalışılmış, ikisinde de bilinmiyor; yalnız atlanan da) · Yeni. Kelimelerim'de sıra: Bilmediğim, Anlamını bildiğim, Yazabildiğim, Yeni; kelimenin sayfasında anlam ve yazım ayrı ayrı. Dağarcık metni ve sunucudaki ilerleme (`grup`, `yazim_*`) de bu gruplarla. — Ürün sahibi (P-142); tanımlar: Öneri
+- **Temel 2 paketi** (100 kelime): selamlaşma ve kısa sohbet kalıpları, günün zamanları ve haftanın günleri, sabah-akşam işleri (uyanmak, kahvaltı, yemek yapmak, yürüyüş, temizlik), ev, hava, sık sıfatlar. Temel 1 ve denemedeki kelimeler yok. — Ürün sahibi (P-142: gündelik işleri anlatmak, kısa sohbet); içerik: Öneri

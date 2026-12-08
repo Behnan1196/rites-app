@@ -1,6 +1,16 @@
 // Dil öğrenimi kelimeleri (P-138; `mantik/dil.ts`). Tablo: dil_kelime (göç 34).
 
-import { cevapla, sade, type DilKodu, type Kelime, type Paket } from '@/mantik/dil';
+import {
+  atla,
+  cevapla,
+  izAlanlari,
+  sade,
+  type DilKodu,
+  type Iz,
+  type Kelime,
+  type Paket,
+  type TekrarAlanlari,
+} from '@/mantik/dil';
 import type { Gun } from '@/mantik/tarih';
 
 import type { Kapi, Okuyucu } from './kapi';
@@ -22,6 +32,11 @@ interface Satir {
   aralik: number;
   sonraki: string | null;
   ilk: string | null;
+  y_gorulme: number;
+  y_hata: number;
+  y_aralik: number;
+  y_sonraki: string | null;
+  y_ilk: string | null;
 }
 
 function satirdan(s: Satir): Kelime {
@@ -42,6 +57,13 @@ function satirdan(s: Satir): Kelime {
     aralik: s.aralik,
     sonraki: s.sonraki as Gun | null,
     ilk: s.ilk as Gun | null,
+    yazim: {
+      gorulme: s.y_gorulme ?? 0,
+      hata: s.y_hata ?? 0,
+      aralik: s.y_aralik ?? 0,
+      sonraki: (s.y_sonraki ?? null) as Gun | null,
+      ilk: (s.y_ilk ?? null) as Gun | null,
+    },
   };
 }
 
@@ -102,29 +124,44 @@ export async function paketiEkle(
   return { eklenen, atlanan };
 }
 
-/** Kartın cevabını yazar (Biliyorum / Tekrar). */
-export async function cevapYaz(kapi: Kapi, oku: Okuyucu, id: string, biliyorum: boolean, bugun: Gun): Promise<void> {
+function izYaz(kapi: Kapi, id: string, iz: Iz, a: TekrarAlanlari): Promise<void> {
+  const on = iz === 'anlam' ? '' : 'y_';
+  return kapi.yaz(['dil'], (y) =>
+    y.calistir(
+      `UPDATE dil_kelime SET ${on}gorulme = ?, ${on}hata = ?, ${on}aralik = ?, ${on}sonraki = ?, ${on}ilk = ? WHERE id = ?`,
+      [a.gorulme, a.hata, a.aralik, a.sonraki, a.ilk, id],
+    ),
+  );
+}
+
+/** Kartın cevabını yazar (Biliyorum / Tekrar); P-142: anlamın ya da yazımın takvimine. */
+export async function cevapYaz(
+  kapi: Kapi,
+  oku: Okuyucu,
+  id: string,
+  biliyorum: boolean,
+  bugun: Gun,
+  iz: Iz = 'anlam',
+): Promise<void> {
   const k = await kelime(oku, id);
   if (!k) return;
-  const yeni = cevapla(k, biliyorum, bugun);
-  await kapi.yaz(['dil'], (y) =>
-    y.calistir('UPDATE dil_kelime SET gorulme = ?, hata = ?, aralik = ?, sonraki = ?, ilk = ? WHERE id = ?', [
-      yeni.gorulme,
-      yeni.hata,
-      yeni.aralik,
-      yeni.sonraki,
-      yeni.ilk,
-      id,
-    ]),
-  );
+  await izYaz(kapi, id, iz, cevapla(izAlanlari(k, iz), biliyorum, bugun));
+}
+
+/** P-142: yazımda "Atla": birkaç gün sonra yeniden sorulur, denenmiş sayılmaz. */
+export async function atlaYaz(kapi: Kapi, oku: Okuyucu, id: string, bugun: Gun): Promise<void> {
+  const k = await kelime(oku, id);
+  if (!k) return;
+  await izYaz(kapi, id, 'yazim', atla(k.yazim, bugun));
 }
 
 /** Kelimeyi sıfırlar: hiç çalışılmamış gibi (Kelimelerim'de "Baştan öğren"). */
 export function kelimeyiSifirla(kapi: Kapi, id: string): Promise<void> {
   return kapi.yaz(['dil'], (y) =>
-    y.calistir('UPDATE dil_kelime SET gorulme = 0, hata = 0, aralik = 0, sonraki = NULL, ilk = NULL WHERE id = ?', [
-      id,
-    ]),
+    y.calistir(
+      'UPDATE dil_kelime SET gorulme = 0, hata = 0, aralik = 0, sonraki = NULL, ilk = NULL, y_gorulme = 0, y_hata = 0, y_aralik = 0, y_sonraki = NULL, y_ilk = NULL WHERE id = ?',
+      [id],
+    ),
   );
 }
 

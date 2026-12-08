@@ -721,3 +721,8 @@ Sonuç: Tablolar kurulmuştu; ilerleme sunucuya gelmiş (30 kelime, 12'si çalı
 Ne dedi: "Güzel, yalnız günde en fazla 20 sınırına takıldım, sınırsız seçeneği de olabilir. Hala sesler eksik gelebiliyor, örnekleri de ilk çalıştırışta eksik olabiliyor."
 Nerede: Rusça › Günde yeni kelime; çalışma (ses)
 Sonuç: → kararlar.md (Dil: sınırsız; sesin başı). P-139'daki bekleme yetmedi.
+
+### P-142 · 8 Aralık 2026 · Behnan · iPhone, 1.6.0 (14)
+Ne dedi: "Hoparlörden dinliyordum, şu an düzeldi, biraz gecikme vermişsin. Bu arada bu kelimelerin çoğunu biliyorum, daha çok yazma çalışacağım. Yazımını henüz bilmediğim kelimeleri atlayacağım, bunun için kart açılınca çıkan seçenekleri gözden geçirelim, bir de anlamını bildiğim, yazabildiğim, bilmediğim diye ayrımlı olarak istatistikleri görsem daha iyi olacak. Bence bir 100'lük paket daha ekleyebilirsin, burada önceliğim gündelik olarak yaptığım şeyleri tarif edebilmek, kısa sohbetler yapabilmek" Seçimler: anlam ve yazım ayrı iki tekrar sırası; yazarken Atla · Göster · Denetle (üçü birden); istatistik Yazabildiğim · Anlamını bildiğim · Bilmediğim · Yeni.
+Nerede: Rusça › çalışma, istatistik; Supabase paketleri
+Sonuç: Ses düzeldi (P-141'in ısınma okuması). → kararlar.md (Dil: yazımın ayrı takvimi). "Temel 2" (100 kelime: günlük işler, kısa sohbet) Supabase'e yazıldı.

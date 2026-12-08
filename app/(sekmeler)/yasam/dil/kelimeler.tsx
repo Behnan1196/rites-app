@@ -12,7 +12,8 @@ import { Dugme } from '@/bilesen/Dugme';
 import { EkranKabi } from '@/bilesen/EkranKabi';
 import { renk } from '@/bilesen/tema';
 import { Yazi } from '@/bilesen/Yazi';
-import { DURUM_ADI, kelimeDurumu, turMetni, type DilKodu, type Kelime, type KelimeDurumu } from '@/mantik/dil';
+import { GRUP_ADI, ogrenmeGrubu, turMetni, type DilKodu, type OgrenmeGrubu } from '@/mantik/dil';
+import type { Gun } from '@/mantik/tarih';
 import { goreliTarih } from '@/mantik/tarih';
 import { kelimeler, kelimeyiSifirla, kelimeyiSil } from '@/veri/dil';
 import { useSorgu } from '@/veri/kancalar';
@@ -20,7 +21,8 @@ import { useBugun } from '@/veri/useBugun';
 import { useVeri } from '@/veri/VeriSaglayici';
 
 const DIL: DilKodu = 'ru';
-const DURUMLAR: KelimeDurumu[] = ['zor', 'ogreniyor', 'biliyor', 'yeni'];
+/** P-142: önce çalışılması gerekenler. */
+const SIRA: OgrenmeGrubu[] = ['bilmiyor', 'anlam', 'yazabiliyor', 'yeni'];
 
 export default function Kelimelerim() {
   const { kapi } = useVeri();
@@ -30,17 +32,16 @@ export default function Kelimelerim() {
   const [silOnayi, setSilOnayi] = useState(false);
   const acik = hepsi.find((k) => k.id === acikId) ?? null;
 
-  const sonrakiMetni = (k: Kelime) =>
-    k.sonraki === null ? '' : k.sonraki <= bugun ? 'bugün' : goreliTarih(k.sonraki, bugun);
+  const gunMetni = (g: Gun | null) => (g === null ? '' : g <= bugun ? 'bugün' : goreliTarih(g, bugun));
 
   return (
     <EkranKabi geri="Rusça" baslik="Kelimelerim" altBaslik={`${hepsi.length} kelime`}>
-      {DURUMLAR.map((d) => {
-        const grup = hepsi.filter((k) => kelimeDurumu(k) === d);
+      {SIRA.map((g) => {
+        const grup = hepsi.filter((k) => ogrenmeGrubu(k) === g);
         if (grup.length === 0) return null;
         return (
-          <View key={d} style={stiller.grup}>
-            <Yazi tur="bolumBasligi" accessibilityRole="header">{`${DURUM_ADI[d]} (${grup.length})`}</Yazi>
+          <View key={g} style={stiller.grup}>
+            <Yazi tur="bolumBasligi" accessibilityRole="header">{`${GRUP_ADI[g]} (${grup.length})`}</Yazi>
             {grup.map((k) => (
               <Pressable
                 key={k.id}
@@ -55,7 +56,7 @@ export default function Kelimelerim() {
                 <Yazi tur="ikincil" style={stiller.esnek} numberOfLines={1}>
                   {k.anlam}
                 </Yazi>
-                {!!sonrakiMetni(k) && <Yazi tur="etiket">{sonrakiMetni(k)}</Yazi>}
+                {!!gunMetni(k.sonraki) && <Yazi tur="etiket">{gunMetni(k.sonraki)}</Yazi>}
               </Pressable>
             ))}
           </View>
@@ -123,13 +124,16 @@ export default function Kelimelerim() {
             <Yazi tur="etiket">
               {[
                 `Paket: ${acik.paket}`,
-                acik.gorulme > 0 && `${acik.gorulme} kez çalıştın, ${acik.hata} kez tekrar dedin`,
-                acik.sonraki && `Sıradaki tekrar: ${sonrakiMetni(acik)}`,
+                acik.gorulme > 0 && `Anlam: ${acik.gorulme} kez çalıştın, ${acik.hata} kez tekrar dedin`,
+                acik.sonraki && `Anlamda sıradaki tekrar: ${gunMetni(acik.sonraki)}`,
+                acik.yazim.gorulme > 0 &&
+                  `Yazım: ${acik.yazim.gorulme} kez yazdın, ${acik.yazim.gorulme - acik.yazim.hata} doğru`,
+                acik.yazim.sonraki && `Yazımda sıradaki: ${gunMetni(acik.yazim.sonraki)}`,
               ]
                 .filter(Boolean)
                 .join('\n')}
             </Yazi>
-            {acik.sonraki !== null && (
+            {(acik.sonraki !== null || acik.yazim.sonraki !== null) && (
               <Dugme
                 tur="ikincil"
                 etiket="Baştan öğren"
