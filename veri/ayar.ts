@@ -49,6 +49,10 @@ export interface Ayarlar {
   son_animsatici: { alarm: boolean; ses: string | null; erteleDk: number };
   /** P-134: bağlı koç ve diyetisyen (şimdilik yalnız örnek; `mantik/kocPaketi`). */
   koc: KocBilgisi;
+  /** P-138: dil çalışmasında günde en çok kaç yeni kelime. */
+  dil_gunluk_yeni: number;
+  /** P-138: dil kartlarında yazma adımı açık mı. */
+  dil_yazma: boolean;
 }
 
 export type AyarAnahtari = keyof Ayarlar;

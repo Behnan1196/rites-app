@@ -264,3 +264,24 @@ Yeni bir ürünün pilot kullanıcılarının verisini taşıyabilmesi için bu 
 - Kayıt parçası `beslenme` (`KAYIT_BLOKLARI`; `parcaSecimi`'nde seçilemez). `mantik/beslenme.ts`: plan `blok.metin` (`planOku`/`planYaz`; `gunler` 7 ya da 1), `gununOgunleri`, kayıt `degerler[blok.id]` = `{<öğün>: {d:'yedi'} | {d:'farkli', ne, m}}` (`ogunYaz`: hepsi işaretlenince Yaptım), fotoğraf `fotolar["<blok>:<öğün>"]`. Bileşen `bilesen/kart/BeslenmeParcasi.tsx` (öğün sayfası, tarifler, `listeKartiKur` ile "Market").
 - `kaynakEtiketi`: bağı `ornekkoc:` olan koç kartında "Koç: …".
 - `app/(sekmeler)/kocum/index.tsx`: ayar yoksa koçsuz ekran ve "Örnek koçla dene"; varsa koçlar, Program (haftanın antrenmanları, Başla → `/antrenman/[id]?gun=`), Beslenme (hafta şeridi + `BeslenmeParcasi`), "Örneği kaldır".
+
+## Dil öğrenimi (P-138, 8 Aralık)
+
+- **Yeni yerel modül `expo-speech` (~57.0.3): yeni derleme gerekir.** `bilesen/dil/seslendir.ts` modülü `require` ile ve `try` içinde yükler. Eski derlemede (1.6.0) EAS güncellemesiyle gelen kod çökmez, yalnız ses çıkmaz ve kartta "Ses uygulamanın yeni sürümüyle gelecek" yazar. Sese vurgu işaretsiz metin gider, dil `ru-RU`. Web'de tarayıcının sesi kullanılır.
+- Yerel göç 34: `dil_kelime` tablosu. Kelime bilgisi ve tekrar durumu aynı satırda:
+  - kelime bilgisi: `id, dil, paket, sira, kelime, sade, anlam, tur, cins, ornek, ornek_anlam, not_metni, eklendi`;
+  - tekrar durumu: `gorulme, hata, aralik, sonraki, ilk`;
+  - tekil indeks `(dil, sade)`.
+  - Yayın konusu `dil`. Tablo yedeğe ve sıfırlamaya girer.
+  - Ayarlar: `dil_gunluk_yeni` (varsayılan 10), `dil_yazma`.
+- `mantik/dil.ts`:
+  - yazım: `vurgusuz`, `sade` (küçük harf, vurgusuz, ё→е, noktalamasız), `yaziDogruMu`, `harfKarsilastir`;
+  - aralıklı tekrar: `cevapla`, `kelimeDurumu`, `bugunkuKartlar`, `bugunMetni`, `siraIlerlet`;
+  - paket ve dağarcık: `paketOku`, `dagarcikMetni`, `durumSayilari`.
+  - Paket biçimi: `#rites-dil ru | Ad`, sonra satır satır `kelime | anlam | tür | cins | örnek | örneğin anlamı | not`.
+  - `mantik/dilPaketleri.ts`: 30 kelimelik deneme paketi.
+- `veri/dil.ts`: `kelimeler`, `paketiEkle` (aynı kelime atlanır), `cevapYaz`, `kelimeyiSifirla`, `kelimeyiSil`.
+- Ekranlar:
+  - `app/(sekmeler)/yasam/dil/index.tsx` (Rusça) ve `kelimeler.tsx`;
+  - çalışma ekranı `app/dil/calis.tsx` (sekmesiz; sıra bir kez kurulur, "Tekrar" denen kart 3 kart sonra yeniden gelir).
+  - Kiril yazı sistem yazı tipiyle gösterilir (`bilesen/dil/RusYazi.tsx`), çünkü Atkinson'da Kiril harfleri yok.

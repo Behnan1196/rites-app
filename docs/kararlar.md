@@ -881,3 +881,25 @@ Kart modelinin bir sonraki adımı. Çeşitler alan alan tasarlanır; pilotta il
 
 - **Everfit / HubFit benzeri koçluk uygulaması Rites'tan bağımsız, ayrı bir proje:** önce web, mobilde PWA ile denenir (koç paneli ve danışan tarafı birlikte). P-127–P-134'teki "Rites danışanın uygulaması, koç paneli ayrı" yönünün yerine. Rites kişisel uygulama olarak sürer; Koçum, örnek koç ve beslenme planı Rites'ta kalır (ileride kaldırılabilir ya da koçluk uygulamasından koç paketi alabilir). — Ürün sahibi (P-136)
 - **Öneri:** ayrı Claude projesi ve ayrı depo; ayrı Supabase projesi (danışan sağlık verisi Rites'ın pilot verisinden ayrı, kendi kimlik doğrulaması ve yetkileri, bölgesi KVKK'ya göre seçilir). İki ürün gerekirse koç paketi biçimiyle (`mantik/kocPaketi.ts`) konuşur, aynı veritabanını paylaşmaz. Taşınacaklar: `danisan-uygulamasi.md`, Koçum ve antrenman / beslenme çizimleri, koç paketi biçimi, Setler ve antrenman mantığı (örnek olarak), Everfit şikâyetinden dersler. — Öneri (P-136)
+
+## Dil öğrenimi modülü (8 Aralık, P-137, P-138)
+
+- **Kendi kendine dil çalışması, koçluk değil; ilk dil Rusça.**
+  - Rites'ın listelerine oturmuyor; kendi tablosu ve ekranları olan ayrı bir modül. Yeri: Programlar › **Rusça**.
+  - Yöntem: önce dağarcık. İlk paket 300–400 sık kelime, sonra 200 kelime, sonra ilgi alanına göre paketler (spor, podcast, dizi). Hikâye yazmak ve video transkriptindeki yeni kelimeleri bulmak sohbette, Claude'la.
+  - — Ürün sahibi (P-138)
+- **Kart akışı:** Dinle (kelime okunur; Yavaş) → Göster (vurgulu kelime, tür, cinsiyet, anlam, örnek cümle ve Türkçesi; cümle de dinlenir; not) → **Biliyorum / Tekrar**.
+  - **Yazarak çalış** ayardan açılır: duyduğunu yazarsın. Vurgu, büyük harf ve ё sayılmaz. Doğruysa Biliyorum; yanlışsa harf harf gösterilir ve Tekrar.
+  - — Ürün sahibi (P-138); ayrıntılar: Öneri
+- **Aralıklı tekrar (iki düğme):**
+  - Yeni kelimede Biliyorum → 3 gün sonra. Tekrar → aynı çalışmada 3 kart sonra yeniden, bilinince ertesi gün.
+  - Tekrarda Biliyorum → ara 2,5 katı (en çok 180 gün).
+  - Günde yeni kelime 5 / 10 / 15 / 20 (varsayılan 10).
+  - Durumlar: Biliyorum (ara en az 7 gün) · Öğreniyorum · Zorlandıklarım (3+ Tekrar, ara 14 günden kısa) · Henüz görmediklerim.
+  - — Öneri (P-138)
+- **Claude ile köprü, veri telefonda kalır:**
+  - **Paket ekle:** Claude'un hazırladığı metin yapıştırılır, zaten olan kelime atlanır.
+  - **Dağarcığımı paylaş:** kelimeler durumlarına göre tek metin hâlinde çıkar ve Rusça Claude projesine yapıştırılır.
+  - — Öneri (P-138: "sen benim ne bildiğimi göreceksin")
+- **İlk adım:** plan belgesi (`dil-ogrenimi.md`) ve 30 kelimelik deneme paketi. Telefonun sesi ve vurgusu bununla denenecek; sonra 300–400 kelimelik ilk paket. Ajandada günlük madde ("Rusça · 15 kart"), fiil çekimi ve hâl gösterimi sonraki aşamalarda. — Ürün sahibi (P-138)
+- **Ses:** telefonun Rusça sesi (`expo-speech`). Yeni yerel modül olduğu için **yeni derleme gerekir**; o zamana kadar kartlar sessiz çalışır. Vurgu yanlış okunursa ses dosyası düşünülecek. — Öneri (P-138)

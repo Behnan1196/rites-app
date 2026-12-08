@@ -696,3 +696,13 @@ Sonuç: Tasarım ortağı HubFit'i kullanıyor; gözlemleri koç panelinin ihtiy
 Ne dedi: "Seninde daha önce önerdiğin gibi, ben everfit ve hubfit benzeri bir uygulamayı rites'dan bağımsız ayrı bir proje olarak geliştirmeye karar verdim, bunu da öncelikle web sürümü olarak ve pwa ile mobilde deneyecek şekilde ilerletmeyi düşünüyorum. Soracağım, bunun için ayrı bir claude projesi mi başlatsam, yoksa aynı supabase üzerinden burada mı geliştirsek"
 Nerede: Genel (ürün yönü)
 Sonuç: → kararlar.md (Koçluk uygulaması ayrı proje).
+
+### P-137 · 8 Aralık 2026 · Behnan
+Ne dedi: "Rites'da geliştirmek istediğim bir modülde dil öğrenimi. Bunu koçluk olarak değil self çalışma olarak düşünüyorum. Aklımda olan yöntemi biraz anlatmaya çalışayım, özellikle rusça açısından bakmaya çalışıyorum"
+Nerede: Yeni modül (dil öğrenimi)
+Sonuç: Yöntemi anlatması istendi; P-138.
+
+### P-138 · 8 Aralık 2026 · Behnan
+Ne dedi: "Rites yapısına direk uyacağını sanmıyorum. … senden ilk dağarcık için uygun olacak 300-400 çok kullanılan kelimelerden bir paket hazırlamanı isteyeceğim. Ankiyi tam bilmesem de ona benzer kartlar hazırlayacağız. Kartı açtığımda önce dinle diyecek, basınca kelimeyi okuyacak, ben de yazma alıştırması olarak o kelimeyi klavyeden yazacağım, doğru ise biliyorum olarak işaretlenecek. … Bu şekilde bildiğim gerçek dağarcık ortaya çıkmaya başlayacak, yani sen benim ne bildiğimi göreceksin. … Youtube'da kelimeler, örnek cümleler ile ilgili binlerce video var ama onlar benim dağarcığımı bilemeyeceği için, bir süre sonra yarar yerine sıkıcı olup uzaklaştırıyor" Seçimle
+Nerede: Programlar › Rusça (yeni)
+Sonuç: `dil-ogrenimi.md`; → kararlar.md (Dil öğrenimi modülü). Deneme sürümü uygulamada (30 kelime).

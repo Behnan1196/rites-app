@@ -395,6 +395,34 @@ export const GOCLER: readonly Goc[] = [
     surum: 33,
     sql: `ALTER TABLE kart ADD COLUMN bolum TEXT;`,
   },
+  {
+    // P-138 (8 Aralık): dil öğrenimi; kelime bilgisi ve aralıklı tekrar durumu aynı satırda
+    // (`mantik/dil.ts`). sade: karşılaştırma biçimi (aynı kelime iki kez eklenmesin).
+    surum: 34,
+    sql: `
+      CREATE TABLE IF NOT EXISTS dil_kelime (
+        id          TEXT PRIMARY KEY NOT NULL,
+        dil         TEXT NOT NULL,
+        paket       TEXT NOT NULL,
+        sira        INTEGER NOT NULL,
+        kelime      TEXT NOT NULL,
+        sade        TEXT NOT NULL,
+        anlam       TEXT NOT NULL,
+        tur         TEXT NOT NULL DEFAULT '',
+        cins        TEXT NOT NULL DEFAULT '',
+        ornek       TEXT NOT NULL DEFAULT '',
+        ornek_anlam TEXT NOT NULL DEFAULT '',
+        not_metni   TEXT NOT NULL DEFAULT '',
+        eklendi     TEXT NOT NULL,
+        gorulme     INTEGER NOT NULL DEFAULT 0,
+        hata        INTEGER NOT NULL DEFAULT 0,
+        aralik      INTEGER NOT NULL DEFAULT 0,
+        sonraki     TEXT,
+        ilk         TEXT
+      );
+      CREATE UNIQUE INDEX IF NOT EXISTS dil_kelime_sade ON dil_kelime (dil, sade);
+    `,
+  },
 ];
 
 /** Göç listesi 1'den başlayıp birer birer artıyor mu? (Yazım hatasına karşı.) */

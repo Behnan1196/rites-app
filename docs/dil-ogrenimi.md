@@ -1,0 +1,92 @@
+# Rites: dil öğrenimi modülü (plan)
+
+_8 Aralık 2026 · taslak · P-137, P-138_
+
+Kendi kendine çalışma; koçluk değil. İlk dil Rusça, sonra başka diller de olabilir (ör. İtalyanca). Rites'ın listelerine oturmuyor, kendi tablosu ve ekranları olan ayrı bir modül. Yeri **Programlar** ekranı.
+
+## 1. Yöntem (Behnan'ın anlattığı, P-138)
+
+1. **Dağarcık önce.** En çok kullanılan 300–400 kelimelik ilk paket. Sonra 200 kelimelik ikinci paket. Sonra ilgi alanına göre ek paketler: spor ve egzersiz videoları, podcast'ler, diziler.
+2. **Anki'ye benzer kartlar.** Kart açılınca önce dinlenir. Sonra kelime görünür. İstenirse klavyeyle yazılır, yazı doğruysa "biliyorum" sayılır. Başta yazma atlanabilir; o zaman yalnız anlamın bilinip bilinmediği işaretlenir.
+3. **Gerçek dağarcık görünür.** Uygulama neyin bilindiğini tutar. Claude bunu görerek çalışır.
+4. **Claude ile çalışma, uygulamanın dışında (sohbette):**
+   - bilinen kelimelerle hikâye yazmak;
+   - YouTube videosu ya da transkripti verilince yeni kelimeleri bulmak ve onlarla öğretici cümleler kurmak;
+   - istenen kelimeleri dağarcığa eklemek.
+5. **Kartta:** kelime, türü (isim, fiil, sıfat…), cinsiyeti (eril, dişil, nötr), örnek cümle ve cümlenin anlamı. Fiil çekimleri, ses uyumu ve hâller sonra.
+6. **Neden hazır videolar yetmiyor:** kişinin dağarcığını bilmiyorlar. Bir süre sonra yarardan çok sıkıyorlar ve kişiyi uzaklaştırıyorlar.
+7. **Rusçaya özgü:** Kiril alfabesi okunuyor ama yazma denenmedi. Yazmak bu yüzden önemli.
+
+## 2. Kart akışı
+
+| Adım | Ne olur |
+|---|---|
+| **Dinle** | Kartın önünde yalnız 🔊. Kelime telefonun Rusça sesiyle okunur. iOS'ta ses hazır gelir, internet gerekmez. |
+| **Yaz** (ayardan açılır) | Rusça klavyeyle yazılır. Büyük-küçük harf, vurgu işareti ve е/ё farkı sayılmaz. Doğruysa "Doğru" ve Biliyorum; yanlışsa harf harf karşılaştırma ve Tekrar. |
+| **Göster** | Vurgulu kelime (молоко́), anlamı, türü, cinsiyeti, örnek cümle ve Türkçesi. Cümle de dinlenebilir. Notta fiil çifti ya da sıfatın öbür biçimleri olabilir. |
+| **Biliyorum / Tekrar** | Aralıklı tekrar. Kaç gün sonra geleceğini kişi düşünmez. |
+
+**Aralıklı tekrar (ilk sürüm, iki düğme):**
+- **Yeni kelimede:**
+  - "Biliyorum" → 3 gün sonra. İkinci kez bilinince "biliyorum" sayılır.
+  - "Tekrar" → aynı çalışmada birkaç kart sonra yeniden gelir; bilinince ertesi gün.
+- **Tekrarda:**
+  - "Biliyorum" → ara 2,5 katına çıkar (en az +1 gün, en çok 180 gün).
+  - "Tekrar" → ara sıfırlanır.
+- **Günlük yeni kelime sınırı:** varsayılan 10, ayardan 5, 10, 15 ya da 20. Vadesi gelen tekrarların hepsi gelir.
+- **Dağarcıktaki durum:**
+  - **Biliyorum:** ara en az 7 gün.
+  - **Öğreniyorum:** çalışıldı ama ara 7 günden kısa.
+  - **Zorlandıklarım:** en az 3 kez "Tekrar" denmiş ve ara 14 günden kısa.
+  - **Yeni:** hiç çalışılmadı.
+
+## 3. Claude ile köprü (veri telefonda kalır)
+
+Claude telefondaki veriyi göremez; kişisel veri telefonda kalır kuralı da sürüyor. Köprü elle ve metinle kurulur.
+
+- **Paket içeri.** Claude paketi bir metin olarak hazırlar, kişi Rusça çalışma ekranında "Paket ekle"ye yapıştırır. Zaten olan kelime atlanır.
+  ```
+  #rites-dil ru | Temel 1
+  молоко́ | süt | isim | n | Я пью́ молоко́. | Süt içiyorum.
+  чита́ть | okumak | fiil | | Я чита́ю кни́гу. | Kitap okuyorum. | tamamlanmış: прочита́ть
+  ```
+  - Alanlar sırasıyla: kelime · anlam · tür · cinsiyet (e / d / n) · örnek · örneğin anlamı · not (isteğe bağlı).
+  - Vurgu, ünlünün ardındaki U+0301 işaretiyle yazılır. `#` ile başlayan satırlar açıklamadır.
+- **Dağarcık dışarı.** "Dağarcığımı paylaş" düğmesi kelimeleri durumlarına göre tek bir metin hâlinde verir: biliyorum, öğreniyorum, zorlandıklarım, henüz görmediklerim. Kişi bu metni Rusça Claude projesine yapıştırır. Claude hikâyeyi, transkriptteki yeni kelimeleri ve yeni paketi buna göre hazırlar.
+
+## 4. Gramer (öneri; aynı kartlarla, küçük dozlarla)
+
+- **Fiil çiftleri:** читать / прочитать (yapmakta / yapıp bitirmek). Rusçanın en zorlayan konusu bu. Kartın notunda yer alır; sonra kartın arkasında я / ты / он çekimiyle.
+- **Örnek cümlede hâl:** ek renkli ve küçük etiketli gösterilir ("в шко́ле → -е, yer"). Kural ezberlenmez, görülerek alışılır. _Sonraki sürüm._
+- **Kalıp paketleri:** "у меня́ есть / нет", "в / на + yer", sayılar; her biri 20–30 kart.
+- **Sesli okuma ve konuşma:** sohbette, sesle (Rusça Claude projesi).
+
+## 5. Aşamalar
+
+1. **Deneme (bu sürüm):**
+   - 30 kelimelik deneme paketi; Dinle → Göster → Biliyorum / Tekrar; Yaz ayarı;
+   - paket yapıştırma; dağarcığı paylaşma; Kelimelerim listesi;
+   - Programlar'da "Rusça" girişi ve bugünkü kart sayısı.
+   - Telefonun sesi ve vurgusu burada denenir.
+2. **İlk paket:** 300–400 kelime, Claude'dan (birkaç parça hâlinde yapıştırılabilir).
+3. **Ajandada günlük madde:** "Rusça · 15 kart"; çalışma bitince kendiliğinden işaretlenir.
+4. **Fiil kartlarında çekim, örnek cümlede hâl gösterimi, kalıp paketleri.**
+5. **Başka dil** (aynı tablo; `dil` sütunu).
+
+## 6. Teknik
+
+- **Tablo:** `dil_kelime` (yerel göç 34). Kelime bilgisi ve tekrar durumu aynı satırda. Yedeğe girer.
+- **Ses:** `expo-speech` (iOS'ta hazır sesler, web'de tarayıcının sesi).
+  - Yeni yerel modül olduğu için **yeni derleme gerekir**. Eski derlemede uygulama çökmez, yalnız ses çıkmaz.
+  - Sese vurgu işaretsiz metin verilir. Telefonun vurguyu yanlış koyduğu kelimeler denemede not edilecek; gerekirse pakete ses dosyası eklenir.
+- **Kod:**
+  - `mantik/dil.ts`: paket okuma, karşılaştırma, aralıklı tekrar, dağarcık metni.
+  - `mantik/dilPaketleri.ts`: deneme paketi.
+  - `veri/dil.ts`: veritabanı işlemleri.
+  - Ekranlar: `app/(sekmeler)/yasam/dil/`, çalışma ekranı `app/dil/calis.tsx`.
+
+## Açık sorular
+
+- Yazmada yanlış cevap verilince "Aslında biliyordum" diye düzeltme olsun mu?
+- Ses dosyası gerekecek mi? Telefonun okuyuşu denenince karar verilecek.
+- El yazısı (Kiril el yazısı basılı harften farklı) ayrıca çalışılacak mı?

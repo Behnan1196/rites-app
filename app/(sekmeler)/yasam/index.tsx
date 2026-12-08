@@ -1,5 +1,5 @@
 // Programlar (eski Yaşam Tarzım; pilot 20 Ekim, P-133): Programlarım (uygulananlar, sonra
-// öbürleri), Rites önerileri, Kütüphanem. P-133: yaşam alanları kalktı.
+// öbürleri), Rusça (P-138), Rites önerileri, Kütüphanem. P-133: yaşam alanları kalktı.
 
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { router } from 'expo-router';
@@ -13,10 +13,13 @@ import { Yazi } from '@/bilesen/Yazi';
 import { ProgramSatiri } from '@/bilesen/yasam/parcalar';
 import { useProgramFormu } from '@/bilesen/yasam/ProgramFormu';
 import { useProgramlar } from '@/bilesen/yasam/useProgramlar';
+import { bugunkuKartlar, bugunMetni, VARSAYILAN_GUNLUK_YENI } from '@/mantik/dil';
 import { kutuphaneSayiMetni } from '@/mantik/kutuphane';
 import { yildizMetni } from '@/mantik/program';
-import { useSorgu } from '@/veri/kancalar';
+import { kelimeler } from '@/veri/dil';
+import { useAyar, useSorgu } from '@/veri/kancalar';
 import { kutuphaneSayisi } from '@/veri/kutuphane';
+import { useBugun } from '@/veri/useBugun';
 
 /** Uygulanmayan programlardan Yaşam Tarzım'da gösterilen en çok sayı; fazlası Kütüphanem'de. */
 const OBURLERI_EN_COK = 3;
@@ -24,6 +27,13 @@ const OBURLERI_EN_COK = 3;
 export default function Programlar() {
   const { yukleniyor, ozetler } = useProgramlar();
   const kayitSayisi = useSorgu(['kutuphane', 'plan'], (o) => kutuphaneSayisi(o), []);
+  const bugunGun = useBugun();
+  const rusca = useSorgu(['dil'], (o) => kelimeler(o, 'ru'), []).veri ?? [];
+  const gunlukYeni = useAyar('dil_gunluk_yeni').veri ?? VARSAYILAN_GUNLUK_YENI;
+  const ruscaMetni =
+    rusca.length === 0
+      ? 'Kelime kartlarıyla kendi kendine dil çalışması'
+      : `Bugün: ${bugunMetni(bugunkuKartlar(rusca, bugunGun, gunlukYeni))} · ${rusca.length} kelime`;
   const programFormu = useProgramFormu((id) => router.push({ pathname: '/yasam/program/[id]', params: { id } }));
 
   const uygulananlar = ozetler.filter((o) => o.durum === 'uygulaniyor');
@@ -89,6 +99,23 @@ export default function Programlar() {
             </View>
           )}
           <Dugme tur="vurgu" etiket="+ Yeni program" onPress={() => programFormu.ac({ tur: 'yeni' })} />
+
+          {/* P-138: dil öğrenimi. */}
+          <Pressable
+            onPress={() => router.push('/yasam/dil')}
+            accessibilityRole="button"
+            accessibilityLabel={`Rusça, ${ruscaMetni}`}
+            style={({ pressed }) => [stiller.kutuphane, pressed && { opacity: 0.75 }]}
+          >
+            <View style={stiller.kutuphaneSimge}>
+              <Ionicons name="language-outline" size={22} color={renk.ana} />
+            </View>
+            <View style={stiller.esnek}>
+              <Yazi tur="kartBasligi">Rusça</Yazi>
+              <Yazi tur="ikincil">{ruscaMetni}</Yazi>
+            </View>
+            <Ionicons name="chevron-forward" size={20} color={renk.soluk} />
+          </Pressable>
 
           {/* P-79: öneriler Kütüphanem'den ayrı. */}
           <Pressable

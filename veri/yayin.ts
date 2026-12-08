@@ -6,9 +6,9 @@
  * `kart`: kartlar, blokları ve günlük kayıtları · `not`: notlar ·
  * `plan`: planlar, alan durumları ve Günün sorusu cevapları ·
  * `animsatici`: anımsatıcılar ve bugünkü durumları · `kisi`: Kişilerim ·
- * `kutuphane`: Kütüphanem.
+ * `kutuphane`: Kütüphanem · `dil`: dil öğrenimi kelimeleri.
  */
-export type Konu = 'ayar' | 'kart' | 'not' | 'plan' | 'animsatici' | 'kisi' | 'kutuphane' | 'paylasilan' | 'liste';
+export type Konu = 'ayar' | 'kart' | 'not' | 'plan' | 'animsatici' | 'kisi' | 'kutuphane' | 'paylasilan' | 'liste' | 'dil';
 
 export type Dinleyici = (degisenler: ReadonlySet<Konu>) => void;
 

@@ -38,20 +38,25 @@ export async function yedekVerisi(oku: Okuyucu, dosyaKlasoru: string): Promise<Y
  * sürümde olmayan sütunlar atlanır. Hepsi tek işlemde: yarıda kalırsa hiçbir şey değişmez.
  */
 export function yedegiYaz(kapi: Kapi, yedek: YedekDosyasi, yeniKlasor: string): Promise<void> {
-  return kapi.yaz(['ayar', 'kart', 'not', 'plan', 'animsatici', 'kisi', 'kutuphane', 'paylasilan', 'liste'], async (y) => {
-    for (const t of [...YEDEK_TABLOLARI].reverse()) await y.calistir(`DELETE FROM ${tirnak(t)}`);
-    const tablolar = eskiPlanlariAyikla(yedek);
-    for (const t of YEDEK_TABLOLARI) {
-      const sutunlar = new Set((await y.hepsi<{ name: string }>(`PRAGMA table_info(${tirnak(t)})`)).map((s) => s.name));
-      const satirlar = yollariCevir(tablolar[t] ?? [], yedek.dosyaKlasoru, yeniKlasor);
-      for (const s of satirlar) {
-        const adlar = Object.keys(s).filter((k) => sutunlar.has(k));
-        if (adlar.length === 0) continue;
-        await y.calistir(
-          `INSERT INTO ${tirnak(t)} (${adlar.map(tirnak).join(', ')}) VALUES (${adlar.map(() => '?').join(', ')})`,
-          adlar.map((k) => s[k] as SqlDeger),
+  return kapi.yaz(
+    ['ayar', 'kart', 'not', 'plan', 'animsatici', 'kisi', 'kutuphane', 'paylasilan', 'liste', 'dil'],
+    async (y) => {
+      for (const t of [...YEDEK_TABLOLARI].reverse()) await y.calistir(`DELETE FROM ${tirnak(t)}`);
+      const tablolar = eskiPlanlariAyikla(yedek);
+      for (const t of YEDEK_TABLOLARI) {
+        const sutunlar = new Set(
+          (await y.hepsi<{ name: string }>(`PRAGMA table_info(${tirnak(t)})`)).map((s) => s.name),
         );
+        const satirlar = yollariCevir(tablolar[t] ?? [], yedek.dosyaKlasoru, yeniKlasor);
+        for (const s of satirlar) {
+          const adlar = Object.keys(s).filter((k) => sutunlar.has(k));
+          if (adlar.length === 0) continue;
+          await y.calistir(
+            `INSERT INTO ${tirnak(t)} (${adlar.map(tirnak).join(', ')}) VALUES (${adlar.map(() => '?').join(', ')})`,
+            adlar.map((k) => s[k] as SqlDeger),
+          );
+        }
       }
-    }
-  });
+    },
+  );
 }
