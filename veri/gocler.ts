@@ -434,6 +434,14 @@ export const GOCLER: readonly Goc[] = [
       ALTER TABLE dil_kelime ADD COLUMN y_ilk TEXT;
     `,
   },
+  {
+    // P-144 (9 Aralık): boşluk doldurma kartları (tur 'cumle'): yalın hâl ipucu ve gramer konusu.
+    surum: 36,
+    sql: `
+      ALTER TABLE dil_kelime ADD COLUMN ipucu TEXT NOT NULL DEFAULT '';
+      ALTER TABLE dil_kelime ADD COLUMN konu TEXT NOT NULL DEFAULT '';
+    `,
+  },
 ];
 
 /** Göç listesi 1'den başlayıp birer birer artıyor mu? (Yazım hatasına karşı.) */

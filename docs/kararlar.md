@@ -931,3 +931,11 @@ Kart modelinin bir sonraki adımı. Çeşitler alan alan tasarlanır; pilotta il
 - **Gruplar: Bildiğim · Öğreniyorum · Yeni.** Bildiğim: yazımda son cevabı doğru. Öğreniyorum: çalışılmış (yazdın ama yanlış, atladın, gösterdin ya da eskiden yalnız anlamda çalıştın). P-142'deki dört grubun yerine. — Ürün sahibi (P-143)
 - **Türe göre bildiklerin:** Rusça ekranında Fiil · İsim · Sıfat · Zarf · Zamir · Edat, bağlaç · Sayı · Kalıp, ifade; her satırda bildiğin / toplam ve çubuk. Fiilin altında "Tamamlanmış / süren çifti olan fiiller" (notunda çifti yazanlar). Dağarcık metninde de tür özeti. — Ürün sahibi (P-143: türe göre, fiil çiftleri); biçim: Öneri
 - **Deneme paketi de Supabase'de** (`ru-deneme`, sıra 0); telefondaki 230 kelimenin hepsi sunucudaki paketlerde. — Ürün sahibi (P-143)
+
+## Dil: gramer, boşluk doldurma (9 Aralık, P-144)
+
+- **Gramer kartı boşluk doldurma:** önde boşluklu cümle, boşluğa gelen kelimenin yalın hâli ve cümlenin Türkçesi; çekimli hâli yazılır (Atla · Göster · Denetle). Önde ses yok (cevabı söylemesin); cevap görününce dolu cümle okunur, "yalın → çekimli" ve not, **Kuralı gör**. — Ürün sahibi (P-144: boşluk doldurma); sessiz ön yüz: Öneri
+- **Konu sırası:** yer (в / на + -е) → belirtme hâli → у меня́ есть / нет → fiil çekimi (şimdiki zaman) → geçmiş zaman → sıfat-isim uyumu. İlk paket "Hâl 1 · Nerede? (-е)", 32 cümle (-ия → -ии, -ь → -и, değişmeyen ко́фе / метро́, ры́нок → ры́нке, в э́том го́роде, на ру́сском языке́). — Ürün sahibi (P-144: önerilen sırayla)
+- **Cümleler bildiği kelimelerle:** çerçeve kelimeler yazabildiklerinden; boşluktaki isimler çoğunlukla Temel 1–2'den (bildiği isim az). — Ürün sahibi (P-144); uygulanışı: Öneri
+- **Her konunun kısa kuralı:** paketin kuralı Paketler'de "Kuralı oku", eklenince telefonda saklanır; kartta "Kuralı gör", Rusça ekranında **Gramer** bölümünde konu satırına dokununca. — Ürün sahibi (P-144)
+- **Kelime ve cümleler birlikte ilerler:** yeni kelimeler ve yeni cümleler sırayla karışık gelir (günlük sınır ikisine birlikte). Kelime istatistikleri cümleleri saymaz; Gramer bölümünde konu konu bildiğin / toplam; Kelimelerim'de "Gramer cümleleri"; dağarcık metninde "Gramer" satırı. — Öneri (P-144)

@@ -24,6 +24,9 @@ import {
   GRUP_ADI,
   GRUPLAR,
   grupSayilari,
+  konuDagilimi,
+  cumleMi,
+  type TurSatiri,
   turDagilimi,
   fiilCiftleri,
   izGorunumu,
@@ -83,6 +86,29 @@ function useIlerlemeEsitleme(kelimelerListesi: readonly Kelime[] | undefined) {
   }, [acik, simdiki]);
 }
 
+/** Bir satır: ad, bildiğin / toplam ve çubuk. */
+function OranSatiri({ s, ek, onPress }: { s: TurSatiri; ek?: string; onPress?: () => void }) {
+  return (
+    <Pressable
+      onPress={onPress}
+      disabled={!onPress}
+      style={stiller.turSatiri}
+      accessibilityRole={onPress ? 'button' : undefined}
+      accessibilityLabel={`${s.ad}: ${s.toplam} içinden ${s.bildigim} tanesini biliyorsun`}
+    >
+      <View style={stiller.turUst}>
+        <Yazi style={stiller.esnek}>{s.ad}</Yazi>
+        <Yazi tur="ikincil">{`${s.bildigim} / ${s.toplam}`}</Yazi>
+        {onPress && <Ionicons name="book-outline" size={18} color={renk.ana} />}
+      </View>
+      <View style={stiller.cubuk}>
+        <View style={[stiller.cubukDolu, { width: `${Math.round((100 * s.bildigim) / s.toplam)}%` }]} />
+      </View>
+      {!!ek && <Yazi tur="etiket">{ek}</Yazi>}
+    </Pressable>
+  );
+}
+
 export default function Rusca() {
   const { kapi } = useVeri();
   const bugun = useBugun();
@@ -107,6 +133,13 @@ export default function Rusca() {
   const sayilar = grupSayilari(hepsi);
   const turler = turDagilimi(hepsi);
   const ciftler = fiilCiftleri(hepsi);
+  const konular = konuDagilimi(hepsi);
+  const kurallar = useAyar('dil_kurallar').veri ?? {};
+  const [kuralAcik, setKuralAcik] = useState<{ baslik: string; metin: string } | null>(null);
+  const konununKurali = (konu: string) => {
+    const k = hepsi.find((x) => cumleMi(x) && (x.konu || x.paket) === konu);
+    return k ? kurallar[k.paket] : undefined;
+  };
   const denemeVar = hepsi.some((k) => k.paket === DENEME_PAKETI_ADI);
   const okunan = metin.trim() ? paketOku(metin) : null;
 
@@ -115,7 +148,13 @@ export default function Rusca() {
   const sunucudanEkle = (p: SunucuPaketi) => {
     setInen(p.id);
     paketIndir(p)
-      .then(paketiKaydet, () => kisaMesaj('Şu an bağlanamıyor; biraz sonra yeniden dene.'))
+      .then(
+        (paket) => {
+          if (p.kural) void ayarYaz(kapi, 'dil_kurallar', { ...kurallar, [p.ad]: p.kural });
+          paketiKaydet(paket);
+        },
+        () => kisaMesaj('Şu an bağlanamıyor; biraz sonra yeniden dene.'),
+      )
       .finally(() => setInen(null));
   };
 
@@ -124,10 +163,9 @@ export default function Rusca() {
       kisaMesaj('Pakette kelime bulunamadı.');
       return;
     }
+    const ne = p.kelimeler.some(cumleMi) ? 'cümle' : 'kelime';
     void paketiEkle(kapi, p, bugun, yeniKimlik).then(({ eklenen, atlanan }) => {
-      kisaMesaj(
-        atlanan > 0 ? `${eklenen} kelime eklendi; ${atlanan} tanesi zaten vardı.` : `${eklenen} kelime eklendi.`,
-      );
+      kisaMesaj(atlanan > 0 ? `${eklenen} ${ne} eklendi; ${atlanan} tanesi zaten vardı.` : `${eklenen} ${ne} eklendi.`);
       setPaketAcik(false);
       setMetin('');
     });
@@ -195,25 +233,36 @@ export default function Rusca() {
               Türe göre bildiklerin
             </Yazi>
             {turler.map((s) => (
-              <View
+              <OranSatiri
                 key={s.ad}
-                style={stiller.turSatiri}
-                accessible
-                accessibilityLabel={`${s.ad}: ${s.toplam} kelimenin ${s.bildigim} tanesini biliyorsun`}
-              >
-                <View style={stiller.turUst}>
-                  <Yazi style={stiller.esnek}>{s.ad}</Yazi>
-                  <Yazi tur="ikincil">{`${s.bildigim} / ${s.toplam}`}</Yazi>
-                </View>
-                <View style={stiller.cubuk}>
-                  <View style={[stiller.cubukDolu, { width: `${Math.round((100 * s.bildigim) / s.toplam)}%` }]} />
-                </View>
-                {s.ad === 'Fiil' && ciftler.toplam > 0 && (
-                  <Yazi tur="etiket">{`Tamamlanmış / süren çifti olan fiiller: ${ciftler.bildigim} / ${ciftler.toplam}`}</Yazi>
-                )}
-              </View>
+                s={s}
+                ek={
+                  s.ad === 'Fiil' && ciftler.toplam > 0
+                    ? `Tamamlanmış / süren çifti olan fiiller: ${ciftler.bildigim} / ${ciftler.toplam}`
+                    : undefined
+                }
+              />
             ))}
           </Bolum>
+
+          {/* P-144: gramer (boşluk doldurma) konuları; dokununca kuralı. */}
+          {konular.length > 0 && (
+            <Bolum style={stiller.bolum}>
+              <Yazi tur="kutuBasligi" accessibilityRole="header">
+                Gramer
+              </Yazi>
+              {konular.map((s) => {
+                const kural = konununKurali(s.ad);
+                return (
+                  <OranSatiri
+                    key={s.ad}
+                    s={s}
+                    onPress={kural ? () => setKuralAcik({ baslik: s.ad, metin: kural }) : undefined}
+                  />
+                );
+              })}
+            </Bolum>
+          )}
 
           <Dugme tur="ikincil" etiket="Dağarcığımı paylaş" onPress={() => setPaylasAcik(true)} />
           <Dugme tur="ikincil" etiket="Paket ekle" onPress={() => setPaketAcik(true)} />
@@ -245,7 +294,20 @@ export default function Rusca() {
               <View key={p.id} style={stiller.paketSatiri}>
                 <View style={stiller.esnek}>
                   <Yazi tur="kartBasligi">{p.ad}</Yazi>
-                  <Yazi tur="ikincil">{[`${p.sayi} kelime`, p.aciklama].filter(Boolean).join(' · ')}</Yazi>
+                  <Yazi tur="ikincil">
+                    {[`${p.sayi} ${p.tur === 'cumle' ? 'cümle' : 'kelime'}`, p.aciklama].filter(Boolean).join(' · ')}
+                  </Yazi>
+                  {!!p.kural && (
+                    <Pressable
+                      onPress={() => setKuralAcik({ baslik: p.ad, metin: p.kural })}
+                      accessibilityRole="button"
+                      hitSlop={8}
+                    >
+                      <Yazi tur="etiket" renk={renk.ana} kalinlik="yariKalin">
+                        Kuralı oku
+                      </Yazi>
+                    </Pressable>
+                  )}
                 </View>
                 {eklendi ? (
                   <Yazi tur="etiket" renk={renk.ana} kalinlik="yariKalin">
@@ -264,6 +326,14 @@ export default function Rusca() {
           })}
         </View>
       )}
+
+      <AltSayfa gorunur={!!kuralAcik} onKapat={() => setKuralAcik(null)} baslik={kuralAcik?.baslik} sagKapat="Kapat">
+        <View style={stiller.sayfa}>
+          <RusYazi boyut={17} selectable>
+            {kuralAcik?.metin}
+          </RusYazi>
+        </View>
+      </AltSayfa>
 
       <AltSayfa
         gorunur={paketAcik}

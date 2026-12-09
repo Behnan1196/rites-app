@@ -12,7 +12,7 @@ import { Dugme } from '@/bilesen/Dugme';
 import { EkranKabi } from '@/bilesen/EkranKabi';
 import { renk } from '@/bilesen/tema';
 import { Yazi } from '@/bilesen/Yazi';
-import { GRUP_ADI, ogrenmeGrubu, turMetni, type DilKodu, type OgrenmeGrubu } from '@/mantik/dil';
+import { cumleMi, doluCumle, GRUP_ADI, ogrenmeGrubu, turMetni, type DilKodu, type OgrenmeGrubu } from '@/mantik/dil';
 import type { Gun } from '@/mantik/tarih';
 import { goreliTarih } from '@/mantik/tarih';
 import { kelimeler, kelimeyiSifirla, kelimeyiSil } from '@/veri/dil';
@@ -31,13 +31,22 @@ export default function Kelimelerim() {
   const [acikId, setAcikId] = useState<string | null>(null);
   const [silOnayi, setSilOnayi] = useState(false);
   const acik = hepsi.find((k) => k.id === acikId) ?? null;
+  // P-144: kelimeler ve gramer cümleleri ayrı.
+  const sozcukler = hepsi.filter((k) => !cumleMi(k));
+  const cumleler = hepsi.filter(cumleMi).sort((a, b) => a.sira - b.sira);
 
   const gunMetni = (g: Gun | null) => (g === null ? '' : g <= bugun ? 'bugün' : goreliTarih(g, bugun));
 
   return (
-    <EkranKabi geri="Rusça" baslik="Kelimelerim" altBaslik={`${hepsi.length} kelime`}>
+    <EkranKabi
+      geri="Rusça"
+      baslik="Kelimelerim"
+      altBaslik={[`${sozcukler.length} kelime`, cumleler.length > 0 && `${cumleler.length} cümle`]
+        .filter(Boolean)
+        .join(' · ')}
+    >
       {SIRA.map((g) => {
-        const grup = hepsi.filter((k) => ogrenmeGrubu(k) === g);
+        const grup = sozcukler.filter((k) => ogrenmeGrubu(k) === g);
         if (grup.length === 0) return null;
         return (
           <View key={g} style={stiller.grup}>
@@ -56,12 +65,34 @@ export default function Kelimelerim() {
                 <Yazi tur="ikincil" style={stiller.esnek} numberOfLines={1}>
                   {k.anlam}
                 </Yazi>
-                {!!gunMetni(k.sonraki) && <Yazi tur="etiket">{gunMetni(k.sonraki)}</Yazi>}
+                {!!gunMetni(k.yazim.sonraki) && <Yazi tur="etiket">{gunMetni(k.yazim.sonraki)}</Yazi>}
               </Pressable>
             ))}
           </View>
         );
       })}
+
+      {cumleler.length > 0 && (
+        <View style={stiller.grup}>
+          <Yazi tur="bolumBasligi" accessibilityRole="header">{`Gramer cümleleri (${cumleler.length})`}</Yazi>
+          {cumleler.map((k) => (
+            <Pressable
+              key={k.id}
+              onPress={() => setAcikId(k.id)}
+              accessibilityRole="button"
+              accessibilityLabel={`${doluCumle(k)}, ${k.ornekAnlam}, ${GRUP_ADI[ogrenmeGrubu(k)]}`}
+              style={({ pressed }) => [stiller.cumleSatir, pressed && { opacity: 0.7 }]}
+            >
+              <RusYazi boyut={17} style={stiller.esnek} accessibilityLanguage="ru">
+                {doluCumle(k)}
+              </RusYazi>
+              <Yazi tur="etiket" renk={ogrenmeGrubu(k) === 'bildigim' ? renk.ana : renk.ikincil}>
+                {GRUP_ADI[ogrenmeGrubu(k)]}
+              </Yazi>
+            </Pressable>
+          ))}
+        </View>
+      )}
 
       <AltSayfa
         gorunur={!!acik}
@@ -164,5 +195,14 @@ const stiller = StyleSheet.create({
   kelime: { minWidth: 110 },
   sayfa: { gap: 12, paddingBottom: 16 },
   ustSatir: { flexDirection: 'row', alignItems: 'center', gap: 12 },
+  cumleSatir: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 12,
+    minHeight: 52,
+    paddingVertical: 8,
+    borderBottomWidth: 1,
+    borderBottomColor: renk.satirCizgi,
+  },
   esnek: { flex: 1 },
 });

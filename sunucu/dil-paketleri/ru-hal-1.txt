@@ -1,0 +1,33 @@
+# cevap | yalın hâli | boşluklu cümle | Türkçesi | not
+Москве́ | Москва́ | Мой друг сейча́с в ___. | Arkadaşım şu an Moskova'da. |
+рабо́те | рабо́та | Я сейча́с на ___. | Şu an işteyim. | iş: на
+до́ме | дом | В ___ о́чень тепло́. | Evin içi çok sıcak. | "evde" için ayrıca: до́ма
+го́роде | го́род | Я живу́ в э́том ___. | Bu şehirde yaşıyorum. | э́тот → в э́том: önündeki kelime de değişir
+Ту́рции | Ту́рция | Я живу́ в ___. | Türkiye'de yaşıyorum. | -ия → -ии
+Росси́и | Росси́я | Мой брат рабо́тает в ___. | Kardeşim Rusya'da çalışıyor. | -ия → -ии
+Стамбу́ле | Стамбу́л | Сего́дня я в ___. | Bugün İstanbul'dayım. |
+магази́не | магази́н | Ма́ма сейча́с в ___. | Annem şu an mağazada. |
+па́рке | парк | Мы гуля́ем в ___. | Parkta yürüyoruz. |
+кварти́ре | кварти́ра | В ___ хо́лодно. | Dairenin içi soğuk. |
+ко́мнате | ко́мната | Кто в ___? | Odada kim var? |
+ку́хне | ку́хня | Чай на ___. | Çay mutfakta. | mutfak: на
+у́лице | у́лица | Сего́дня на ___ хо́лодно. | Bugün dışarısı soğuk. | sokak, dışarı: на
+апте́ке | апте́ка | Она́ рабо́тает в ___. | Eczanede çalışıyor. |
+спортза́ле | спортза́л | Я сейча́с в ___. | Şu an spor salonundayım. |
+ры́нке | ры́нок | Мы на ___. | Pazardayız. | о düşer: ры́нок → ры́нке; pazar: на
+столе́ | стол | Хлеб на ___. | Ekmek masada. | vurgu sona kayar
+окне́ | окно́ | На ___ ко́шка. | Pencerede bir kedi var. |
+маши́не | маши́на | Мой телефо́н в ___. | Telefonum arabada. |
+телефо́не | телефо́н | Фо́то в ___. | Fotoğraf telefonda. |
+кни́ге | кни́га | Э́то сло́во есть в ___. | Bu kelime kitapta var. |
+воде́ | вода́ | Ры́ба в ___. | Balık suda. |
+су́пе | суп | Что в ___? | Çorbada ne var? |
+ча́е | чай | Са́хар в ___. | Şeker çayda. | konuşmada в чаю́ da denir
+ко́фе | ко́фе | Молоко́ в ___. | Süt kahvede. | ко́фе hiç değişmez
+метро́ | метро́ | Я в ___. | Metrodayım. | метро́ hiç değişmez
+неде́ле | неде́ля | Я рабо́таю на э́той ___. | Bu hafta çalışıyorum. | zaman: на э́той неде́ле (bu hafta)
+двери́ | дверь | Ключ в ___. | Anahtar kapıda. | -ь ile biten dişil -и alır; vurgu sona kayar
+языке́ | язы́к | Как э́то на ру́сском ___? | Bu Rusçada nasıl? | ру́сский → на ру́сском
+це́нтре | центр | Мы живём в ___. | Merkezde yaşıyoruz. |
+мо́ре | мо́ре | Ле́том мы на ___. | Yazın deniz kenarındayız. | -е ile biten nötr aynı kalır; deniz kenarı: на
+письме́ | письмо́ | Что ты пи́шешь в ___? | Mektuba ne yazıyorsun? |

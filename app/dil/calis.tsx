@@ -4,6 +4,8 @@
 // sonra yeniden gelir. Bitince kısa özet. P-142: Yazarak çalış açıksa yazımın ayrı takvimi;
 // seçenekler Atla (yazımını henüz bilmiyorum; birkaç gün sonra) · Göster (öğren, yeniden sorulur) · Denetle.
 // P-143: çalışma hep yazarak (iz hep 'yazim'); anlamın dalları eski kayıtlar için duruyor.
+// P-144: boşluk doldurma kartı (tur 'cumle'): önde boşluklu cümle, yalın hâl ve Türkçesi (ses yok,
+// cevabı söylemesin); boşluğa gelen çekimli kelime yazılır; arkada dolu cümle okunur, konu ve kural.
 
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { router } from 'expo-router';
@@ -11,6 +13,7 @@ import { useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { AltSayfa } from '@/bilesen/AltSayfa';
 import { RusYazi } from '@/bilesen/dil/RusYazi';
 import { ACILIS_BEKLEMESI, sesiDurdur, sesVarMi, seslendir } from '@/bilesen/dil/seslendir';
 import { Dugme } from '@/bilesen/Dugme';
@@ -19,6 +22,9 @@ import { Yazi } from '@/bilesen/Yazi';
 import {
   bugunkuKartlar,
   DIL_ADI,
+  BOSLUK,
+  cumleMi,
+  doluCumle,
   harfKarsilastir,
   izGorunumu,
   siraIlerlet,
@@ -73,12 +79,20 @@ export default function DilCalismasi() {
   const kelimeHaritasi = new Map((liste.veri ?? []).map((k) => [k.id, k]));
   const simdiki: Kelime | undefined = sira?.[0] ? kelimeHaritasi.get(sira[0]) : undefined;
   const simdikiId = simdiki?.id;
-  const simdikiKelime = simdiki?.kelime;
+  const cumle = !!simdiki && cumleMi(simdiki);
+  const simdikiKelime = simdiki && !cumle ? simdiki.kelime : undefined;
+  const doluMetin = simdiki && cumle ? doluCumle(simdiki) : undefined;
+  const kurallar = useAyar('dil_kurallar').veri ?? {};
+  const [kuralAcik, setKuralAcik] = useState(false);
 
-  // Kart açılınca kelime bir kez okunur.
+  // Kart açılınca kelime bir kez okunur (cümlede değil: cevabı söylemesin).
   useEffect(() => {
     if (simdikiKelime) seslendir(simdikiKelime, DIL, false, ACILIS_BEKLEMESI);
   }, [simdikiId, simdikiKelime]);
+  // P-144: cümlede cevap görününce dolu cümle okunur.
+  useEffect(() => {
+    if (doluMetin && asama === 'goster') seslendir(doluMetin, DIL);
+  }, [doluMetin, asama]);
   useEffect(() => () => sesiDurdur(), []);
 
   const cevap = (biliyorum: boolean) => {
@@ -159,32 +173,63 @@ export default function DilCalismasi() {
 
         {simdiki && (
           <View style={stiller.kart}>
-            {izGorunumu(simdiki, iz).sonraki === null && (
-              <Yazi tur="kutuBasligi" renk={renk.vurguYazi} style={stiller.ortala}>
-                Yeni kelime
-              </Yazi>
+            {cumle ? (
+              // Kiril harfli konu adı uygulamanın yazı tipinde karışık görünüyordu: sistem yazı tipiyle.
+              <RusYazi boyut={15} kalin renk={renk.vurguYazi} style={stiller.ortala}>
+                {[simdiki.konu || 'Gramer', izGorunumu(simdiki, iz).sonraki === null && 'yeni']
+                  .filter(Boolean)
+                  .join(' · ')}
+              </RusYazi>
+            ) : (
+              izGorunumu(simdiki, iz).sonraki === null && (
+                <Yazi tur="kutuBasligi" renk={renk.vurguYazi} style={stiller.ortala}>
+                  Yeni kelime
+                </Yazi>
+              )
             )}
 
-            <View style={stiller.sesSatiri}>
-              <Pressable
-                onPress={() => seslendir(simdiki.kelime, DIL)}
-                accessibilityRole="button"
-                accessibilityLabel="Dinle"
-                style={({ pressed }) => [stiller.sesDugmesi, pressed && { opacity: 0.7 }]}
-              >
-                <Ionicons name="volume-high" size={40} color={renk.yuzey} />
-              </Pressable>
-              <Pressable
-                onPress={() => seslendir(simdiki.kelime, DIL, true)}
-                accessibilityRole="button"
-                accessibilityLabel="Yavaş dinle"
-                style={({ pressed }) => [stiller.yavas, pressed && { opacity: 0.7 }]}
-              >
-                <Yazi tur="etiket" kalinlik="yariKalin" renk={renk.ana}>
-                  Yavaş
+            {cumle && asama === 'dinle' && (
+              <View style={stiller.cumleOn}>
+                <RusYazi boyut={24} style={stiller.ortala} accessibilityLanguage="ru">
+                  {simdiki.ornek.split(BOSLUK)[0]}
+                  <RusYazi boyut={24} kalin renk={renk.ana}>
+                    {' ____ '}
+                  </RusYazi>
+                  {simdiki.ornek.split(BOSLUK)[1] ?? ''}
+                </RusYazi>
+                {!!simdiki.ipucu && (
+                  <RusYazi boyut={20} renk={renk.ikincil} style={stiller.ortala} accessibilityLanguage="ru">
+                    {`(${simdiki.ipucu})`}
+                  </RusYazi>
+                )}
+                <Yazi tur="ikincil" style={stiller.ortala}>
+                  {simdiki.ornekAnlam}
                 </Yazi>
-              </Pressable>
-            </View>
+              </View>
+            )}
+
+            {!cumle && (
+              <View style={stiller.sesSatiri}>
+                <Pressable
+                  onPress={() => seslendir(simdiki.kelime, DIL)}
+                  accessibilityRole="button"
+                  accessibilityLabel="Dinle"
+                  style={({ pressed }) => [stiller.sesDugmesi, pressed && { opacity: 0.7 }]}
+                >
+                  <Ionicons name="volume-high" size={40} color={renk.yuzey} />
+                </Pressable>
+                <Pressable
+                  onPress={() => seslendir(simdiki.kelime, DIL, true)}
+                  accessibilityRole="button"
+                  accessibilityLabel="Yavaş dinle"
+                  style={({ pressed }) => [stiller.yavas, pressed && { opacity: 0.7 }]}
+                >
+                  <Yazi tur="etiket" kalinlik="yariKalin" renk={renk.ana}>
+                    Yavaş
+                  </Yazi>
+                </Pressable>
+              </View>
+            )}
             {!sesVarMi() && (
               <Yazi tur="etiket" style={stiller.ortala}>
                 Ses uygulamanın yeni sürümüyle gelecek.
@@ -197,13 +242,13 @@ export default function DilCalismasi() {
                   value={yazilan}
                   onChangeText={setYazilan}
                   onSubmitEditing={denetle}
-                  placeholder="Duyduğunu yaz"
+                  placeholder={cumle ? 'Boşluğa gelen kelime' : 'Duyduğunu yaz'}
                   placeholderTextColor={renk.soluk}
                   autoCapitalize="none"
                   autoCorrect={false}
                   spellCheck={false}
                   returnKeyType="done"
-                  accessibilityLabel="Duyduğun kelimeyi yaz"
+                  accessibilityLabel={cumle ? 'Boşluğa gelen kelimeyi yaz' : 'Duyduğun kelimeyi yaz'}
                   style={stiller.giris}
                 />
                 <Yazi tur="etiket">Klavyeyi 🌐 ile Rusçaya çevir. Vurgu işareti gerekmez.</Yazi>
@@ -241,38 +286,78 @@ export default function DilCalismasi() {
                 )}
                 {yaziSonucu === false && <YanlisYazi yazilan={yazilan} kelime={simdiki.kelime} />}
 
-                <RusYazi boyut={40} kalin style={stiller.ortala} accessibilityLanguage="ru">
-                  {simdiki.kelime}
-                </RusYazi>
-                {!!turMetni(simdiki) && (
-                  <Yazi tur="ikincil" style={stiller.ortala}>
-                    {turMetni(simdiki)}
-                  </Yazi>
-                )}
-                <Yazi tur="bolumBasligi" style={stiller.ortala}>
-                  {simdiki.anlam}
-                </Yazi>
-
-                {!!simdiki.ornek && (
-                  <Pressable
-                    onPress={() => seslendir(simdiki.ornek, DIL)}
-                    accessibilityRole="button"
-                    accessibilityLabel={`Örnek cümleyi dinle: ${simdiki.ornekAnlam}`}
-                    style={({ pressed }) => [stiller.ornek, pressed && { opacity: 0.75 }]}
-                  >
-                    <View style={stiller.ornekSatir}>
-                      <Ionicons name="volume-medium-outline" size={22} color={renk.ana} />
-                      <RusYazi boyut={20} style={stiller.esnek} accessibilityLanguage="ru">
-                        {simdiki.ornek}
+                {cumle && (
+                  <View style={stiller.arka}>
+                    <Pressable
+                      onPress={() => seslendir(doluCumle(simdiki), DIL)}
+                      accessibilityRole="button"
+                      accessibilityLabel={`Cümleyi dinle: ${simdiki.ornekAnlam}`}
+                      style={({ pressed }) => [stiller.ornek, pressed && { opacity: 0.75 }]}
+                    >
+                      <View style={stiller.ornekSatir}>
+                        <Ionicons name="volume-medium-outline" size={22} color={renk.ana} />
+                        <RusYazi boyut={22} style={stiller.esnek} accessibilityLanguage="ru">
+                          {simdiki.ornek.split(BOSLUK)[0]}
+                          <RusYazi boyut={22} kalin renk={renk.ana}>
+                            {simdiki.kelime}
+                          </RusYazi>
+                          {simdiki.ornek.split(BOSLUK)[1] ?? ''}
+                        </RusYazi>
+                      </View>
+                      <Yazi tur="ikincil">{simdiki.ornekAnlam}</Yazi>
+                    </Pressable>
+                    {!!simdiki.ipucu && (
+                      <RusYazi boyut={18} style={stiller.ortala} accessibilityLanguage="ru">
+                        {`${simdiki.ipucu} → ${simdiki.kelime}`}
                       </RusYazi>
-                    </View>
-                    {!!simdiki.ornekAnlam && <Yazi tur="ikincil">{simdiki.ornekAnlam}</Yazi>}
-                  </Pressable>
+                    )}
+                    {!!simdiki.not && (
+                      <Yazi tur="ikincil" style={stiller.ortala}>
+                        {simdiki.not}
+                      </Yazi>
+                    )}
+                    {!!kurallar[simdiki.paket] && (
+                      <Dugme tur="yazi" etiket="Kuralı gör" onPress={() => setKuralAcik(true)} />
+                    )}
+                  </View>
                 )}
-                {!!simdiki.not && (
-                  <RusYazi boyut={16} renk={renk.ikincil}>
-                    {simdiki.not}
-                  </RusYazi>
+
+                {!cumle && (
+                  <>
+                    <RusYazi boyut={40} kalin style={stiller.ortala} accessibilityLanguage="ru">
+                      {simdiki.kelime}
+                    </RusYazi>
+                    {!!turMetni(simdiki) && (
+                      <Yazi tur="ikincil" style={stiller.ortala}>
+                        {turMetni(simdiki)}
+                      </Yazi>
+                    )}
+                    <Yazi tur="bolumBasligi" style={stiller.ortala}>
+                      {simdiki.anlam}
+                    </Yazi>
+
+                    {!!simdiki.ornek && (
+                      <Pressable
+                        onPress={() => seslendir(simdiki.ornek, DIL)}
+                        accessibilityRole="button"
+                        accessibilityLabel={`Örnek cümleyi dinle: ${simdiki.ornekAnlam}`}
+                        style={({ pressed }) => [stiller.ornek, pressed && { opacity: 0.75 }]}
+                      >
+                        <View style={stiller.ornekSatir}>
+                          <Ionicons name="volume-medium-outline" size={22} color={renk.ana} />
+                          <RusYazi boyut={20} style={stiller.esnek} accessibilityLanguage="ru">
+                            {simdiki.ornek}
+                          </RusYazi>
+                        </View>
+                        {!!simdiki.ornekAnlam && <Yazi tur="ikincil">{simdiki.ornekAnlam}</Yazi>}
+                      </Pressable>
+                    )}
+                    {!!simdiki.not && (
+                      <RusYazi boyut={16} renk={renk.ikincil}>
+                        {simdiki.not}
+                      </RusYazi>
+                    )}
+                  </>
                 )}
 
                 {yazma && yaziSonucu === null ? (
@@ -291,6 +376,19 @@ export default function DilCalismasi() {
           </View>
         )}
       </ScrollView>
+
+      <AltSayfa
+        gorunur={kuralAcik}
+        onKapat={() => setKuralAcik(false)}
+        baslik={simdiki?.konu || 'Kural'}
+        sagKapat="Kapat"
+      >
+        <View style={stiller.kuralSayfa}>
+          <RusYazi boyut={17} selectable>
+            {simdiki ? kurallar[simdiki.paket] : ''}
+          </RusYazi>
+        </View>
+      </AltSayfa>
     </View>
   );
 }
@@ -367,6 +465,8 @@ const stiller = StyleSheet.create({
     backgroundColor: renk.zemin,
   },
   arka: { gap: 12 },
+  cumleOn: { gap: 10, paddingVertical: 8 },
+  kuralSayfa: { gap: 12, paddingBottom: 16 },
   sonuc: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 8, padding: 12, borderRadius: 12 },
   ornek: { gap: 6, padding: 14, borderRadius: 12, backgroundColor: renk.zemin },
   ornekSatir: { flexDirection: 'row', alignItems: 'center', gap: 10 },

@@ -1,10 +1,10 @@
 // Dil öğrenimi kelimeleri (P-138; `mantik/dil.ts`). Tablo: dil_kelime (göç 34).
 
 import {
+  anahtar,
   atla,
   cevapla,
   izAlanlari,
-  sade,
   type DilKodu,
   type Iz,
   type Kelime,
@@ -27,6 +27,8 @@ interface Satir {
   ornek: string;
   ornek_anlam: string;
   not_metni: string;
+  ipucu: string | null;
+  konu: string | null;
   gorulme: number;
   hata: number;
   aralik: number;
@@ -52,6 +54,8 @@ function satirdan(s: Satir): Kelime {
     ornek: s.ornek,
     ornekAnlam: s.ornek_anlam,
     not: s.not_metni,
+    ipucu: s.ipucu ?? '',
+    konu: s.konu ?? '',
     gorulme: s.gorulme,
     hata: s.hata,
     aralik: s.aralik,
@@ -92,7 +96,7 @@ export async function paketiEkle(
     for (const k of paket.kelimeler) {
       const var_ = await y.ilk<{ id: string }>('SELECT id FROM dil_kelime WHERE dil = ? AND sade = ?', [
         paket.dil,
-        sade(k.kelime),
+        anahtar(k),
       ]);
       if (var_) {
         atlanan++;
@@ -100,15 +104,15 @@ export async function paketiEkle(
       }
       sira++;
       await y.calistir(
-        `INSERT INTO dil_kelime (id, dil, paket, sira, kelime, sade, anlam, tur, cins, ornek, ornek_anlam, not_metni, eklendi)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        `INSERT INTO dil_kelime (id, dil, paket, sira, kelime, sade, anlam, tur, cins, ornek, ornek_anlam, not_metni, eklendi, ipucu, konu)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
         [
           idUret(),
           paket.dil,
           paket.ad,
           sira,
           k.kelime,
-          sade(k.kelime),
+          anahtar(k),
           k.anlam,
           k.tur,
           k.cins,
@@ -116,6 +120,8 @@ export async function paketiEkle(
           k.ornekAnlam,
           k.not,
           bugun,
+          k.ipucu ?? '',
+          k.konu ?? '',
         ],
       );
       eklenen++;

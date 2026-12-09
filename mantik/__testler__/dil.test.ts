@@ -1,5 +1,9 @@
 import {
+  anahtar,
   atla,
+  BOSLUK,
+  doluCumle,
+  konuDagilimi,
   BOS_TEKRAR,
   bugunkuKartlar,
   fiilCiftleri,
@@ -182,5 +186,31 @@ describe('Yazımın takvimi (P-142)', () => {
     expect(ogrenmeGrubu({ ...y, yazim: a })).toBe('ogreniyor');
     expect(ogrenmeGrubu(k(2, { yazim: a }))).toBe('ogreniyor');
     expect(grupSayilari([y, k(2)])).toEqual({ bildigim: 0, ogreniyor: 1, yeni: 1 });
+  });
+});
+
+describe('Boşluk doldurma (P-144)', () => {
+  const c = (sira: number, ek: Partial<Kelime> = {}) =>
+    k(sira, {
+      tur: 'cumle',
+      kelime: 'Москве́',
+      ornek: `Я живу́ в ${BOSLUK}.`,
+      ipucu: 'Москва́',
+      konu: 'Yer: в / на + -е',
+      ...ek,
+    });
+
+  it('dolu cümle, anahtar cümleden', () => {
+    expect(doluCumle(c(1))).toBe('Я живу́ в Москве́.');
+    expect(anahtar(c(1))).toBe('c:я живу в ___');
+    expect(anahtar(k(1, { kelime: 'Дом' }))).toBe('дом');
+  });
+
+  it('yeni kelimeler ve cümleler karışık gelir; kelime istatistiğine cümle girmez', () => {
+    const liste = [k(1), k(2), k(3), c(4), c(5, { ornek: `Он в ${BOSLUK}.` })];
+    expect(bugunkuKartlar(liste, BUGUN, 4).map((x) => x.id)).toEqual(['k1', 'k4', 'k2', 'k5']);
+    expect(grupSayilari(liste)).toEqual({ bildigim: 0, ogreniyor: 0, yeni: 3 });
+    expect(konuDagilimi(liste)).toEqual([{ ad: 'Yer: в / на + -е', toplam: 2, bildigim: 0 }]);
+    expect(dagarcikMetni(liste, 'ru', BUGUN)).toContain('Gramer (boşluk doldurma): Yer: в / на + -е 0/2');
   });
 });

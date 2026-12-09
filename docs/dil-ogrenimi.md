@@ -91,6 +91,12 @@ Claude telefondaki veriyi göremez; kişisel veri telefonda kalır kuralı da s�
 - İlerleme (oturum açıksa) kişinin kendi `dil_ilerleme` satırlarına gider; Claude dağarcığı oradan okur. "Dağarcığımı paylaş" yine duruyor.
 - Kartta göstermeden **Biliyorum** denebilir.
 
+## 8. Gramer: boşluk doldurma (P-144)
+
+- Kart: boşluklu cümle, yalın hâl, Türkçesi → çekimli hâli yazılır. Önde ses yok; cevaptan sonra dolu cümle okunur, kural bir dokunuşta.
+- Konular sırayla: yer (в / на + -е) → belirtme hâli → у меня́ есть / нет → fiil çekimi → geçmiş zaman → sıfat-isim uyumu. Her konu ayrı paket ve kısa kural.
+- Cümleler bildiğin kelimelerle kurulur; yeni olan hâl ekidir.
+
 ## Açık sorular
 
 - Yazmada yanlış cevap verilince "Aslında biliyordum" diye düzeltme olsun mu?

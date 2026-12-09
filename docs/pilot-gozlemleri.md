@@ -731,3 +731,8 @@ Sonuç: Ses düzeldi (P-141'in ısınma okuması). → kararlar.md (Dil: yazım�
 Ne dedi: "supabase tablosunda 200 kelime var, telefonda 230, supabase'i eşitlesek iyi olabilir. Yazım çalışmaları iyi gidiyor, acaba diyorum, yazımını yapmadan o kelimeyi biliyorum diye işaretlemesek mi, bu beni yazmaya zorlar ve iyi olabilir. Özellikle ismin halleri gibi gramer konularında daha rahat olabilirim. Bir de dağarcığımı, bildiğim fiil, isim gibi grup toplamları ile görmek daha yönlendirici olabilir, belki başka detay gruplama da olabilir" Seçimler: her zaman yazarak; gruplar "Bildiğim (yazmayı kapsar), Öğreniyorum, Yeni"; türe göre ve fiillerde tamamlanmış / süren çifti.
 Nerede: Rusça › çalışma, istatistik; Supabase paketleri
 Sonuç: Deneme paketi de Supabase'e yazıldı (230 = 230). → kararlar.md (Dil: bilmek yazabilmektir).
+
+### P-144 · 9 Aralık 2026 · Behnan · iPhone, 1.6.0 (14)
+Ne dedi: "Yazımla birlikte kelime öğrenme çalışmaları iyi gidiyor. Ancak önerdiğin gibi isimlerin halleri ve diğer konularda da birlikte ilerleme sağlama zamanı geldi. Bu açıdan, şu an çok basit olan örnek cümleleri kullanabiliriz gibi geldi bana" Seçimler: boşluk doldurma; önerilen sırayla, yer (-е) ile başla; yalnız bildiği kelimelerle; her konunun başında kısa kural.
+Nerede: Rusça › çalışma; Supabase paketleri
+Sonuç: → kararlar.md (Dil: gramer, boşluk doldurma). "Hâl 1 · Nerede? (-е)" (32 cümle) Supabase'e yazıldı. Bildiği (yazabildiği) 63 kelimede yalnız 9 isim olduğundan cümlelerin çerçevesi bildikleriyle, boşluktaki isimler çoğunlukla paketlerindeki isimlerden.

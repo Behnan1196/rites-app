@@ -19,6 +19,31 @@ export interface KelimeBilgisi {
   ornek: string;
   ornekAnlam: string;
   not: string;
+  /** P-144: boşluk doldurma (tur 'cumle'): boşluğa gelen kelimenin yalın hâli. */
+  ipucu?: string;
+  /** P-144: gramer konusu ("Yer: в / на + -е"). */
+  konu?: string;
+}
+
+/**
+ * P-144: boşluk doldurma kartı. `ornek` boşluklu cümle (`___`), `kelime` boşluğa gelen çekimli
+ * kelime (yazılacak cevap), `ipucu` yalın hâli, `anlam` ve `ornekAnlam` cümlenin Türkçesi.
+ */
+export const CUMLE = 'cumle';
+export const BOSLUK = '___';
+
+export function cumleMi(k: Pick<KelimeBilgisi, 'tur'>): boolean {
+  return k.tur === CUMLE;
+}
+
+/** Boşluğu cevapla doldurulmuş cümle (seslendirme ve kartın arkası). */
+export function doluCumle(k: Pick<KelimeBilgisi, 'ornek' | 'kelime'>): string {
+  return k.ornek.replace(BOSLUK, k.kelime);
+}
+
+/** Telefonda tekil anahtar: kelimede kelimenin sade hâli, cümlede cümlenin. */
+export function anahtar(k: Pick<KelimeBilgisi, 'tur' | 'kelime' | 'ornek'>): string {
+  return cumleMi(k) ? `c:${sade(k.ornek)}` : sade(k.kelime);
 }
 
 /** Telefondaki kelime: bilgisi ve tekrar durumu. */
@@ -163,7 +188,7 @@ export function ogrenmeGrubu(k: Kelime): OgrenmeGrubu {
 
 export function grupSayilari(kelimeler: readonly Kelime[]): Record<OgrenmeGrubu, number> {
   const s: Record<OgrenmeGrubu, number> = { bildigim: 0, ogreniyor: 0, yeni: 0 };
-  for (const k of kelimeler) s[ogrenmeGrubu(k)]++;
+  for (const k of kelimeler) if (!cumleMi(k)) s[ogrenmeGrubu(k)]++;
   return s;
 }
 
@@ -185,7 +210,8 @@ export interface TurSatiri {
   bildigim: number;
 }
 
-export function turDagilimi(kelimeler: readonly Kelime[]): TurSatiri[] {
+export function turDagilimi(tumu: readonly Kelime[]): TurSatiri[] {
+  const kelimeler = tumu.filter((k) => !cumleMi(k));
   const bilinen = new Set(TUR_GRUPLARI.flatMap((g) => g.turler));
   const satirlar = TUR_GRUPLARI.map((g) => {
     const grup = kelimeler.filter((k) => g.turler.includes(k.tur));
@@ -204,6 +230,19 @@ export function turDagilimi(kelimeler: readonly Kelime[]): TurSatiri[] {
 /** P-143: notunda tamamlanmış / süren çifti yazan fiil. */
 export function ciftliFiilMi(k: Pick<Kelime, 'tur' | 'not'>): boolean {
   return k.tur === 'fiil' && /tamamlanmış|süren:/.test(k.not);
+}
+
+/** P-144: gramer konularına göre cümleler (bildiğin / toplam), paket sırasıyla. */
+export function konuDagilimi(kelimeler: readonly Kelime[]): TurSatiri[] {
+  const satirlar = new Map<string, TurSatiri>();
+  for (const k of [...kelimeler].filter(cumleMi).sort((a, b) => a.sira - b.sira)) {
+    const ad = k.konu || k.paket;
+    const s = satirlar.get(ad) ?? { ad, toplam: 0, bildigim: 0 };
+    s.toplam++;
+    if (ogrenmeGrubu(k) === 'bildigim') s.bildigim++;
+    satirlar.set(ad, s);
+  }
+  return [...satirlar.values()];
 }
 
 export function fiilCiftleri(kelimeler: readonly Kelime[]): { toplam: number; bildigim: number } {
@@ -240,11 +279,16 @@ export function bugunkuKartlar(kelimeler: readonly Kelime[], bugun: Gun, gunlukY
     .sort((a, b) => (a.sonraki! < b.sonraki! ? -1 : a.sonraki! > b.sonraki! ? 1 : a.sira - b.sira));
   const bugunBaslanan = kelimeler.filter((k) => k.ilk === bugun).length;
   const kalan = gunlukYeni <= SINIRSIZ ? Infinity : Math.max(0, gunlukYeni - bugunBaslanan);
-  const yeniler = kelimeler
-    .filter((k) => k.sonraki === null)
-    .sort((a, b) => a.sira - b.sira)
-    .slice(0, kalan);
-  return [...tekrarlar, ...yeniler];
+  const yeni = kelimeler.filter((k) => k.sonraki === null).sort((a, b) => a.sira - b.sira);
+  // P-144: yeni kelimeler ve cümleler sırayla karışık gelir (cümle paketi sonda kalmasın).
+  const yeniKelime = yeni.filter((k) => !cumleMi(k));
+  const yeniCumle = yeni.filter(cumleMi);
+  const karisik: Kelime[] = [];
+  for (let i = 0; i < Math.max(yeniKelime.length, yeniCumle.length); i++) {
+    if (yeniKelime[i]) karisik.push(yeniKelime[i]!);
+    if (yeniCumle[i]) karisik.push(yeniCumle[i]!);
+  }
+  return [...tekrarlar, ...karisik.slice(0, kalan)];
 }
 
 /** "8 tekrar · 10 yeni" · "Bugünlük bitti" */
@@ -337,12 +381,16 @@ export function durumSayilari(kelimeler: readonly Kelime[]): Record<KelimeDurumu
 
 /** Claude'a yapıştırılacak dağarcık metni (kelimeler vurgulu, paket sırasıyla; P-142 grupları). */
 export function dagarcikMetni(kelimeler: readonly Kelime[], dil: DilKodu, bugun: Gun): string {
-  const sirali = [...kelimeler].sort((a, b) => a.sira - b.sira);
-  const satirlar = [`${DIL_ADI[dil]} dağarcığım (Rites, ${uzunTarih(bugun)}) · ${kelimeler.length} kelime`];
+  const sirali = [...kelimeler].filter((k) => !cumleMi(k)).sort((a, b) => a.sira - b.sira);
+  const satirlar = [`${DIL_ADI[dil]} dağarcığım (Rites, ${uzunTarih(bugun)}) · ${sirali.length} kelime`];
   const turler = turDagilimi(kelimeler)
     .map((s) => `${s.ad} ${s.bildigim}/${s.toplam}`)
     .join(' · ');
   if (turler) satirlar.push(`Türe göre bildiklerim: ${turler}`);
+  const konular = konuDagilimi(kelimeler)
+    .map((s) => `${s.ad} ${s.bildigim}/${s.toplam}`)
+    .join(' · ');
+  if (konular) satirlar.push(`Gramer (boşluk doldurma): ${konular}`);
   for (const g of GRUPLAR) {
     const grup = sirali.filter((k) => ogrenmeGrubu(k) === g);
     if (grup.length === 0) continue;
@@ -373,7 +421,7 @@ export interface IlerlemeSatiri {
 
 export function ilerlemeSatirlari(kelimeler: readonly Kelime[]): IlerlemeSatiri[] {
   return kelimeler.map((k) => ({
-    sade: sade(k.kelime),
+    sade: anahtar(k),
     kelime: k.kelime,
     anlam: k.anlam,
     paket: k.paket,
@@ -398,6 +446,8 @@ export function sunucuKelimesi(s: {
   ornek: string;
   ornek_anlam: string;
   not_metni: string;
+  ipucu?: string | null;
+  konu?: string | null;
 }): KelimeBilgisi {
   return {
     kelime: s.kelime.normalize('NFC'),
@@ -407,5 +457,7 @@ export function sunucuKelimesi(s: {
     ornek: s.ornek.normalize('NFC'),
     ornekAnlam: s.ornek_anlam,
     not: s.not_metni,
+    ipucu: s.ipucu ?? '',
+    konu: s.konu ?? '',
   };
 }

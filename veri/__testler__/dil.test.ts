@@ -35,6 +35,29 @@ describe('Dil kelimeleri (P-138)', () => {
     expect(hepsi[30]).toMatchObject({ kelime: 'кни́га', paket: 'Ek', sira: 31, sonraki: null });
   });
 
+  it('boşluk doldurma: ipucu ve konu saklanır, aynı cümle iki kez eklenmez (P-144)', async () => {
+    const cumle = {
+      kelime: 'Москве́',
+      anlam: "Moskova'da yaşıyorum.",
+      tur: 'cumle',
+      cins: '',
+      ornek: 'Я живу́ в ___.',
+      ornekAnlam: "Moskova'da yaşıyorum.",
+      not: '',
+      ipucu: 'Москва́',
+      konu: 'Yer',
+    };
+    const paket = {
+      dil: 'ru' as const,
+      ad: 'Hâl 1',
+      kelimeler: [cumle, { ...cumle, kelime: 'до́ме', ornek: 'Он в ___.' }],
+      hatalar: [],
+    };
+    expect(await paketiEkle(kapi, paket, BUGUN, idUret)).toEqual({ eklenen: 2, atlanan: 0 });
+    expect(await paketiEkle(kapi, paket, BUGUN, idUret)).toEqual({ eklenen: 0, atlanan: 2 });
+    expect((await kelimeler(oku, 'ru'))[0]).toMatchObject({ tur: 'cumle', ipucu: 'Москва́', konu: 'Yer' });
+  });
+
   it('cevap yazılır, sıfırlanır; tablo yedeğe girer', async () => {
     await paketiEkle(kapi, paketOku('дом | ev'), BUGUN, idUret);
     const [k] = await kelimeler(oku, 'ru');

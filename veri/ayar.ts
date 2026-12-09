@@ -53,6 +53,8 @@ export interface Ayarlar {
   dil_gunluk_yeni: number;
   /** P-138: dil kartlarında yazma adımı açık mı. */
   dil_yazma: boolean;
+  /** P-144: gramer paketlerinin kuralları (paket adı → kural metni). */
+  dil_kurallar: Record<string, string>;
 }
 
 export type AyarAnahtari = keyof Ayarlar;
