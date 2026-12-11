@@ -67,6 +67,9 @@ describe('Dil kelimeleri (P-138)', () => {
     await cevapYaz(kapi, oku, k!.id, false, BUGUN, 'yazim');
     expect((await kelimeler(oku, 'ru'))[0]).toMatchObject({ aralik: 3, yazim: { aralik: 0, hata: 1, sonraki: BUGUN } });
     await atlaYaz(kapi, oku, k!.id, BUGUN);
+    // P-145: dinlemenin takvimi.
+    await cevapYaz(kapi, oku, k!.id, true, BUGUN, 'dinleme');
+    expect((await kelimeler(oku, 'ru'))[0]!.dinleme).toMatchObject({ aralik: 3, sonraki: '2026-12-11' });
     expect((await kelimeler(oku, 'ru'))[0]!.yazim).toMatchObject({ hata: 1, sonraki: '2026-12-11' });
     await kelimeyiSifirla(kapi, k!.id);
     expect((await kelimeler(oku, 'ru'))[0]).toMatchObject({
@@ -75,6 +78,7 @@ describe('Dil kelimeleri (P-138)', () => {
       ilk: null,
       gorulme: 0,
       yazim: { gorulme: 0, sonraki: null },
+      dinleme: { gorulme: 0, sonraki: null },
     });
     expect(YEDEK_TABLOLARI).toContain('dil_kelime');
   });

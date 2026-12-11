@@ -39,6 +39,11 @@ interface Satir {
   y_aralik: number;
   y_sonraki: string | null;
   y_ilk: string | null;
+  d_gorulme: number;
+  d_hata: number;
+  d_aralik: number;
+  d_sonraki: string | null;
+  d_ilk: string | null;
 }
 
 function satirdan(s: Satir): Kelime {
@@ -67,6 +72,13 @@ function satirdan(s: Satir): Kelime {
       aralik: s.y_aralik ?? 0,
       sonraki: (s.y_sonraki ?? null) as Gun | null,
       ilk: (s.y_ilk ?? null) as Gun | null,
+    },
+    dinleme: {
+      gorulme: s.d_gorulme ?? 0,
+      hata: s.d_hata ?? 0,
+      aralik: s.d_aralik ?? 0,
+      sonraki: (s.d_sonraki ?? null) as Gun | null,
+      ilk: (s.d_ilk ?? null) as Gun | null,
     },
   };
 }
@@ -131,7 +143,7 @@ export async function paketiEkle(
 }
 
 function izYaz(kapi: Kapi, id: string, iz: Iz, a: TekrarAlanlari): Promise<void> {
-  const on = iz === 'anlam' ? '' : 'y_';
+  const on = iz === 'anlam' ? '' : iz === 'yazim' ? 'y_' : 'd_';
   return kapi.yaz(['dil'], (y) =>
     y.calistir(
       `UPDATE dil_kelime SET ${on}gorulme = ?, ${on}hata = ?, ${on}aralik = ?, ${on}sonraki = ?, ${on}ilk = ? WHERE id = ?`,
@@ -165,7 +177,7 @@ export async function atlaYaz(kapi: Kapi, oku: Okuyucu, id: string, bugun: Gun):
 export function kelimeyiSifirla(kapi: Kapi, id: string): Promise<void> {
   return kapi.yaz(['dil'], (y) =>
     y.calistir(
-      'UPDATE dil_kelime SET gorulme = 0, hata = 0, aralik = 0, sonraki = NULL, ilk = NULL, y_gorulme = 0, y_hata = 0, y_aralik = 0, y_sonraki = NULL, y_ilk = NULL WHERE id = ?',
+      'UPDATE dil_kelime SET gorulme = 0, hata = 0, aralik = 0, sonraki = NULL, ilk = NULL, y_gorulme = 0, y_hata = 0, y_aralik = 0, y_sonraki = NULL, y_ilk = NULL, d_gorulme = 0, d_hata = 0, d_aralik = 0, d_sonraki = NULL, d_ilk = NULL WHERE id = ?',
       [id],
     ),
   );

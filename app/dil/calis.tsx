@@ -6,9 +6,12 @@
 // P-143: çalışma hep yazarak (iz hep 'yazim'); anlamın dalları eski kayıtlar için duruyor.
 // P-144: boşluk doldurma kartı (tur 'cumle'): önde boşluklu cümle, yalın hâl ve Türkçesi (ses yok,
 // cevabı söylemesin); boşluğa gelen çekimli kelime yazılır; arkada dolu cümle okunur, konu ve kural.
+// P-145: yazma yeniden seçenek ("Yazarak çalış", kapalıyken anlamın takvimi). `?mod=dinle`:
+// dinle-anla: bilinen kelimelerin örnek cümleleri yazısız okunur; Göster → Rusçası ve Türkçesi;
+// Anladım / Anlamadım (dinlemenin takvimi).
 
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { router } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -24,6 +27,8 @@ import {
   DIL_ADI,
   BOSLUK,
   cumleMi,
+  dinlemeMetni,
+  dinlenebilirMi,
   doluCumle,
   harfKarsilastir,
   izGorunumu,
@@ -50,6 +55,8 @@ export default function DilCalismasi() {
   const ust = useSafeAreaInsets();
   const liste = useSorgu(['dil'], (o) => kelimeler(o, DIL), []);
   const gunlukYeni = useAyar('dil_gunluk_yeni');
+  const yazmaAyari = useAyar('dil_yazma');
+  const { mod } = useLocalSearchParams<{ mod?: string }>();
 
   const [sira, setSira] = useState<string[] | null>(null);
   const [iz, setIz] = useState<Iz>('anlam');
@@ -62,11 +69,12 @@ export default function DilCalismasi() {
   const [yaziSonucu, setYaziSonucu] = useState<boolean | null>(null);
 
   // Çalışma sırası bir kez, veri gelince kurulur (sonraki cevaplar sırayı değiştirmesin).
-  // P-143: bilmek yazabilmektir; çalışma hep yazarak (yazımın takvimi).
-  if (sira === null && !liste.yukleniyor && !gunlukYeni.yukleniyor) {
-    const secilen: Iz = 'yazim';
+  // P-145: yazma ayara bağlı; dinle-anla ayrı mod.
+  if (sira === null && !liste.yukleniyor && !gunlukYeni.yukleniyor && !yazmaAyari.yukleniyor) {
+    const secilen: Iz = mod === 'dinle' ? 'dinleme' : yazmaAyari.veri === true ? 'yazim' : 'anlam';
+    const kaynak = secilen === 'dinleme' ? liste.veri.filter(dinlenebilirMi) : liste.veri;
     const kartlar = bugunkuKartlar(
-      liste.veri.map((k) => izGorunumu(k, secilen)),
+      kaynak.map((k) => izGorunumu(k, secilen)),
       bugun,
       gunlukYeni.veri ?? VARSAYILAN_GUNLUK_YENI,
     );
@@ -75,12 +83,14 @@ export default function DilCalismasi() {
     setToplam(kartlar.length);
   }
   const yazma = iz === 'yazim';
+  const dinleme = iz === 'dinleme';
 
   const kelimeHaritasi = new Map((liste.veri ?? []).map((k) => [k.id, k]));
   const simdiki: Kelime | undefined = sira?.[0] ? kelimeHaritasi.get(sira[0]) : undefined;
   const simdikiId = simdiki?.id;
   const cumle = !!simdiki && cumleMi(simdiki);
-  const simdikiKelime = simdiki && !cumle ? simdiki.kelime : undefined;
+  // Kart açılınca okunan: kelime; dinle-anla'da cümle; boşluk doldurmada hiçbiri.
+  const simdikiKelime = simdiki && dinleme ? dinlemeMetni(simdiki) : simdiki && !cumle ? simdiki.kelime : undefined;
   const doluMetin = simdiki && cumle ? doluCumle(simdiki) : undefined;
   const kurallar = useAyar('dil_kurallar').veri ?? {};
   const [kuralAcik, setKuralAcik] = useState(false);
@@ -91,8 +101,8 @@ export default function DilCalismasi() {
   }, [simdikiId, simdikiKelime]);
   // P-144: cümlede cevap görününce dolu cümle okunur.
   useEffect(() => {
-    if (doluMetin && asama === 'goster') seslendir(doluMetin, DIL);
-  }, [doluMetin, asama]);
+    if (doluMetin && asama === 'goster' && !dinleme) seslendir(doluMetin, DIL);
+  }, [doluMetin, asama, dinleme]);
   useEffect(() => () => sesiDurdur(), []);
 
   const cevap = (biliyorum: boolean) => {
@@ -147,7 +157,11 @@ export default function DilCalismasi() {
         {sira !== null && toplam === 0 && (
           <View style={stiller.bitis}>
             <Yazi tur="bolumBasligi">Bugünlük kart yok</Yazi>
-            <Yazi tur="ikincil">Tekrarı gelen kelime ve yeni kelime kalmadı. Yarın görüşürüz.</Yazi>
+            <Yazi tur="ikincil">
+              {dinleme
+                ? 'Dinlenecek cümle kalmadı. Kelime öğrendikçe onların cümleleri de buraya gelir.'
+                : 'Tekrarı gelen kelime ve yeni kelime kalmadı. Yarın görüşürüz.'}
+            </Yazi>
             <Dugme tur="ana" etiket="Kapat" onPress={() => router.back()} />
           </View>
         )}
@@ -157,9 +171,11 @@ export default function DilCalismasi() {
             <Ionicons name="checkmark-circle" size={56} color={renk.ana} />
             <Yazi tur="bolumBasligi">Bugünlük bitti</Yazi>
             <Yazi>
-              {yazma
-                ? `${toplam} kelime; ${ilkSeferde} tanesini ilk seferde doğru yazdın.`
-                : `${toplam} kelime çalıştın; ${ilkSeferde} tanesini ilk seferde bildin.`}
+              {dinleme
+                ? `${toplam} cümle dinledin; ${ilkSeferde} tanesini ilk seferde anladın.`
+                : yazma
+                  ? `${toplam} kelime; ${ilkSeferde} tanesini ilk seferde doğru yazdın.`
+                  : `${toplam} kelime çalıştın; ${ilkSeferde} tanesini ilk seferde bildin.`}
             </Yazi>
             {atlanan > 0 && (
               <Yazi tur="ikincil">{`${atlanan} kelimeyi atladın; birkaç gün sonra yeniden sorulacak.`}</Yazi>
@@ -171,7 +187,61 @@ export default function DilCalismasi() {
           </View>
         )}
 
-        {simdiki && (
+        {simdiki && dinleme && (
+          <View style={stiller.kart}>
+            <Yazi tur="kutuBasligi" renk={renk.vurguYazi} style={stiller.ortala}>
+              Dinle ve anla
+            </Yazi>
+            <View style={stiller.sesSatiri}>
+              <Pressable
+                onPress={() => seslendir(dinlemeMetni(simdiki), DIL)}
+                accessibilityRole="button"
+                accessibilityLabel="Cümleyi dinle"
+                style={({ pressed }) => [stiller.sesDugmesi, pressed && { opacity: 0.7 }]}
+              >
+                <Ionicons name="volume-high" size={40} color={renk.yuzey} />
+              </Pressable>
+              <Pressable
+                onPress={() => seslendir(dinlemeMetni(simdiki), DIL, true)}
+                accessibilityRole="button"
+                accessibilityLabel="Yavaş dinle"
+                style={({ pressed }) => [stiller.yavas, pressed && { opacity: 0.7 }]}
+              >
+                <Yazi tur="etiket" kalinlik="yariKalin" renk={renk.ana}>
+                  Yavaş
+                </Yazi>
+              </Pressable>
+            </View>
+            {asama === 'dinle' ? (
+              <>
+                <Yazi tur="ikincil" style={stiller.ortala}>
+                  Cümleyi dinle, ne dediğini anlamaya çalış. İstediğin kadar yeniden dinleyebilirsin.
+                </Yazi>
+                <Dugme tur="ana" etiket="Göster" onPress={() => setAsama('goster')} />
+              </>
+            ) : (
+              <View style={stiller.arka}>
+                <RusYazi boyut={22} style={stiller.ortala} accessibilityLanguage="ru">
+                  {dinlemeMetni(simdiki)}
+                </RusYazi>
+                <Yazi tur="bolumBasligi" style={stiller.ortala}>
+                  {simdiki.ornekAnlam}
+                </Yazi>
+                {!cumle && (
+                  <RusYazi boyut={16} renk={renk.ikincil} style={stiller.ortala}>
+                    {`${simdiki.kelime} — ${simdiki.anlam}`}
+                  </RusYazi>
+                )}
+                <View style={stiller.ikili}>
+                  <Dugme tur="ikincil" etiket="Anlamadım" onPress={() => cevap(false)} style={stiller.esnek} />
+                  <Dugme tur="ana" etiket="Anladım" onPress={() => cevap(true)} style={stiller.esnek} />
+                </View>
+              </View>
+            )}
+          </View>
+        )}
+
+        {simdiki && !dinleme && (
           <View style={stiller.kart}>
             {cumle ? (
               // Kiril harfli konu adı uygulamanın yazı tipinde karışık görünüyordu: sistem yazı tipiyle.

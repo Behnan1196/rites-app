@@ -14,7 +14,7 @@ import { RusYazi } from '@/bilesen/dil/RusYazi';
 import { Dugme } from '@/bilesen/Dugme';
 import { EkranKabi } from '@/bilesen/EkranKabi';
 import { useKisaMesaj } from '@/bilesen/KisaMesaj';
-import { Bolum, SecenekHapi } from '@/bilesen/Secim';
+import { AcKapa, Bolum, SecenekHapi } from '@/bilesen/Secim';
 import { olcu, renk } from '@/bilesen/tema';
 import { Yazi } from '@/bilesen/Yazi';
 import {
@@ -26,6 +26,8 @@ import {
   grupSayilari,
   konuDagilimi,
   cumleMi,
+  dinlemeSayilari,
+  dinlenebilirMi,
   type TurSatiri,
   turDagilimi,
   fiilCiftleri,
@@ -60,7 +62,7 @@ function imza(kelimeler: readonly Kelime[]): string {
   return kelimeler
     .map(
       (k) =>
-        `${k.id}:${k.aralik}:${k.hata}:${k.sonraki ?? ''}:${k.yazim.aralik}:${k.yazim.hata}:${k.yazim.sonraki ?? ''}`,
+        `${k.id}:${k.aralik}:${k.hata}:${k.sonraki ?? ''}:${k.yazim.aralik}:${k.yazim.hata}:${k.yazim.sonraki ?? ''}:${k.dinleme.aralik}:${k.dinleme.sonraki ?? ''}`,
     )
     .join('|');
 }
@@ -124,12 +126,19 @@ export default function Rusca() {
 
   const hepsi = liste.veri ?? [];
   const eklenenPaketler = new Set(hepsi.map((k) => k.paket));
-  // P-143: çalışma hep yazarak; bugünkü kartlar yazımın takviminden.
+  // P-145: yazma yeniden seçenek; kapalıyken anlamın takvimi. Dinle-anla ayrı.
+  const yazma = useAyar('dil_yazma').veri === true;
   const bugunku = bugunkuKartlar(
-    hepsi.map((k) => izGorunumu(k, 'yazim')),
+    hepsi.map((k) => izGorunumu(k, yazma ? 'yazim' : 'anlam')),
     bugun,
     gunlukYeni,
   );
+  const dinlenecek = bugunkuKartlar(
+    hepsi.filter(dinlenebilirMi).map((k) => izGorunumu(k, 'dinleme')),
+    bugun,
+    gunlukYeni,
+  );
+  const dinlemeSayisi = dinlemeSayilari(hepsi);
   const sayilar = grupSayilari(hepsi);
   const turler = turDagilimi(hepsi);
   const ciftler = fiilCiftleri(hepsi);
@@ -193,13 +202,30 @@ export default function Rusca() {
       {hepsi.length > 0 && (
         <>
           <Bolum style={stiller.bolum}>
-            <Yazi tur="kutuBasligi">Bugün</Yazi>
+            <Yazi tur="kutuBasligi">{yazma ? 'Bugün · kelimeler (yazarak)' : 'Bugün · kelimeler'}</Yazi>
             <Yazi tur="bolumBasligi">{bugunMetni(bugunku)}</Yazi>
             <Dugme
               tur="ana"
-              etiket="Çalışmaya başla"
+              etiket="Kelime çalış"
               pasif={bugunku.length === 0}
               onPress={() => router.push('/dil/calis')}
+            />
+          </Bolum>
+
+          {/* P-145: dinle-anla: bilinen kelimelerin örnek cümleleri yazısız. */}
+          <Bolum style={stiller.bolum}>
+            <Yazi tur="kutuBasligi">Dinle ve anla</Yazi>
+            <Yazi tur="bolumBasligi">
+              {dinlemeSayisi.toplam === 0 ? 'Kelime öğrendikçe cümleler gelir' : bugunMetni(dinlenecek)}
+            </Yazi>
+            {dinlemeSayisi.toplam > 0 && (
+              <Yazi tur="ikincil">{`Anladığın cümleler: ${dinlemeSayisi.anladigim} / ${dinlemeSayisi.toplam}`}</Yazi>
+            )}
+            <Dugme
+              tur="ikincil"
+              etiket="Dinleyerek çalış"
+              pasif={dinlenecek.length === 0}
+              onPress={() => router.push('/dil/calis?mod=dinle')}
             />
           </Bolum>
 
@@ -268,6 +294,13 @@ export default function Rusca() {
           <Dugme tur="ikincil" etiket="Paket ekle" onPress={() => setPaketAcik(true)} />
 
           <Bolum style={stiller.bolum}>
+            <View style={stiller.ayarSatiri}>
+              <View style={stiller.esnek}>
+                <Yazi kalinlik="yariKalin">Yazarak çalış</Yazi>
+                <Yazi tur="ikincil">Kelimeyi dinledikten sonra klavyeyle yaz; doğruysa biliyorsun.</Yazi>
+              </View>
+              <AcKapa acik={yazma} etiket="Yazarak çalış" onDegis={(a) => void ayarYaz(kapi, 'dil_yazma', a)} />
+            </View>
             <Yazi kalinlik="yariKalin">Günde yeni kelime</Yazi>
             <View style={stiller.cipler}>
               {GUNLUK_YENI_SECENEKLERI.map((n) => (
@@ -427,6 +460,7 @@ const stiller = StyleSheet.create({
   dagarcikMetni: { padding: 12, borderRadius: 12, backgroundColor: renk.zemin },
   ortala: { textAlign: 'center' },
   paketler: { gap: 8 },
+  ayarSatiri: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   paketSatiri: {
     flexDirection: 'row',
     alignItems: 'center',

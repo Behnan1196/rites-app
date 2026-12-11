@@ -442,6 +442,17 @@ export const GOCLER: readonly Goc[] = [
       ALTER TABLE dil_kelime ADD COLUMN konu TEXT NOT NULL DEFAULT '';
     `,
   },
+  {
+    // P-145 (11 Aralık): dinle-anla takvimi (örnek cümleyi yazısız dinleyip anlamak).
+    surum: 37,
+    sql: `
+      ALTER TABLE dil_kelime ADD COLUMN d_gorulme INTEGER NOT NULL DEFAULT 0;
+      ALTER TABLE dil_kelime ADD COLUMN d_hata INTEGER NOT NULL DEFAULT 0;
+      ALTER TABLE dil_kelime ADD COLUMN d_aralik INTEGER NOT NULL DEFAULT 0;
+      ALTER TABLE dil_kelime ADD COLUMN d_sonraki TEXT;
+      ALTER TABLE dil_kelime ADD COLUMN d_ilk TEXT;
+    `,
+  },
 ];
 
 /** Göç listesi 1'den başlayıp birer birer artıyor mu? (Yazım hatasına karşı.) */

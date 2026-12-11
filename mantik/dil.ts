@@ -63,22 +63,44 @@ export interface Kelime extends KelimeBilgisi {
   ilk: Gun | null;
   /** P-142: yazımın ayrı tekrar takvimi (Yazarak çalış). Üstteki alanlar anlamın takvimi. */
   yazim: TekrarAlanlari;
+  /** P-145: dinle-anla takvimi (örnek cümleyi yazısız dinleyip anlamak). */
+  dinleme: TekrarAlanlari;
 }
 
-/** Hangi takvim: anlam (dinle, göster) ya da yazım (dinle, yaz). */
-export type Iz = 'anlam' | 'yazim';
+/** Hangi takvim: anlam (dinle, göster), yazım (dinle, yaz) ya da dinleme (cümleyi dinle, anla). */
+export type Iz = 'anlam' | 'yazim' | 'dinleme';
 
 export const BOS_TEKRAR: TekrarAlanlari = { gorulme: 0, hata: 0, aralik: 0, sonraki: null, ilk: null };
 
 /** Kelimeyi seçilen takvimin alanlarıyla verir (yazımda tekrar alanları yazımınkiler). */
 export function izGorunumu(k: Kelime, iz: Iz): Kelime {
-  return iz === 'anlam' ? k : { ...k, ...k.yazim };
+  return iz === 'anlam' ? k : { ...k, ...(iz === 'yazim' ? k.yazim : k.dinleme) };
 }
 
 export function izAlanlari(k: Kelime, iz: Iz): TekrarAlanlari {
-  return iz === 'anlam'
-    ? { gorulme: k.gorulme, hata: k.hata, aralik: k.aralik, sonraki: k.sonraki, ilk: k.ilk }
-    : k.yazim;
+  if (iz === 'yazim') return k.yazim;
+  if (iz === 'dinleme') return k.dinleme;
+  return { gorulme: k.gorulme, hata: k.hata, aralik: k.aralik, sonraki: k.sonraki, ilk: k.ilk };
+}
+
+/**
+ * P-145: dinle-anla kartı olabilir mi: örnek cümlesi olan ve bilinen kelime (anlamda ya da
+ * yazımda son cevabı doğru) ya da bilinen boşluk doldurma cümlesi. Yeni kelimenin cümlesi
+ * anlaşılmaz; önce kelime öğrenilir.
+ */
+export function dinlenebilirMi(k: Kelime): boolean {
+  return !!k.ornek && (k.aralik > 0 || k.yazim.aralik > 0);
+}
+
+/** Dinlenecek cümle (boşluk doldurmada dolu hâli). */
+export function dinlemeMetni(k: Kelime): string {
+  return cumleMi(k) ? doluCumle(k) : k.ornek;
+}
+
+/** P-145: anladığın cümleler / dinlenebilir cümleler. */
+export function dinlemeSayilari(kelimeler: readonly Kelime[]): { anladigim: number; toplam: number } {
+  const d = kelimeler.filter(dinlenebilirMi);
+  return { anladigim: d.filter((k) => k.dinleme.aralik > 0).length, toplam: d.length };
 }
 
 export type KelimeDurumu = 'yeni' | 'ogreniyor' | 'biliyor' | 'zor';
@@ -181,7 +203,8 @@ export const GRUP_ADI: Record<OgrenmeGrubu, string> = {
 };
 
 export function ogrenmeGrubu(k: Kelime): OgrenmeGrubu {
-  if (k.yazim.aralik > 0) return 'bildigim';
+  // P-145: yazma yeniden seçenek; anlamda ya da yazımda son cevabı doğru olan "Bildiğim".
+  if (k.yazim.aralik > 0 || k.aralik > 0) return 'bildigim';
   if (k.sonraki === null && k.yazim.sonraki === null) return 'yeni';
   return 'ogreniyor';
 }

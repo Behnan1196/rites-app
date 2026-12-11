@@ -1,5 +1,8 @@
 import {
   anahtar,
+  dinlemeMetni,
+  dinlemeSayilari,
+  dinlenebilirMi,
   atla,
   BOSLUK,
   doluCumle,
@@ -47,6 +50,7 @@ function k(sira: number, ek: Partial<Kelime> = {}): Kelime {
     sonraki: null,
     ilk: null,
     yazim: BOS_TEKRAR,
+    dinleme: BOS_TEKRAR,
     ...ek,
   };
 }
@@ -146,7 +150,7 @@ describe('Dağarcık metni (P-138, P-143)', () => {
           yazim: { ...BOS_TEKRAR, aralik: 1, sonraki: BUGUN },
         }),
         k(2, { kelime: 'нет', tur: 'ifade' }),
-        k(3, { kelime: 'дом', tur: 'isim', sonraki: BUGUN, aralik: 1 }),
+        k(3, { kelime: 'дом', tur: 'isim', sonraki: BUGUN, aralik: 0, hata: 1 }),
       ],
       'ru',
       BUGUN,
@@ -183,9 +187,10 @@ describe('Yazımın takvimi (P-142)', () => {
     const a = atla(y.yazim, BUGUN);
     expect(a).toMatchObject({ gorulme: 0, hata: 0, aralik: 0, sonraki: '2026-12-11', ilk: BUGUN });
     // P-143: yazmadan bilinmez; anlamda bilinen ama yazılmamış "Öğreniyorum".
-    expect(ogrenmeGrubu({ ...y, yazim: a })).toBe('ogreniyor');
+    // P-145: anlamda bilinen de "Bildiğim" (yazma yeniden seçenek).
+    expect(ogrenmeGrubu({ ...y, yazim: a })).toBe('bildigim');
     expect(ogrenmeGrubu(k(2, { yazim: a }))).toBe('ogreniyor');
-    expect(grupSayilari([y, k(2)])).toEqual({ bildigim: 0, ogreniyor: 1, yeni: 1 });
+    expect(grupSayilari([y, k(2)])).toEqual({ bildigim: 1, ogreniyor: 0, yeni: 1 });
   });
 });
 
@@ -212,5 +217,26 @@ describe('Boşluk doldurma (P-144)', () => {
     expect(grupSayilari(liste)).toEqual({ bildigim: 0, ogreniyor: 0, yeni: 3 });
     expect(konuDagilimi(liste)).toEqual([{ ad: 'Yer: в / на + -е', toplam: 2, bildigim: 0 }]);
     expect(dagarcikMetni(liste, 'ru', BUGUN)).toContain('Gramer (boşluk doldurma): Yer: в / на + -е 0/2');
+  });
+});
+
+describe('Dinle-anla (P-145)', () => {
+  it('yalnız örnek cümlesi olan bilinen kelime ve cümle; ayrı takvim', () => {
+    const bilinen = k(1, { ornek: 'Я до́ма.', aralik: 3, sonraki: '2026-12-11' });
+    const yazilan = k(2, { ornek: 'Он там.', yazim: { ...BOS_TEKRAR, aralik: 1, sonraki: BUGUN } });
+    const yeni = k(3, { ornek: 'Где метро́?' });
+    const cumlesiz = k(4, { aralik: 3, sonraki: BUGUN });
+    const liste = [bilinen, yazilan, yeni, cumlesiz];
+    expect(liste.filter(dinlenebilirMi).map((x) => x.id)).toEqual(['k1', 'k2']);
+    expect(
+      bugunkuKartlar(
+        liste.filter(dinlenebilirMi).map((x) => izGorunumu(x, 'dinleme')),
+        BUGUN,
+        10,
+      ),
+    ).toHaveLength(2);
+    expect(dinlemeSayilari(liste)).toEqual({ anladigim: 0, toplam: 2 });
+    const c = k(5, { tur: 'cumle', kelime: 'до́ме', ornek: `В ${BOSLUK} тепло́.`, aralik: 1, sonraki: BUGUN });
+    expect(dinlemeMetni(c)).toBe('В до́ме тепло́.');
   });
 });

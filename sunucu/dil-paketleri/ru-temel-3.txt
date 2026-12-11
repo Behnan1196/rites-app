@@ -1,0 +1,100 @@
+вот | işte | ifade | | Вот мой дом. | İşte evim.
+ну | eee; peki | ifade | | Ну, как дела́? | Eee, nasılsın? | konuşmada çok sık
+то́лько | sadece; daha yeni | zarf | | У меня́ то́лько оди́н брат. | Sadece bir erkek kardeşim var.
+да́же | bile | zarf | | Он да́же не зна́ет. | Bilmiyor bile.
+про́сто | sadece; basitçe | zarf | | Я про́сто уста́л. | Sadece yoruldum.
+сра́зу | hemen | zarf | | Я сра́зу по́нял. | Hemen anladım.
+тогда́ | o zaman | zarf | | Тогда́ пойдём! | O zaman gidelim!
+поэ́тому | bu yüzden | zarf | | Я уста́л, поэ́тому сплю. | Yoruldum, bu yüzden uyuyorum.
+потому́ что | çünkü | bağlaç | | Я до́ма, потому́ что идёт дождь. | Evdeyim çünkü yağmur yağıyor.
+е́сли | eğer | bağlaç | | Е́сли хо́чешь, пойдём. | İstersen gidelim.
+что́бы | -mek için | bağlaç | | Я учу́ ру́сский, что́бы понима́ть фи́льмы. | Filmleri anlamak için Rusça öğreniyorum.
+кото́рый | ki o; -an, -en | zamir | | Э́то друг, кото́рый живёт в Москве́. | Bu, Moskova'da yaşayan arkadaş. | кото́рая (d), кото́рое (n)
+тако́й | böyle, öyle | zamir | | Он тако́й весёлый! | O öyle neşeli ki! | така́я (d), тако́е (n)
+весь | bütün | zamir | | Я рабо́тал весь день. | Bütün gün çalıştım. | вся (d), всё (n), все (çoğul)
+свой | kendi | zamir | | Он лю́бит свою́ рабо́ту. | Kendi işini seviyor. | своя́ (d), своё (n)
+друго́й | başka | sıfat | | Э́то друго́й челове́к. | Bu başka bir insan.
+ка́жется | galiba | ifade | | Ка́жется, он до́ма. | Galiba evde.
+вообще́ | genel olarak; hiç | zarf | | Я вообще́ не пью ко́фе. | Hiç kahve içmem.
+наприме́р | örneğin | zarf | | Наприме́р, чай. | Örneğin çay.
+наве́рное | herhalde | zarf | | Наве́рное, он прав. | Herhalde haklı.
+опя́ть | yine | zarf | | Опя́ть дождь! | Yine yağmur!
+всё равно́ | farketmez | ifade | | Мне всё равно́. | Bana farketmez.
+ничего́ | hiçbir şey; önemli değil | zamir | | Ничего́, всё хорошо́. | Önemli değil, her şey yolunda. | okunuşu: "niçivó"
+никогда́ | hiçbir zaman | zarf | | Я никогда́ не был в Москве́. | Moskova'da hiç bulunmadım.
+никто́ | hiç kimse | zamir | | Никто́ не зна́ет. | Kimse bilmiyor.
+по́сле | -den sonra | edat | | По́сле рабо́ты я гуля́ю. | İşten sonra yürüyüşe çıkarım.
+о | hakkında | edat | | Мы говори́м о рабо́те. | İş hakkında konuşuyoruz. | ardından isim -е alır
+про | hakkında (konuşma dili) | edat | | Фильм про любо́вь. | Aşk hakkında bir film.
+к | -e, -a (birine doğru) | edat | | Я иду́ к врачу́. | Doktora gidiyorum.
+от | -den | edat | | Письмо́ от ма́мы. | Annemden mektup.
+по | -de (telefonda); boyunca | edat | | Мы говори́м по телефо́ну. | Telefonda konuşuyoruz.
+че́рез | sonra (zaman); içinden | edat | | Че́рез час. | Bir saat sonra.
+поня́ть | anlamak (bir kez) | fiil | | Я не по́нял. | Anlamadım. | süren: понима́ть; kadın: поняла́
+спроси́ть | sormak (bir kez) | fiil | | Мо́жно спроси́ть? | Bir şey sorabilir miyim? | süren: спра́шивать
+уви́деть | görmek (bir kez) | fiil | | Рад тебя́ уви́деть! | Seni gördüğüme sevindim! | süren: ви́деть
+пойти́ | gitmek (yola çıkmak) | fiil | | Я пойду́ домо́й. | Ben eve gideyim. | süren: идти́
+прийти́ | gelmek (varmak) | fiil | | Он пришёл домо́й. | Eve geldi. | geçmiş: пришёл, пришла́
+уйти́ | gidip ayrılmak | fiil | | Она́ уже́ ушла́. | O çoktan gitti. | süren: уходи́ть
+купи́ть | satın almak (bir kez) | fiil | | Я купи́л хлеб. | Ekmek aldım. | süren: покупа́ть
+сде́лать | yapmak (bitirmek) | fiil | | Я всё сде́лал. | Her şeyi yaptım. | süren: де́лать
+нача́ть | başlamak (bir kez) | fiil | | Он на́чал рабо́тать. | Çalışmaya başladı. | süren: начина́ть
+рассказа́ть | anlatmak | fiil | | Расскажи́ о себе́! | Kendinden bahset! | süren: расска́зывать
+объясни́ть | açıklamak | fiil | | Объясни́, пожа́луйста. | Açıklar mısın, lütfen. | süren: объясня́ть
+ве́рить | inanmak | fiil | | Я тебе́ ве́рю. | Sana inanıyorum.
+реши́ть | karar vermek; çözmek | fiil | | Я реши́л учи́ть ру́сский. | Rusça öğrenmeye karar verdim. | süren: реша́ть
+чу́вствовать | hissetmek | fiil | | Как ты себя́ чу́вствуешь? | Kendini nasıl hissediyorsun? | ilk в okunmaz: "çústvovat"
+лежа́ть | yatmak; (yatay) durmak | fiil | | Кни́га лежи́т на столе́. | Kitap masada duruyor.
+случи́ться | olmak (başa gelmek) | fiil | | Что случи́лось? | Ne oldu?
+е́здить | (araçla) gidip gelmek | fiil | | Я е́зжу на рабо́ту на метро́. | İşe metroyla gidiyorum. | tek seferlik: е́хать
+встре́тить | karşılaşmak; karşılamak | fiil | | Я встре́тил дру́га. | Bir arkadaşa rastladım. | süren: встреча́ть
+стать | olmak (dönüşmek) | fiil | | Он стал врачо́м. | Doktor oldu. | süren: станови́ться
+меня́ зову́т | benim adım | ifade | | Меня́ зову́т Бехна́н. | Benim adım Behnan.
+о́чень прия́тно | memnun oldum | ifade | | — Меня́ зову́т А́нна. — О́чень прия́тно! | — Benim adım Anna. — Memnun oldum!
+не́ за что | bir şey değil | ifade | | — Спаси́бо! — Не́ за что! | — Teşekkürler! — Bir şey değil!
+с удово́льствием | memnuniyetle | ifade | | — Пойдём? — С удово́льствием! | — Gidelim mi? — Memnuniyetle!
+до встре́чи | görüşmek üzere | ifade | | До встре́чи за́втра! | Yarın görüşmek üzere!
+год | yıl | isim | e | В э́том году́ я учу́ ру́сский. | Bu yıl Rusça öğreniyorum. | "yıl" sayılarda: лет
+ме́сяц | ay (takvim) | isim | e | Я был там ме́сяц. | Orada bir ay kaldım.
+жизнь | hayat | isim | d | Така́я жизнь! | Hayat böyle! | -ь ile biten dişil
+де́ло | iş, mesele | isim | n | Э́то моё де́ло. | Bu benim meselem. | Как дела́? = Nasılsın?
+вопро́с | soru | isim | e | У меня́ вопро́с. | Bir sorum var.
+отве́т | cevap | isim | e | Я не зна́ю отве́т. | Cevabı bilmiyorum.
+исто́рия | hikâye; tarih | isim | d | Интере́сная исто́рия! | İlginç bir hikâye!
+фильм | film | isim | e | Како́й фильм ты смо́тришь? | Hangi filmi izliyorsun?
+кни́га | kitap | isim | d | Э́то моя́ люби́мая кни́га. | Bu en sevdiğim kitap.
+му́зыка | müzik | isim | d | Я люблю́ му́зыку. | Müziği severim.
+де́ньги | para | isim | | У меня́ нет де́нег. | Param yok. | yalnız çoğul
+лю́ди | insanlar | isim | | Здесь мно́го люде́й. | Burada çok insan var. | челове́к'in çoğulu
+де́ти | çocuklar | isim | | Де́ти игра́ют в па́рке. | Çocuklar parkta oynuyor. | ребёнок'un çoğulu
+мужчи́на | erkek, adam | isim | e | Кто э́тот мужчи́на? | Bu adam kim? | -а ile bitse de eril
+же́нщина | kadın | isim | d | Э́та же́нщина — врач. | Bu kadın doktor.
+шко́ла | okul | isim | d | Сын в шко́ле. | Oğlum okulda.
+страна́ | ülke | isim | d | Кака́я краси́вая страна́! | Ne güzel bir ülke!
+ме́сто | yer | isim | n | Э́то моё ме́сто. | Burası benim yerim.
+раз | kez | isim | e | Я был там оди́н раз. | Orada bir kez bulundum.
+пробле́ма | sorun | isim | d | Нет пробле́м! | Sorun yok!
+голова́ | baş, kafa | isim | d | У меня́ боли́т голова́. | Başım ağrıyor.
+рука́ | el, kol | isim | d | Дай ру́ку. | Elini ver.
+по́езд | tren | isim | e | По́езд идёт в Москву́. | Tren Moskova'ya gidiyor.
+авто́бус | otobüs | isim | e | Где авто́бус? | Otobüs nerede?
+биле́т | bilet | isim | e | У тебя́ есть биле́т? | Biletin var mı?
+рестора́н | restoran | isim | e | Пойдём в рестора́н! | Restorana gidelim!
+кафе́ | kafe | isim | n | Мы в кафе́. | Kafedeyiz. | hiç değişmez
+о́тпуск | izin, tatil | isim | e | Я в о́тпуске. | İzindeyim.
+зима́ | kış | isim | d | Зима́ в Москве́ дли́нная. | Moskova'da kış uzun.
+ле́то | yaz | isim | n | Ле́то — моё люби́мое вре́мя. | Yaz en sevdiğim mevsim.
+о́сень | sonbahar | isim | d | Сейча́с о́сень. | Şimdi sonbahar. | -ь ile biten dişil
+весна́ | ilkbahar | isim | d | Весна́ пришла́! | Bahar geldi!
+ста́рый | eski; yaşlı | sıfat | | Э́то ста́рый дом. | Bu eski bir ev.
+молодо́й | genç | sıfat | | Он ещё молодо́й. | O daha genç.
+плохо́й | kötü | sıfat | | Плохо́й день. | Kötü bir gün.
+интере́сный | ilginç | sıfat | | Интере́сный фильм! | İlginç bir film!
+ру́сский | Rus; Rusça | sıfat | | Ру́сский язы́к. | Rus dili. | Rusça konuşmak: по-ру́сски
+тру́дный | zor | sıfat | | Э́то тру́дный вопро́с. | Bu zor bir soru.
+лёгкий | kolay; hafif | sıfat | | Э́то лёгкий текст. | Bu kolay bir metin. | okunuşu: "lyóhkiy"
+пе́рвый | birinci, ilk | sıfat | | Мой пе́рвый уро́к. | İlk dersim.
+после́дний | son | sıfat | | Э́то после́дний авто́бус. | Bu son otobüs.
+гото́в | hazır | sıfat | | Я гото́в! | Hazırım! | kadın söylerse: гото́ва
+прав | haklı | sıfat | | Ты прав. | Haklısın. | kadına: права́
+ну́жно | gerek | zarf | | Мне ну́жно рабо́тать. | Çalışmam gerek.

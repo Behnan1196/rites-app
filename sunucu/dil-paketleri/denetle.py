@@ -6,10 +6,10 @@ for l in open('mantik/dilPaketleri.ts'):
     if len(p)>4: deneme.add(p[0].strip().replace('́','').lower())
 import os,glob
 for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'*.txt')):
-    if os.path.abspath(f)==os.path.abspath(sys.argv[1]): continue
+    if os.path.abspath(f)==os.path.abspath(sys.argv[1]) or os.path.basename(f).startswith('ru-hal'): continue
     for l in open(f):
         p=l.split('|')
-        if len(p)>4: deneme.add(p[0].strip().replace('\u0301','').lower())
+        if len(p)>4: deneme.add(p[0].strip().replace('\u0301','').lower().replace('ё','е'))
 gor=set();hata=0
 def kelimeler(s): return re.findall(r"[\ẃ-]+",s)
 for n,l in enumerate(open(sys.argv[1]),1):
@@ -23,7 +23,8 @@ for n,l in enumerate(open(sys.argv[1]),1):
     if s in gor: print(n,'tekrar',k); hata+=1
     gor.add(s)
     if t not in ['isim','fiil','sıfat','zarf','zamir','edat','bağlaç','sayı','ifade','ünlem']: print(n,'tür',t); hata+=1
-    if c not in ('','e','d','n') or (t=='isim')!=(c!=''): print(n,'cins',t,c); hata+=1
+    not_ = p[6] if len(p)>6 else ''
+    if c not in ('','e','d','n') or (t=='isim' and c=='' and 'çoğul' not in not_) or (t!='isim' and c!=''): print(n,'cins',t,c); hata+=1
     for f in (k,o):
         if re.search('[A-Za-z]',f): print(n,'latin',f); hata+=1
     for w in kelimeler(k+' '+o):

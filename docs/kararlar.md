@@ -939,3 +939,11 @@ Kart modelinin bir sonraki adımı. Çeşitler alan alan tasarlanır; pilotta il
 - **Cümleler bildiği kelimelerle:** çerçeve kelimeler yazabildiklerinden; boşluktaki isimler çoğunlukla Temel 1–2'den (bildiği isim az). — Ürün sahibi (P-144); uygulanışı: Öneri
 - **Her konunun kısa kuralı:** paketin kuralı Paketler'de "Kuralı oku", eklenince telefonda saklanır; kartta "Kuralı gör", Rusça ekranında **Gramer** bölümünde konu satırına dokununca. — Ürün sahibi (P-144)
 - **Kelime ve cümleler birlikte ilerler:** yeni kelimeler ve yeni cümleler sırayla karışık gelir (günlük sınır ikisine birlikte). Kelime istatistikleri cümleleri saymaz; Gramer bölümünde konu konu bildiğin / toplam; Kelimelerim'de "Gramer cümleleri"; dağarcık metninde "Gramer" satırı. — Öneri (P-144)
+
+## Dil: dinlemeye ağırlık (11 Aralık, P-145)
+
+- **Öncelik dinleyerek anlamak; gramer sonra.** Dağarcık A1 listesine (≈780 kelime) doğru büyüyecek: sıklık paketleri (Temel 3–6) ve izlenen podcast bölümlerinin dökümünden çıkarılan yeni kelimelerin paketleri. — Ürün sahibi (P-145: ikisi birlikte)
+- **Yazma yeniden seçenek:** "Yazarak çalış" anahtarı geri geldi (kapalıyken Dinle → Göster → Biliyorum / Tekrar, anlamın takvimi). "Bildiğim": anlamda ya da yazımda son cevabı doğru. P-143'teki "her zaman yazarak" ve "bilmek yazabilmektir" bununla değişti. — Ürün sahibi (P-145)
+- **Dinle ve anla:** Rusça ekranında ayrı bölüm ve "Dinleyerek çalış". Bilinen kelimelerin örnek cümleleri (ve bilinen boşluk doldurma cümlelerinin dolu hâli) yazısız okunur (normal, yavaş); Göster → Rusçası, Türkçesi ve kelime; Anladım / Anlamadım. Kendi takvimi (yerel göç 37, `d_*`); "Anladığın cümleler: x / y". Yeni kelimenin cümlesi gelmez (önce kelime öğrenilir). — Ürün sahibi (P-145: dinle-anla kartı); ayrıntılar: Öneri
+- **Temel 3** (100 kelime): dinlemede sık geçen bağlaç ve konuşma sözcükleri (вот, ну, то́лько, потому́ что, е́сли, кото́рый…), tamamlanmış fiiller (поня́ть, пойти́, прийти́, купи́ть…), tanışma kalıpları, zaman, yolculuk, mevsimler, sık sıfatlar. — Öneri (P-145)
+- **Podcast paketi:** bölümün dökümü (YouTube → "Dökümü göster") sohbete yapıştırılır; Claude dağarcıkla karşılaştırır, yeni kelimelerden bölümün kendi cümleleriyle paket yazar. — Öneri (P-145)

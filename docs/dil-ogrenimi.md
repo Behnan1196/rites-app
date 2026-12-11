@@ -97,6 +97,12 @@ Claude telefondaki veriyi göremez; kişisel veri telefonda kalır kuralı da s�
 - Konular sırayla: yer (в / на + -е) → belirtme hâli → у меня́ есть / нет → fiil çekimi → geçmiş zaman → sıfat-isim uyumu. Her konu ayrı paket ve kısa kural.
 - Cümleler bildiğin kelimelerle kurulur; yeni olan hâl ekidir.
 
+## 9. Dinlemeye ağırlık (P-145)
+
+- Hedef: A1 kelime listesi (ТРКИ ≈ 780), sonra A2 (≈ 1300). Sıklık paketleri + podcast bölümlerinden paketler.
+- Yazma seçenek; "Dinle ve anla": bilinen kelimelerin cümleleri yazısız dinlenir, Anladım / Anlamadım.
+- Gramer (boşluk doldurma) dinleme oturduktan sonra sürer.
+
 ## Açık sorular
 
 - Yazmada yanlış cevap verilince "Aslında biliyordum" diye düzeltme olsun mu?
