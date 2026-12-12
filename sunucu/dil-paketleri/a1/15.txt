@@ -1,0 +1,32 @@
+# Boş zaman ve kültür
+чита́ть | okumak | fiil | | Я чита́ю кни́гу. | Bir kitap okuyorum. | tamamlanmış: прочита́ть
+смотре́ть | bakmak, izlemek | fiil | | Мы смо́трим фильм. | Film izliyoruz. | tamamlanmış: посмотре́ть
+слу́шать | dinlemek | fiil | | Я слу́шаю му́зыку. | Müzik dinliyorum.
+гуля́ть | yürüyüşe çıkmak, gezmek | fiil | | Мы гуля́ем в па́рке. | Parkta yürüyoruz.
+отдыха́ть | dinlenmek | fiil | | Сейча́с я отдыха́ю. | Şu an dinleniyorum.
+занима́ться | uğraşmak; spor yapmak | fiil | | Я занима́юсь спо́ртом. | Spor yapıyorum.
+игра́ть | oynamak; (çalgı) çalmak | fiil | | Он игра́ет на гита́ре. | Gitar çalıyor.
+спортза́л | spor salonu | isim | e | Спортза́л ря́дом. | Spor salonu yakında.
+исто́рия | hikâye; tarih | isim | d | Интере́сная исто́рия! | İlginç bir hikâye!
+фильм | film | isim | e | Како́й фильм ты смо́тришь? | Hangi filmi izliyorsun?
+кни́га | kitap | isim | d | Э́то моя́ люби́мая кни́га. | Bu en sevdiğim kitap.
+му́зыка | müzik | isim | d | Я люблю́ му́зыку. | Müziği severim.
+о́тпуск | izin, tatil | isim | e | Я в о́тпуске. | İzindeyim.
+кино́ | sinema | isim | n | Пойдём в кино́! | Sinemaya gidelim! | değişmez
+конце́рт | konser | isim | e | Конце́рт начина́ется в семь. | Konser yedide başlıyor.
+спорт | spor | isim | e | Я люблю́ спорт. | Sporu severim.
+футбо́л | futbol | isim | e | Внук игра́ет в футбо́л. | Torunum futbol oynuyor.
+пла́вать | yüzmek | fiil | | Я люблю́ пла́вать в мо́ре. | Denizde yüzmeyi severim. | hareket fiili: плыть (bir yöne)
+танцева́ть | dans etmek | fiil | | Она́ хорошо́ танцу́ет. | O iyi dans ediyor.
+петь | şarkı söylemek | fiil | | Ба́бушка лю́бит петь. | Büyükannem şarkı söylemeyi sever.
+пе́сня | şarkı | isim | d | Э́то моя́ люби́мая пе́сня. | Bu benim en sevdiğim şarkı.
+фотографи́ровать | fotoğraf çekmek | fiil | | Я люблю́ фотографи́ровать приро́ду. | Doğanın fotoğrafını çekmeyi severim.
+фо́то | fotoğraf | isim | n | Покажи́ фо́то. | Fotoğrafı göster. | değişmez
+газе́та | gazete | isim | d | Где сего́дняшняя газе́та? | Bugünkü gazete nerede?
+журна́л | dergi | isim | e | Я чита́ю журна́л. | Dergi okuyorum.
+интерне́т | internet | isim | e | Здесь есть интерне́т? | Burada internet var mı?
+гита́ра | gitar | isim | d | Он игра́ет на гита́ре. | O gitar çalıyor.
+хо́бби | hobi | isim | n | Како́е у тебя́ хо́бби? | Hobin ne? | değişmez
+игра́ | oyun | isim | d | Э́то интере́сная игра́. | Bu ilginç bir oyun.
+пра́здник | bayram, tatil günü | isim | e | За́втра пра́здник. | Yarın bayram.
+вы́ставка | sergi | isim | d | Вы́ставка в музе́е. | Müzede sergi var.

@@ -954,3 +954,13 @@ Kart modelinin bir sonraki adımı. Çeşitler alan alan tasarlanır; pilotta il
 - **Ekrandan kalkanlar:** Paketler listesi (Ekle, Kuralı oku), "Paket ekle" (yapıştırma), "Dağarcığımı paylaş", boş ekrandaki deneme düğmesi. Kurallar Gramer bölümünde ve kartta "Kuralı gör"de sürüyor; Claude dağarcığı sunucudaki ilerlemeden okur. İnternet yokken ilk açılışta "Yeniden dene". — Ürün sahibi (P-146)
 - **Alt başlık** "A1 düzeyi: kelime, dinleme ve gramer kartları."; Kelimelerim sayısı yalnız kelimeleri sayar (gramer cümleleri hariç, gruplarla aynı). — Öneri (P-146)
 
+## Dil: kurs düzeni, A1 → A2 (12 Aralık, P-147)
+
+- **Rusça bir kurs gibi:** seviye (A1, sonra A2) → üniteler. Her ünite bir gramer konusu: **bilgi kartı** (kısa kural, çekim tablosu, örnekler) ve **alıştırmalar**; bitince ünite "Tamamlandı" (son sonuç "9/12"). Kart kart aralıklı tekrar, "Bildiğim / Öğreniyorum", günde yeni kelime ve yazarak çalış ayarları kalkar; şimdiye kadarki işaretler kullanılmaz. P-138–P-146'daki çalışma düzeninin yerine. — Ürün sahibi (P-147: "A1 paketi", "işaretlediklerimi boşver"); kurs düzeni: Öneri
+- **A1 ünitelerinin sırası (taslak):** 1 İsmin cinsiyeti, çoğul · 2 Zamirler, iyelik · 3 Şimdiki zaman · 4 Nerede? в / на + -е (Hâl 1 buraya) · 5 Belirtme hâli · 6 у меня́ есть / нет · 7 Sıfat-isim uyumu · 8 Geçmiş zaman · 9 Gelecek zaman · 10 Hareket fiilleri · 11 мне нра́вится, мне … лет · 12 Sayılar, saat, tarih · 13 с + araç hâli · 14 Emir kipi. — Öneri (P-147)
+- **Alıştırma türleri:** boşluk doldur (yazarak) · doğru biçimi seç (3–4 seçenek) · dinle ve anla (yazısız, Göster) · cümle kur (karışık kelimeleri diz). — Ürün sahibi (P-147: dördü de)
+- **Sözlük:** A1'in kelimeleri konulara ayrılmış; hepsi biliniyor sayılır. Arama; A–Я, türe ya da konuya göre dizme; **yıldız** (zorlandıkların, "Yıldızlılar" süzgeci; başka takip yok); **kelime ekle**. Kelimeye dokununca dinlenir, örnek cümlesi görünür. — Ürün sahibi (P-147: yalnız yıldız)
+- **A1 sözlüğü ≈ 780 kelime** (ТРКИ elementer listesine göre); bugünkü 330 kelimeye ≈ 450 kelime eklenir. — Ürün sahibi (P-147)
+- **Sözlükten dinleme kart kart:** seçili konu, tür ya da yıldızlıların örnek cümleleri yazısız okunur; Göster → Rusçası ve Türkçesi; Sonraki. — Ürün sahibi (P-147)
+- **İlerleme sunucuda da** (P-139 istisnası sürer): yıldızlı kelimeler ve ünitelerin tamamlanma durumu; Claude buradan okur. — Öneri (P-147)
+

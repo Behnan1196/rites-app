@@ -1,98 +1,180 @@
-// Kelimelerim (P-138): bütün kelimeler durumlarına göre. Kelimeye dokununca ayrıntısı: dinle,
-// "Baştan öğren" (hiç çalışılmamış gibi), "Sil".
+// Sözlük (P-147; P-138'deki Kelimelerim'in yerine). Kelimelerin hepsi bilindiği varsayılır; takip
+// yalnız yıldız. Arama (Rusça ya da Türkçe), dizme (А–Я · Tür · Konu), Yıldızlılar süzgeci,
+// + Kelime ekle. Kelimeye dokununca: dinle, tür, anlam, örnek ve Türkçesi, yıldız; kendi eklediğin
+// kelimede Sil. "Dinle": görünen kelimelerin örnek cümleleri kart kart (dinle ve anla).
 
 import Ionicons from '@expo/vector-icons/Ionicons';
+import { router } from 'expo-router';
 import { useState } from 'react';
-import { Pressable, StyleSheet, View } from 'react-native';
+import { Pressable, StyleSheet, TextInput, View } from 'react-native';
 
 import { AltSayfa } from '@/bilesen/AltSayfa';
+import { dinlemeListesiniKur } from '@/bilesen/dil/dinlemeListesi';
 import { RusYazi } from '@/bilesen/dil/RusYazi';
 import { seslendir } from '@/bilesen/dil/seslendir';
 import { Dugme } from '@/bilesen/Dugme';
 import { EkranKabi } from '@/bilesen/EkranKabi';
-import { renk } from '@/bilesen/tema';
+import { useKisaMesaj } from '@/bilesen/KisaMesaj';
+import { SecenekHapi } from '@/bilesen/Secim';
+import { olcu, renk } from '@/bilesen/tema';
 import { Yazi } from '@/bilesen/Yazi';
-import { cumleMi, doluCumle, GRUP_ADI, ogrenmeGrubu, turMetni, type DilKodu, type OgrenmeGrubu } from '@/mantik/dil';
-import type { Gun } from '@/mantik/tarih';
-import { goreliTarih } from '@/mantik/tarih';
-import { kelimeler, kelimeyiSifirla, kelimeyiSil } from '@/veri/dil';
+import { turMetni, type DilKodu, type Kelime } from '@/mantik/dil';
+import {
+  BENIM_KELIMELERIM,
+  dinlemeOgeleri,
+  EKLENEBILIR_TURLER,
+  SOZLUK_SIRASI_ADI,
+  sozlukAra,
+  sozlukBolumleri,
+  sozlukKelimeleri,
+  type SozlukSirasi,
+} from '@/mantik/dilKurs';
+import { kelimeler, kelimeyiSil, paketiEkle, yildizYaz } from '@/veri/dil';
 import { useSorgu } from '@/veri/kancalar';
+import { yeniKimlik } from '@/veri/kimlik';
 import { useBugun } from '@/veri/useBugun';
 import { useVeri } from '@/veri/VeriSaglayici';
 
 const DIL: DilKodu = 'ru';
-/** P-142: önce çalışılması gerekenler. */
-const SIRA: OgrenmeGrubu[] = ['ogreniyor', 'bildigim', 'yeni'];
+const SIRALAR: SozlukSirasi[] = ['harf', 'tur', 'konu'];
+const CINSLER: { k: string; ad: string }[] = [
+  { k: 'e', ad: 'eril' },
+  { k: 'd', ad: 'dişil' },
+  { k: 'n', ad: 'nötr' },
+];
 
-export default function Kelimelerim() {
+const BOS_TASLAK = { kelime: '', anlam: '', tur: 'isim', cins: '', ornek: '', ornekAnlam: '' };
+
+export default function Sozluk() {
   const { kapi } = useVeri();
   const bugun = useBugun();
-  const hepsi = useSorgu(['dil'], (o) => kelimeler(o, DIL), []).veri ?? [];
+  const kisaMesaj = useKisaMesaj();
+  const hepsi = sozlukKelimeleri(useSorgu(['dil'], (o) => kelimeler(o, DIL), []).veri ?? []);
+  const [aranan, setAranan] = useState('');
+  const [sira, setSira] = useState<SozlukSirasi>('konu');
+  const [yalnizYildiz, setYalnizYildiz] = useState(false);
   const [acikId, setAcikId] = useState<string | null>(null);
   const [silOnayi, setSilOnayi] = useState(false);
-  const acik = hepsi.find((k) => k.id === acikId) ?? null;
-  // P-144: kelimeler ve gramer cümleleri ayrı.
-  const sozcukler = hepsi.filter((k) => !cumleMi(k));
-  const cumleler = hepsi.filter(cumleMi).sort((a, b) => a.sira - b.sira);
+  const [ekleAcik, setEkleAcik] = useState(false);
+  const [taslak, setTaslak] = useState(BOS_TASLAK);
 
-  const gunMetni = (g: Gun | null) => (g === null ? '' : g <= bugun ? 'bugün' : goreliTarih(g, bugun));
+  const acik = hepsi.find((k) => k.id === acikId) ?? null;
+  const yildizlilar = hepsi.filter((k) => k.yildiz).length;
+  const gorunen = sozlukAra(yalnizYildiz ? hepsi.filter((k) => k.yildiz) : hepsi, aranan);
+  const bolumler = sozlukBolumleri(gorunen, sira);
+  const cumleler = dinlemeOgeleri(gorunen);
+
+  const dinle = () => {
+    const ad = [aranan.trim() && `"${aranan.trim()}"`, yalnizYildiz && 'Yıldızlılar'].filter(Boolean).join(' · ');
+    dinlemeListesiniKur(cumleler, ad);
+    router.push('/dil/calis?mod=dinle');
+  };
+
+  const ekle = () => {
+    const k = taslak.kelime.trim();
+    const a = taslak.anlam.trim();
+    if (!k || !a) return;
+    void paketiEkle(
+      kapi,
+      {
+        dil: DIL,
+        ad: BENIM_KELIMELERIM,
+        hatalar: [],
+        kelimeler: [
+          {
+            kelime: k,
+            anlam: a,
+            tur: taslak.tur,
+            cins: taslak.tur === 'isim' ? taslak.cins : '',
+            ornek: taslak.ornek.trim(),
+            ornekAnlam: taslak.ornekAnlam.trim(),
+            not: '',
+            ipucu: '',
+            konu: 'Benim kelimelerim',
+          },
+        ],
+      },
+      bugun,
+      yeniKimlik,
+    ).then(({ eklenen }) => {
+      kisaMesaj(eklenen > 0 ? `"${k}" sözlüğe eklendi.` : `"${k}" zaten sözlükte.`);
+      setEkleAcik(false);
+      setTaslak(BOS_TASLAK);
+    });
+  };
 
   return (
     <EkranKabi
       geri="Rusça"
-      baslik="Kelimelerim"
-      altBaslik={[`${sozcukler.length} kelime`, cumleler.length > 0 && `${cumleler.length} cümle`]
-        .filter(Boolean)
-        .join(' · ')}
+      baslik="Sözlük"
+      altBaslik={[`${hepsi.length} kelime`, yildizlilar > 0 && `★ ${yildizlilar}`].filter(Boolean).join(' · ')}
+      baslikSag={
+        <Pressable
+          onPress={() => setEkleAcik(true)}
+          accessibilityRole="button"
+          accessibilityLabel="Kelime ekle"
+          hitSlop={8}
+          style={stiller.ustDugme}
+        >
+          <Ionicons name="add" size={28} color={renk.ana} />
+        </Pressable>
+      }
     >
-      {SIRA.map((g) => {
-        const grup = sozcukler.filter((k) => ogrenmeGrubu(k) === g);
-        if (grup.length === 0) return null;
-        return (
-          <View key={g} style={stiller.grup}>
-            <Yazi tur="bolumBasligi" accessibilityRole="header">{`${GRUP_ADI[g]} (${grup.length})`}</Yazi>
-            {grup.map((k) => (
-              <Pressable
-                key={k.id}
-                onPress={() => setAcikId(k.id)}
-                accessibilityRole="button"
-                accessibilityLabel={`${k.kelime}, ${k.anlam}`}
-                style={({ pressed }) => [stiller.satir, pressed && { opacity: 0.7 }]}
-              >
-                <RusYazi boyut={19} kalin style={stiller.kelime} accessibilityLanguage="ru">
-                  {k.kelime}
-                </RusYazi>
-                <Yazi tur="ikincil" style={stiller.esnek} numberOfLines={1}>
-                  {k.anlam}
-                </Yazi>
-                {!!gunMetni(k.yazim.sonraki) && <Yazi tur="etiket">{gunMetni(k.yazim.sonraki)}</Yazi>}
-              </Pressable>
-            ))}
-          </View>
-        );
-      })}
+      <View style={stiller.arama}>
+        <Ionicons name="search" size={20} color={renk.soluk} />
+        <TextInput
+          value={aranan}
+          onChangeText={setAranan}
+          placeholder="Ara: Rusça ya da Türkçe"
+          placeholderTextColor={renk.soluk}
+          autoCapitalize="none"
+          autoCorrect={false}
+          clearButtonMode="while-editing"
+          accessibilityLabel="Sözlükte ara"
+          style={stiller.aramaGirisi}
+        />
+      </View>
 
-      {cumleler.length > 0 && (
-        <View style={stiller.grup}>
-          <Yazi tur="bolumBasligi" accessibilityRole="header">{`Gramer cümleleri (${cumleler.length})`}</Yazi>
-          {cumleler.map((k) => (
-            <Pressable
+      <View style={stiller.cipler}>
+        {SIRALAR.map((s) => (
+          <SecenekHapi key={s} etiket={SOZLUK_SIRASI_ADI[s]} secili={sira === s} onPress={() => setSira(s)} />
+        ))}
+        <SecenekHapi
+          etiket={`★ ${yildizlilar}`}
+          erisimEtiketi="Yalnız yıldızlılar"
+          secili={yalnizYildiz}
+          onPress={() => setYalnizYildiz((y) => !y)}
+        />
+      </View>
+
+      <Dugme
+        tur="ikincil"
+        etiket={cumleler.length > 0 ? `Görünenleri dinle (${cumleler.length} cümle)` : 'Dinlenecek cümle yok'}
+        pasif={cumleler.length === 0}
+        onPress={dinle}
+      />
+
+      {gorunen.length === 0 && (
+        <Yazi tur="ikincil">{yalnizYildiz && !aranan ? 'Yıldızlı kelime yok.' : 'Bulunamadı.'}</Yazi>
+      )}
+
+      {bolumler.map((b) => (
+        <View key={b.baslik || 'hepsi'} style={stiller.grup}>
+          {!!b.baslik && (
+            <Yazi tur="kutuBasligi" accessibilityRole="header" style={stiller.grupBasi}>
+              {`${b.baslik} · ${b.kelimeler.length}`}
+            </Yazi>
+          )}
+          {b.kelimeler.map((k) => (
+            <KelimeSatiri
               key={k.id}
-              onPress={() => setAcikId(k.id)}
-              accessibilityRole="button"
-              accessibilityLabel={`${doluCumle(k)}, ${k.ornekAnlam}, ${GRUP_ADI[ogrenmeGrubu(k)]}`}
-              style={({ pressed }) => [stiller.cumleSatir, pressed && { opacity: 0.7 }]}
-            >
-              <RusYazi boyut={17} style={stiller.esnek} accessibilityLanguage="ru">
-                {doluCumle(k)}
-              </RusYazi>
-              <Yazi tur="etiket" renk={ogrenmeGrubu(k) === 'bildigim' ? renk.ana : renk.ikincil}>
-                {GRUP_ADI[ogrenmeGrubu(k)]}
-              </Yazi>
-            </Pressable>
+              k={k}
+              onAc={() => setAcikId(k.id)}
+              onYildiz={() => void yildizYaz(kapi, k.id, !k.yildiz)}
+            />
           ))}
         </View>
-      )}
+      ))}
 
       <AltSayfa
         gorunur={!!acik}
@@ -105,7 +187,6 @@ export default function Kelimelerim() {
           silOnayi && acik
             ? {
                 baslik: `"${acik.kelime}" silinsin mi?`,
-                aciklama: 'Bu kelimedeki ilerlemen de silinir.',
                 secenekler: [
                   {
                     etiket: 'Sil',
@@ -124,7 +205,7 @@ export default function Kelimelerim() {
       >
         {acik && (
           <View style={stiller.sayfa}>
-            <View style={stiller.ustSatir}>
+            <View style={stiller.kelimeBasi}>
               <RusYazi boyut={34} kalin style={stiller.esnek} accessibilityLanguage="ru">
                 {acik.kelime}
               </RusYazi>
@@ -132,19 +213,28 @@ export default function Kelimelerim() {
                 onPress={() => seslendir(acik.kelime, DIL)}
                 accessibilityRole="button"
                 accessibilityLabel="Dinle"
-                hitSlop={8}
+                hitSlop={6}
+                style={stiller.sesDugmesi}
               >
-                <Ionicons name="volume-high" size={30} color={renk.ana} />
+                <Ionicons name="volume-high" size={26} color={renk.yuzey} />
               </Pressable>
             </View>
-            {!!turMetni(acik) && <Yazi tur="ikincil">{turMetni(acik)}</Yazi>}
-            <Yazi tur="kartBasligi">{acik.anlam}</Yazi>
+            {!!turMetni(acik) && <Yazi tur="ikincil">{[turMetni(acik), acik.konu].filter(Boolean).join(' · ')}</Yazi>}
+            <Yazi tur="bolumBasligi">{acik.anlam}</Yazi>
             {!!acik.ornek && (
-              <Pressable onPress={() => seslendir(acik.ornek, DIL)} accessibilityRole="button">
-                <RusYazi boyut={18} accessibilityLanguage="ru">
-                  {acik.ornek}
-                </RusYazi>
-                <Yazi tur="ikincil">{acik.ornekAnlam}</Yazi>
+              <Pressable
+                onPress={() => seslendir(acik.ornek, DIL)}
+                accessibilityRole="button"
+                accessibilityLabel={`Örnek cümleyi dinle: ${acik.ornekAnlam}`}
+                style={({ pressed }) => [stiller.ornek, pressed && { opacity: 0.75 }]}
+              >
+                <View style={stiller.ornekSatir}>
+                  <Ionicons name="volume-medium-outline" size={22} color={renk.ana} />
+                  <RusYazi boyut={19} style={stiller.esnek} accessibilityLanguage="ru">
+                    {acik.ornek}
+                  </RusYazi>
+                </View>
+                {!!acik.ornekAnlam && <Yazi tur="ikincil">{acik.ornekAnlam}</Yazi>}
               </Pressable>
             )}
             {!!acik.not && (
@@ -152,57 +242,195 @@ export default function Kelimelerim() {
                 {acik.not}
               </RusYazi>
             )}
-            <Yazi tur="etiket">
-              {[
-                `Paket: ${acik.paket}`,
-                acik.gorulme > 0 && `Anlam: ${acik.gorulme} kez çalıştın, ${acik.hata} kez tekrar dedin`,
-                acik.sonraki && `Anlamda sıradaki tekrar: ${gunMetni(acik.sonraki)}`,
-                acik.yazim.gorulme > 0 &&
-                  `Yazım: ${acik.yazim.gorulme} kez yazdın, ${acik.yazim.gorulme - acik.yazim.hata} doğru`,
-                acik.yazim.sonraki && `Yazımda sıradaki: ${gunMetni(acik.yazim.sonraki)}`,
-              ]
-                .filter(Boolean)
-                .join('\n')}
-            </Yazi>
-            {(acik.sonraki !== null || acik.yazim.sonraki !== null) && (
-              <Dugme
-                tur="ikincil"
-                etiket="Baştan öğren"
-                onPress={() => {
-                  void kelimeyiSifirla(kapi, acik.id);
-                  setAcikId(null);
-                }}
-              />
-            )}
-            <Dugme tur="tehlike" etiket="Kelimeyi sil" onPress={() => setSilOnayi(true)} />
+            <Dugme
+              tur={acik.yildiz ? 'ikincil' : 'vurgu'}
+              etiket={acik.yildiz ? 'Yıldızı kaldır' : '★ Yıldızla (zorlandığım)'}
+              onPress={() => void yildizYaz(kapi, acik.id, !acik.yildiz)}
+            />
+            {acik.paket === BENIM_KELIMELERIM && <Dugme tur="tehlike" etiket="Sil" onPress={() => setSilOnayi(true)} />}
           </View>
         )}
+      </AltSayfa>
+
+      <AltSayfa
+        gorunur={ekleAcik}
+        onKapat={() => {
+          setEkleAcik(false);
+          setTaslak(BOS_TASLAK);
+        }}
+        baslik="Kelime ekle"
+        solVazgec
+        degisti={!!taslak.kelime.trim() || !!taslak.anlam.trim()}
+        sagEylem={{ etiket: 'Ekle', pasif: !taslak.kelime.trim() || !taslak.anlam.trim(), onPress: ekle }}
+      >
+        <View style={stiller.sayfa}>
+          <Alan
+            etiket="Rusça"
+            deger={taslak.kelime}
+            onDegis={(v) => setTaslak((t) => ({ ...t, kelime: v }))}
+            ornek="молоко́"
+            rus
+          />
+          <Alan
+            etiket="Türkçesi"
+            deger={taslak.anlam}
+            onDegis={(v) => setTaslak((t) => ({ ...t, anlam: v }))}
+            ornek="süt"
+          />
+          <Yazi kalinlik="yariKalin">Türü</Yazi>
+          <View style={stiller.cipler}>
+            {EKLENEBILIR_TURLER.map((t) => (
+              <SecenekHapi
+                key={t}
+                etiket={t}
+                secili={taslak.tur === t}
+                onPress={() => setTaslak((x) => ({ ...x, tur: t }))}
+              />
+            ))}
+          </View>
+          {taslak.tur === 'isim' && (
+            <>
+              <Yazi kalinlik="yariKalin">Cinsiyeti</Yazi>
+              <View style={stiller.cipler}>
+                {CINSLER.map((c) => (
+                  <SecenekHapi
+                    key={c.k}
+                    etiket={c.ad}
+                    secili={taslak.cins === c.k}
+                    onPress={() => setTaslak((x) => ({ ...x, cins: x.cins === c.k ? '' : c.k }))}
+                  />
+                ))}
+              </View>
+            </>
+          )}
+          <Alan
+            etiket="Örnek cümle (isteğe bağlı)"
+            deger={taslak.ornek}
+            onDegis={(v) => setTaslak((t) => ({ ...t, ornek: v }))}
+            ornek="Я пью молоко."
+            rus
+          />
+          <Alan
+            etiket="Örneğin Türkçesi"
+            deger={taslak.ornekAnlam}
+            onDegis={(v) => setTaslak((t) => ({ ...t, ornekAnlam: v }))}
+            ornek="Süt içiyorum."
+          />
+        </View>
       </AltSayfa>
     </EkranKabi>
   );
 }
 
+function KelimeSatiri({ k, onAc, onYildiz }: { k: Kelime; onAc: () => void; onYildiz: () => void }) {
+  return (
+    <View style={stiller.satir}>
+      <Pressable
+        onPress={onAc}
+        accessibilityRole="button"
+        accessibilityLabel={`${k.kelime}, ${k.anlam}`}
+        style={({ pressed }) => [stiller.satirIci, pressed && { opacity: 0.7 }]}
+      >
+        <RusYazi boyut={19} kalin style={stiller.kelime} accessibilityLanguage="ru">
+          {k.kelime}
+        </RusYazi>
+        <Yazi tur="ikincil" style={stiller.esnek} numberOfLines={1}>
+          {k.anlam}
+        </Yazi>
+      </Pressable>
+      <Pressable
+        onPress={onYildiz}
+        accessibilityRole="button"
+        accessibilityLabel={k.yildiz ? 'Yıldızı kaldır' : 'Yıldızla'}
+        accessibilityState={{ selected: !!k.yildiz }}
+        hitSlop={6}
+        style={stiller.yildiz}
+      >
+        <Ionicons name={k.yildiz ? 'star' : 'star-outline'} size={22} color={k.yildiz ? renk.vurgu : renk.pasif} />
+      </Pressable>
+    </View>
+  );
+}
+
+function Alan({
+  etiket,
+  deger,
+  onDegis,
+  ornek,
+  rus = false,
+}: {
+  etiket: string;
+  deger: string;
+  onDegis: (v: string) => void;
+  ornek: string;
+  rus?: boolean;
+}) {
+  return (
+    <View style={stiller.alan}>
+      <Yazi kalinlik="yariKalin">{etiket}</Yazi>
+      <TextInput
+        value={deger}
+        onChangeText={onDegis}
+        placeholder={ornek}
+        placeholderTextColor={renk.soluk}
+        autoCapitalize="none"
+        autoCorrect={!rus}
+        accessibilityLabel={etiket}
+        style={stiller.giris}
+      />
+    </View>
+  );
+}
+
 const stiller = StyleSheet.create({
-  grup: { gap: 4 },
+  ustDugme: { width: olcu.enAzDokunma, height: olcu.enAzDokunma, alignItems: 'center', justifyContent: 'center' },
+  arama: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
+    minHeight: 48,
+    paddingHorizontal: 14,
+    borderRadius: olcu.kose.dugme,
+    borderWidth: 1,
+    borderColor: renk.cizgi,
+    backgroundColor: renk.yuzey,
+  },
+  aramaGirisi: { flex: 1, fontSize: 17, color: renk.yazi, paddingVertical: 10 },
+  cipler: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
+  grup: { gap: 0 },
+  grupBasi: { marginTop: 12, marginBottom: 4 },
   satir: {
     flexDirection: 'row',
     alignItems: 'center',
-    gap: 12,
     minHeight: 52,
     borderBottomWidth: 1,
     borderBottomColor: renk.satirCizgi,
   },
-  kelime: { minWidth: 110 },
+  satirIci: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 52 },
+  kelime: { minWidth: 110, maxWidth: '50%' },
+  yildiz: { width: olcu.enAzDokunma, height: olcu.enAzDokunma, alignItems: 'center', justifyContent: 'center' },
   sayfa: { gap: 12, paddingBottom: 16 },
-  ustSatir: { flexDirection: 'row', alignItems: 'center', gap: 12 },
-  cumleSatir: {
-    flexDirection: 'row',
+  kelimeBasi: { flexDirection: 'row', alignItems: 'center', gap: 12 },
+  sesDugmesi: {
+    width: 52,
+    height: 52,
+    borderRadius: 26,
+    backgroundColor: renk.ana,
     alignItems: 'center',
-    gap: 12,
-    minHeight: 52,
-    paddingVertical: 8,
-    borderBottomWidth: 1,
-    borderBottomColor: renk.satirCizgi,
+    justifyContent: 'center',
+  },
+  ornek: { gap: 6, padding: 14, borderRadius: 12, backgroundColor: renk.zemin },
+  ornekSatir: { flexDirection: 'row', alignItems: 'center', gap: 10 },
+  alan: { gap: 6 },
+  giris: {
+    minHeight: 48,
+    borderWidth: 1,
+    borderColor: renk.cizgi,
+    borderRadius: olcu.kose.dugme,
+    paddingHorizontal: 14,
+    fontSize: 18,
+    color: renk.yazi,
+    backgroundColor: renk.zemin,
   },
   esnek: { flex: 1 },
 });

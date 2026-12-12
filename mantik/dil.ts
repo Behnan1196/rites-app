@@ -65,6 +65,8 @@ export interface Kelime extends KelimeBilgisi {
   yazim: TekrarAlanlari;
   /** P-145: dinle-anla takvimi (örnek cümleyi yazısız dinleyip anlamak). */
   dinleme: TekrarAlanlari;
+  /** P-147: Sözlük'te yıldızlı (zorlandığı). */
+  yildiz?: boolean;
 }
 
 /** Hangi takvim: anlam (dinle, göster), yazım (dinle, yaz) ya da dinleme (cümleyi dinle, anla). */
@@ -431,8 +433,8 @@ export interface IlerlemeSatiri {
   anlam: string;
   paket: string;
   durum: KelimeDurumu;
-  /** P-142 */
-  grup: OgrenmeGrubu;
+  /** P-142; P-147: 'yildiz' ya da boş. */
+  grup: OgrenmeGrubu | 'yildiz' | '';
   yazim_aralik: number;
   yazim_hata: number;
   yazim_sonraki: Gun | null;
@@ -449,7 +451,8 @@ export function ilerlemeSatirlari(kelimeler: readonly Kelime[]): IlerlemeSatiri[
     anlam: k.anlam,
     paket: k.paket,
     durum: kelimeDurumu(k),
-    grup: ogrenmeGrubu(k),
+    // P-147: kurs düzeninde takip yalnız yıldız.
+    grup: k.yildiz ? 'yildiz' : '',
     yazim_aralik: k.yazim.aralik,
     yazim_hata: k.yazim.hata,
     yazim_sonraki: k.yazim.sonraki,

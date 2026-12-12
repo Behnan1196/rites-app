@@ -1,0 +1,41 @@
+# İnsanlar ve aile
+челове́к | insan, kişi | isim | e | Он хоро́ший челове́к. | O iyi bir insan.
+друг | arkadaş | isim | e | Он мой ста́рый друг. | O benim eski arkadaşım.
+мать | anne | isim | d | Моя́ мать врач. | Annem doktor. | gündelik: ма́ма
+оте́ц | baba | isim | e | Мой оте́ц инжене́р. | Babam mühendis. | gündelik: па́па
+жена́ | eş (kadın) | isim | d | Э́то моя́ жена́. | Bu benim eşim.
+муж | koca, eş (erkek) | isim | e | Её муж до́ма. | Kocası evde.
+сын | oğul | isim | e | У меня́ есть сын. | Bir oğlum var.
+дочь | kız evlat | isim | d | Его́ дочь у́чится. | Kızı okuyor. | его́ okunuşu: "yivó"
+брат | erkek kardeş | isim | e | Мой брат живёт здесь. | Erkek kardeşim burada yaşıyor.
+сестра́ | kız kardeş | isim | d | У меня́ есть сестра́. | Bir kız kardeşim var.
+семья́ | aile | isim | d | Моя́ семья́ больша́я. | Ailem kalabalık.
+ребёнок | çocuk | isim | e | Ребёнок спит. | Çocuk uyuyor. | çoğulu: де́ти
+жизнь | hayat | isim | d | Така́я жизнь! | Hayat böyle! | -ь ile biten dişil
+лю́ди | insanlar | isim | | Здесь мно́го люде́й. | Burada çok insan var. | челове́к'in çoğulu
+де́ти | çocuklar | isim | | Де́ти игра́ют в па́рке. | Çocuklar parkta oynuyor. | ребёнок'un çoğulu
+мужчи́на | erkek, adam | isim | e | Кто э́тот мужчи́на? | Bu adam kim? | -а ile bitse de eril
+же́нщина | kadın | isim | d | Э́та же́нщина — врач. | Bu kadın doktor.
+ма́ма | anne | isim | d | Ма́ма гото́вит у́жин. | Annem akşam yemeği hazırlıyor.
+па́па | baba | isim | e | Па́па на рабо́те. | Babam işte. | -а ile biter ama eril
+роди́тели | anne baba | isim | | Мои́ роди́тели живу́т в Анкаре́. | Annemle babam Ankara'da yaşıyor. | çoğul
+ба́бушка | büyükanne | isim | d | Ба́бушка печёт пироги́. | Büyükannem börek pişiriyor.
+де́душка | büyükbaba, dede | isim | e | Де́душка чита́ет газе́ту. | Dedem gazete okuyor. | -а ile biter ama eril
+внук | erkek torun | isim | e | Мой внук хо́дит в шко́лу. | Torunum okula gidiyor.
+вну́чка | kız torun | isim | d | У меня́ есть вну́чка. | Bir kız torunum var.
+дя́дя | amca, dayı | isim | e | Мой дя́дя врач. | Amcam doktor. | -я ile biter ama eril
+тётя | hala, teyze | isim | d | Тётя живёт в дере́вне. | Teyzem köyde yaşıyor.
+подру́га | kız arkadaş (arkadaş) | isim | d | Э́то моя́ подру́га О́льга. | Bu benim arkadaşım Olga.
+сосе́д | komşu | isim | e | Наш сосе́д о́чень до́брый. | Komşumuz çok iyi kalpli.
+ма́льчик | oğlan, erkek çocuk | isim | e | Ма́льчик игра́ет в футбо́л. | Oğlan futbol oynuyor.
+де́вочка | kız çocuk | isim | d | Де́вочка чита́ет кни́гу. | Kız kitap okuyor.
+де́вушка | genç kız | isim | d | Э́та де́вушка — моя́ сестра́. | Bu kız benim kız kardeşim.
+па́рень | delikanlı | isim | e | Он хоро́ший па́рень. | O iyi bir çocuk.
+и́мя | ad, isim | isim | n | Как ва́ше и́мя? | Adınız ne?
+фами́лия | soyadı | isim | d | Как ва́ша фами́лия? | Soyadınız ne?
+во́зраст | yaş | isim | e | Во́зраст не ва́жен. | Yaş önemli değil.
+го́сти | misafirler | isim | | Сего́дня у нас го́сти. | Bugün misafirlerimiz var. | çoğul; tekili гость
+пенсионе́р | emekli | isim | e | Мой оте́ц пенсионе́р. | Babam emekli.
+сва́дьба | düğün | isim | d | Сва́дьба бу́дет в ию́не. | Düğün haziranda olacak.
+день рожде́ния | doğum günü | isim | e | Когда́ у тебя́ день рожде́ния? | Doğum günün ne zaman?
+любо́вь | aşk, sevgi | isim | d | Любо́вь — э́то жизнь. | Sevgi hayattır.

@@ -5,7 +5,8 @@ import { paketOku } from '@/mantik/dil';
 import { DENEME_PAKETI } from '@/mantik/dilPaketleri';
 import { YEDEK_TABLOLARI } from '@/mantik/yedek';
 
-import { atlaYaz, cevapYaz, kelimeler, kelimeyiSifirla, paketiEkle } from '../dil';
+import { atlaYaz, cevapYaz, kelimeler, kelimeyiSifirla, paketiEkle, yildizYaz } from '../dil';
+import { uniteler, uniteleriEsitle, uniteSonucuYaz } from '../dilKurs';
 import { gocleriUygula } from '../gocler';
 import { kapiOlustur, okuyucuOlustur, type Kapi, type Okuyucu } from '../kapi';
 import { yayinOlustur } from '../yayin';
@@ -81,5 +82,40 @@ describe('Dil kelimeleri (P-138)', () => {
       dinleme: { gorulme: 0, sonraki: null },
     });
     expect(YEDEK_TABLOLARI).toContain('dil_kelime');
+  });
+});
+
+describe('Kurs (P-147)', () => {
+  it('yıldız; yeniden kurulumda kelimenin bilgisi güncellenir, yıldız kalır', async () => {
+    const p1 = paketOku('#rites-dil ru | A1\nмолоко́ | süt | isim | n');
+    await paketiEkle(kapi, p1, BUGUN, idUret);
+    const [m] = await kelimeler(oku, 'ru');
+    await yildizYaz(kapi, m!.id, true);
+    const p2 = { ...p1, kelimeler: p1.kelimeler.map((x) => ({ ...x, anlam: 'süt (içecek)', konu: 'Yiyecek' })) };
+    expect(await paketiEkle(kapi, p2, BUGUN, idUret, true)).toEqual({ eklenen: 0, atlanan: 1 });
+    expect((await kelimeler(oku, 'ru'))[0]).toMatchObject({ anlam: 'süt (içecek)', konu: 'Yiyecek', yildiz: true });
+  });
+
+  it('üniteler eşitlenir: değişen yazılır, sonuç kalır, kalkan silinir', async () => {
+    const birinci = {
+      id: 'u1',
+      dil: 'ru' as const,
+      seviye: 'A1',
+      sira: 1,
+      baslik: 'Cinsiyet',
+      ozet: '',
+      kural: '',
+      guncelleme: 't1',
+      alistirmalar: [{ tur: 'dinle' as const, cumle: 'Да.', cevap: '', secenekler: [], ipucu: '', anlam: 'Evet.' }],
+    };
+    const ikinci = { ...birinci, id: 'u2', sira: 2, baslik: 'Zamirler' };
+    expect(await uniteleriEsitle(kapi, 'ru', [birinci, ikinci])).toBe(2);
+    await uniteSonucuYaz(kapi, 'u1', BUGUN, 9, 12);
+    expect(await uniteleriEsitle(kapi, 'ru', [birinci, ikinci])).toBe(0);
+    expect(await uniteleriEsitle(kapi, 'ru', [{ ...birinci, baslik: 'İsmin cinsiyeti', guncelleme: 't2' }])).toBe(2);
+    const l = await uniteler(oku, 'ru');
+    expect(l).toHaveLength(1);
+    expect(l[0]).toMatchObject({ baslik: 'İsmin cinsiyeti', tamam: BUGUN, dogru: 9, toplam: 12 });
+    expect(l[0]?.alistirmalar[0]?.anlam).toBe('Evet.');
   });
 });

@@ -26,6 +26,7 @@ export const YEDEK_TABLOLARI = [
   'yerel_liste',
   'yerel_madde',
   'dil_kelime',
+  'dil_unite',
 ] as const;
 
 export type Satir = Record<string, string | number | null>;

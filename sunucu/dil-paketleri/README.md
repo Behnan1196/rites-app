@@ -13,3 +13,12 @@ Yazmadan önce denetim (depo kökünden): `python3 sunucu/dil-paketleri/denetle.
 | Temel 2 | `ru-temel-2` | 100 | Günlük işler ve kısa sohbet: selamlaşma, gün ve zaman, ev, sık fiiller |
 | Hâl 1 · Nerede? (-е) | `ru-hal-1` | 32 cümle | в / на + -е, boşluk doldurma; kural `kural-hal-1.txt`; SQL `sql_cumle.py` |
 | Temel 3 | `ru-temel-3` | 100 | Dinlemek için: bağlaçlar ve konuşma sözcükleri, sık fiiller (tamamlanmış), tanışma, yolculuk, mevsimler |
+
+## A1 kursu (P-147)
+
+Eski paketler (`ru-deneme`, `ru-temel-1…3`, `ru-hal-1`) sunucuda kapalı (`aktif = false`); dosyaları geçmiş için duruyor. Yerlerine:
+
+- **Sözlük:** `a1/NN.txt`, 20 konu, 778 kelime. İlk satır `# Konu`, gerisi paket satırları. Sunucuda `ru-a1-NN` paketleri; konu `dil_paket_kelime.konu`da. Denetim: `denetle.py` (her dosya öbürleriyle karşılaştırılır); SQL: `python3 a1_sql.py` (bütün sözlüğü baştan yazar).
+- **Üniteler:** `a1-uniteler.txt`, 14 ünite, 231 alıştırma (biçim dosyanın başında). Denetim ve SQL: `python3 a1_uniteler_sql.py > /tmp/uniteler.sql` (vurgu, Latin harf, boşluk, seçenek denetler; sorun varsa SQL üretmez). `--json` uygulamanın beklediği biçimde çıktı verir (web denemesi için).
+- İçerik değişince sunucuya yazılan ünite / paketin `guncelleme`si yenilenir, telefon Rusça ekranı açılınca kendiliğinden indirir.
+

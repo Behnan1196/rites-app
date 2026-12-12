@@ -1022,4 +1022,29 @@ await hataBekle(
   'permission',
 );
 
+// P-147: üniteler ve alıştırmalar herkese okunur; ünite ilerlemesi yalnız sahibine.
+await q(`insert into dil_unite (id, baslik) values ('ru-a1-01', 'Cinsiyet'), ('ru-a1-gizli', 'Gizli')`);
+await q(`update dil_unite set aktif = false where id = 'ru-a1-gizli'`);
+await q(
+  `insert into dil_alistirma (unite, sira, tur, cumle, cevap, secenekler) values ('ru-a1-01', 1, 'sec', 'Это ___ дом.', 'мой', '{моя,моё}'), ('ru-a1-gizli', 1, 'dinle', 'Да.', '', '{}')`,
+);
+esit(
+  'yalnız etkin ünitenin alıştırması okunur',
+  (await olarak(ali, () => q('select cevap, secenekler from dil_alistirma'))).rows,
+  [{ cevap: 'мой', secenekler: ['моя', 'моё'] }],
+);
+await hataBekle(
+  'ünite uygulamadan yazılamaz',
+  () => olarak(ali, () => q(`insert into dil_unite (id, baslik) values ('x', 'x')`)),
+  'permission',
+);
+await tek(ali, `select dil_unite_yaz('ru-a1-01', '2026-12-12', 9, 12)`);
+await tek(ali, `select dil_unite_yaz('ru-a1-01', '2026-12-13', 11, 12)`);
+esit(
+  'ünite ilerlemesi güncellenir',
+  (await olarak(ali, () => q('select unite, tamam::text t, dogru, toplam from dil_unite_ilerleme'))).rows,
+  [{ unite: 'ru-a1-01', t: '2026-12-13', dogru: 11, toplam: 12 }],
+);
+esit('başkasının ünite ilerlemesi görünmez', (await olarak(ayse, () => q('select count(*)::int n from dil_unite_ilerleme'))).rows[0].n, 0);
+
 console.log(hatalar ? `${hatalar} HATA` : 'HEPSİ TAMAM');

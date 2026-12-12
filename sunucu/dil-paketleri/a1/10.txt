@@ -1,0 +1,25 @@
+# Alışveriş ve para
+магази́н | mağaza, dükkân | isim | e | Магази́н закры́т. | Mağaza kapalı.
+ры́нок | pazar | isim | e | Мы идём на ры́нок. | Pazara gidiyoruz.
+покупа́ть | satın almak | fiil | | Я покупа́ю хлеб. | Ekmek alıyorum. | tamamlanmış: купи́ть
+сто́ить | (fiyatı) tutmak | fiil | | Ско́лько сто́ит хлеб? | Ekmek ne kadar?
+купи́ть | satın almak (bir kez) | fiil | | Я купи́л хлеб. | Ekmek aldım. | süren: покупа́ть
+де́ньги | para | isim | | У меня́ нет де́нег. | Param yok. | yalnız çoğul
+цена́ | fiyat | isim | d | Кака́я цена́? | Fiyatı ne?
+дорого́й | pahalı; sevgili | sıfat | | Э́то о́чень дорого́й телефо́н. | Bu çok pahalı bir telefon.
+дешёвый | ucuz | sıfat | | Здесь дешёвые фру́кты. | Burada meyveler ucuz.
+до́рого | pahalı (zarf) | zarf | | Э́то до́рого. | Bu pahalı.
+дёшево | ucuz (zarf) | zarf | | На ры́нке дёшево. | Pazarda ucuz.
+рубль | ruble | isim | e | Э́то сто́ит сто рубле́й. | Bu yüz ruble.
+ка́рта | kart; harita | isim | d | Мо́жно плати́ть ка́ртой? | Kartla ödeyebilir miyim?
+нали́чные | nakit | isim | | У меня́ нет нали́чных. | Nakitim yok. | çoğul
+плати́ть | ödemek | fiil | | Я плачу́ ка́ртой. | Kartla ödüyorum.
+продава́ть | satmak | fiil | | Что вы продаёте? | Ne satıyorsunuz?
+ка́сса | kasa | isim | d | Плати́те в ка́ссе. | Kasada ödeyin.
+пода́рок | hediye | isim | e | Э́то пода́рок для ма́мы. | Bu anneme hediye.
+суперма́ркет | süpermarket | isim | e | Суперма́ркет откры́т до десяти́. | Süpermarket ona kadar açık.
+паке́т | poşet | isim | e | Вам ну́жен паке́т? | Poşet ister misiniz?
+кило́ | kilo | isim | n | Кило́ я́блок, пожа́луйста. | Bir kilo elma lütfen. | değişmez
+буты́лка | şişe | isim | d | Буты́лка воды́ сто́ит пятьдеся́т рубле́й. | Bir şişe su elli ruble.
+сда́ча | para üstü | isim | d | Вот ва́ша сда́ча. | İşte para üstünüz.
+банк | banka | isim | e | Банк ря́дом с по́чтой. | Banka postanenin yanında.

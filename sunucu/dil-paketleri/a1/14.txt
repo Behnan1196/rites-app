@@ -1,0 +1,38 @@
+# Okul, iş, öğrenme
+рабо́та | iş | isim | d | Рабо́та начина́ется в де́вять. | İş dokuzda başlıyor.
+рабо́тать | çalışmak | fiil | | Я рабо́таю до́ма. | Evde çalışıyorum.
+писа́ть | yazmak | fiil | | Я пишу́ письмо́. | Mektup yazıyorum. | я пишу́, ты пи́шешь
+учи́ть | öğrenmek (ders); öğretmek | fiil | | Я учу́ ру́сский язы́к. | Rusça öğreniyorum.
+язы́к | dil | isim | e | Ру́сский язы́к тру́дный? | Rusça zor mu?
+сло́во | kelime | isim | n | Я зна́ю э́то сло́во. | Bu kelimeyi biliyorum.
+де́ло | iş, mesele | isim | n | Э́то моё де́ло. | Bu benim meselem. | Как дела́? = Nasılsın?
+вопро́с | soru | isim | e | У меня́ вопро́с. | Bir sorum var.
+отве́т | cevap | isim | e | Я не зна́ю отве́т. | Cevabı bilmiyorum.
+шко́ла | okul | isim | d | Сын в шко́ле. | Oğlum okulda.
+пробле́ма | sorun | isim | d | Нет пробле́м! | Sorun yok!
+уро́к | ders | isim | e | Уро́к начина́ется в де́вять. | Ders dokuzda başlıyor.
+университе́т | üniversite | isim | e | Сын у́чится в университе́те. | Oğlum üniversitede okuyor.
+класс | sınıf | isim | e | В кла́ссе два́дцать ученико́в. | Sınıfta yirmi öğrenci var.
+учи́ться | okumak (öğrenim görmek) | fiil | | Где ты у́чишься? | Nerede okuyorsun?
+изуча́ть | öğrenmek, incelemek | fiil | | Я изуча́ю ру́сский язы́к. | Rusça öğreniyorum.
+повторя́ть | tekrar etmek | fiil | | Повторя́йте за мной. | Benden sonra tekrar edin.
+упражне́ние | alıştırma | isim | n | Сде́лайте упражне́ние. | Alıştırmayı yapın.
+зада́ние | ödev, görev | isim | n | Дома́шнее зада́ние на за́втра. | Yarın için ev ödevi.
+тетра́дь | defter | isim | d | Пиши́те в тетра́ди. | Deftere yazın.
+ру́чка | tükenmez kalem | isim | d | У тебя́ есть ру́чка? | Kalemin var mı?
+каранда́ш | kurşun kalem | isim | e | Дай мне каранда́ш. | Bana kurşun kalem ver.
+слова́рь | sözlük | isim | e | Посмотри́ в словаре́. | Sözlüğe bak.
+пра́вило | kural | isim | n | Э́то пра́вило лёгкое. | Bu kural kolay.
+оши́бка | hata | isim | d | Здесь оши́бка. | Burada hata var.
+экза́мен | sınav | isim | e | За́втра у меня́ экза́мен. | Yarın sınavım var.
+о́фис | ofis | isim | e | Я рабо́таю в о́фисе. | Ofiste çalışıyorum.
+колле́га | iş arkadaşı | isim | e | Мой колле́га из Москвы́. | İş arkadaşım Moskovalı. | kadın için de: моя́ колле́га
+собра́ние | toplantı | isim | n | Собра́ние в три часа́. | Toplantı saat üçte.
+компа́ния | şirket | isim | d | Он рабо́тает в большо́й компа́нии. | Büyük bir şirkette çalışıyor.
+зарпла́та | maaş | isim | d | Зарпла́та в конце́ ме́сяца. | Maaş ay sonunda.
+пе́нсия | emeklilik; emekli maaşı | isim | d | Па́па на пе́нсии. | Babam emekli.
+опа́здывать | geç kalmak | fiil | | Не опа́здывай! | Geç kalma!
+по-ру́сски | Rusça (dilinde) | zarf | | Вы говори́те по-ру́сски? | Rusça konuşuyor musunuz?
+по-туре́цки | Türkçe (dilinde) | zarf | | Я говорю́ по-туре́цки. | Türkçe konuşuyorum.
+по-англи́йски | İngilizce (dilinde) | zarf | | Он не говори́т по-англи́йски. | O İngilizce konuşmuyor.
+текст | metin | isim | e | Прочита́йте текст. | Metni okuyun.

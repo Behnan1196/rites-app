@@ -1,0 +1,20 @@
+# Meslekler
+учи́тель | öğretmen | isim | e | Мой брат учи́тель. | Kardeşim öğretmen.
+учи́тельница | öğretmen (kadın) | isim | d | Учи́тельница объясня́ет пра́вило. | Öğretmen kuralı açıklıyor.
+инжене́р | mühendis | isim | e | Я инжене́р на пе́нсии. | Ben emekli mühendisim.
+программи́ст | programcı | isim | e | Сын рабо́тает программи́стом. | Oğlum programcı olarak çalışıyor.
+медсестра́ | hemşire | isim | d | Медсестра́ даёт лека́рство. | Hemşire ilaç veriyor.
+води́тель | şoför | isim | e | Води́тель авто́буса ждёт. | Otobüs şoförü bekliyor.
+продаве́ц | satıcı | isim | e | Продаве́ц говори́т по-англи́йски. | Satıcı İngilizce konuşuyor.
+студе́нт | üniversite öğrencisi | isim | e | Он студе́нт университе́та. | O üniversite öğrencisi.
+студе́нтка | üniversite öğrencisi (kadın) | isim | d | Моя́ дочь студе́нтка. | Kızım üniversite öğrencisi.
+шко́льник | okul öğrencisi | isim | e | Внук ещё шко́льник. | Torunum hâlâ okul öğrencisi.
+журнали́ст | gazeteci | isim | e | Журнали́ст пи́шет статью́. | Gazeteci makale yazıyor.
+бизнесме́н | iş insanı | isim | e | Мой друг — бизнесме́н. | Arkadaşım iş insanı.
+актёр | oyuncu | isim | e | Он изве́стный актёр. | O ünlü bir oyuncu.
+музыка́нт | müzisyen | isim | e | Музыка́нт игра́ет на гита́ре. | Müzisyen gitar çalıyor.
+полице́йский | polis | isim | e | Полице́йский стои́т на у́лице. | Polis sokakta duruyor.
+официа́нт | garson | isim | e | Официа́нт, счёт, пожа́луйста! | Garson, hesap lütfen!
+по́вар | aşçı | isim | e | По́вар гото́вит суп. | Aşçı çorba yapıyor.
+профе́ссия | meslek | isim | d | Кто вы по профе́ссии? | Mesleğiniz ne?
+дире́ктор | müdür | isim | e | Дире́ктор сейча́с на собра́нии. | Müdür şu an toplantıda.

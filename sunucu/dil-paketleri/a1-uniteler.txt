@@ -1,0 +1,528 @@
+# A1 üniteleri (P-147). Biçim: "=== kimlik | sıra | başlık | özet", sonra bilgi kartı (kural) satırları,
+# "---" ve alıştırmalar:
+#   bosluk | boşluklu cümle (___) | cevap | ipucu (yalın hâl / mastar) | Türkçesi
+#   sec    | boşluklu cümle (___) | cevap | yanlış1; yanlış2 | Türkçesi
+#   kur    | cümle | Türkçesi
+#   dinle  | cümle | Türkçesi
+# Kural satırları: "## başlık", "- madde", "| tablo | satırı |", "> Rusça örnek | Türkçesi", düz metin.
+
+=== ru-a1-u01 | 1 | İsmin cinsiyeti ve çoğul | он, она́, оно́; -ы, -и, -а ile çoğul
+## Üç cinsiyet
+Rusçada her ismin bir cinsiyeti var: eril, dişil ya da nötr. Çoğunu kelimenin sonu söyler.
+| Cinsiyet | Sonu | Örnek |
+| eril | ünsüz, -й | дом, чай |
+| dişil | -а, -я | ма́ма, неде́ля |
+| nötr | -о, -е | окно́, мо́ре |
+- -ь ile bitenler eril de dişil de olabilir: день (eril), дверь (dişil). Sözlükte yazar.
+- па́па, де́душка, дя́дя -а / -я ile biter ama erildir.
+## Он, она́, оно́
+"O" zamiri ismin cinsiyetine göre seçilir.
+> Где дом? — Он там. | Ev nerede? — Orada.
+> Где ко́шка? — Она́ там. | Kedi nerede? — Orada.
+> Где окно́? — Оно́ там. | Pencere nerede? — Orada.
+## Çoğul
+| Tekil | Çoğul | Kural |
+| стол | столы́ | ünsüz → -ы |
+| ма́ма | ма́мы | -а → -ы |
+| кни́га | кни́ги | г, к, х, ж, ш, ч, щ'den sonra -и |
+| неде́ля | неде́ли | -я → -и |
+| окно́ | о́кна | -о → -а |
+| мо́ре | моря́ | -е → -я |
+- Düzensizler: челове́к → лю́ди, ребёнок → де́ти, друг → друзья́, брат → бра́тья.
+---
+sec | Где дом? — ___ там. | Он | Она́; Оно́ | Ev nerede? — Orada.
+sec | Где ма́ма? — ___ до́ма. | Она́ | Он; Оно́ | Annem nerede? — Evde.
+sec | Где молоко́? — ___ в холоди́льнике. | Оно́ | Он; Она́ | Süt nerede? — Buzdolabında.
+sec | Где мой телефо́н? — ___ на столе́. | Он | Она́; Оно́ | Telefonum nerede? — Masada.
+sec | Где дверь? — ___ там. | Она́ | Он; Оно́ | Kapı nerede? — Orada.
+bosluk | Э́то мои́ ___. | кни́ги | кни́га | Bunlar benim kitaplarım.
+bosluk | Здесь живу́т мои́ ___. | друзья́ | друг | Arkadaşlarım burada yaşıyor.
+bosluk | Где ___? — Они́ на столе́. | ключи́ | ключ | Anahtarlar nerede? — Masada.
+bosluk | В ко́мнате больши́е ___. | о́кна | окно́ | Odada büyük pencereler var.
+bosluk | Э́то мои́ ___: сын и дочь. | де́ти | ребёнок | Bunlar benim çocuklarım: oğlum ve kızım.
+kur | Э́то моя́ ма́ма. | Bu benim annem.
+kur | Где мои́ ключи́? | Anahtarlarım nerede?
+kur | Молоко́ в холоди́льнике. | Süt buzdolabında.
+dinle | Э́то наш дом, а э́то на́ша ко́шка. | Bu bizim evimiz, bu da bizim kedimiz.
+dinle | Где ма́ма? — Она́ на ку́хне. | Annem nerede? — Mutfakta.
+dinle | Мои́ друзья́ живу́т в Москве́. | Arkadaşlarım Moskova'da yaşıyor.
+
+=== ru-a1-u02 | 2 | Zamirler ve iyelik | я, ты, мы…; мой, твой, наш; чей?
+## Kişi zamirleri
+| | tekil | çoğul |
+| 1. kişi | я | мы |
+| 2. kişi | ты | вы |
+| 3. kişi | он, она́, оно́ | они́ |
+- вы hem "siz" hem saygılı "siz": tanımadığın biri, büyükler.
+## Benim, senin… (iyelik)
+İyelik sözcüğü ismin cinsiyetine ve sayısına uyar.
+| | eril | dişil | nötr | çoğul |
+| benim | мой | моя́ | моё | мои́ |
+| senin | твой | твоя́ | твоё | твои́ |
+| bizim | наш | на́ша | на́ше | на́ши |
+| sizin | ваш | ва́ша | ва́ше | ва́ши |
+- его́ (onun, erkeğin), её (onun, kadının), их (onların) hiç değişmez.
+> Э́то мой брат и моя́ сестра́. | Bu benim erkek kardeşim ve kız kardeşim.
+> Э́то её дом, а э́то его́ маши́на. | Bu onun (kadının) evi, bu da onun (adamın) arabası.
+## Kimin? чей
+чей (eril), чья (dişil), чьё (nötr), чьи (çoğul).
+> Чья э́то су́мка? — Моя́. | Bu kimin çantası? — Benim.
+---
+sec | Э́то ___ кни́га. | моя́ | мой; моё | Bu benim kitabım.
+sec | Э́то ___ дом. | наш | на́ша; на́ше | Bu bizim evimiz.
+sec | Где ___ де́ти? | ва́ши | ваш; ва́ша | Çocuklarınız nerede?
+sec | ___ э́то маши́на? — Моя́. | Чья | Чей; Чьё | Bu kimin arabası? — Benim.
+sec | Э́то ___ окно́. | твоё | твой; твоя́ | Bu pencere senin.
+bosluk | Э́то ___ сестра́. | моя́ | мой | Bu benim kız kardeşim.
+bosluk | Где ___ су́мка? | твоя́ | твой | Çantan nerede?
+bosluk | Э́то ___ кварти́ра. | на́ша | наш | Bu bizim dairemiz.
+bosluk | ___ де́ти в шко́ле. | Мои́ | мой | Çocuklarım okulda.
+bosluk | Э́то ___ молоко́? | ва́ше | ваш | Bu sizin sütünüz mü?
+bosluk | ___ э́то кни́га? | Чья | чей | Bu kimin kitabı?
+kur | Э́то моя́ жена́. | Bu benim eşim.
+kur | Где твои́ ве́щи? | Eşyaların nerede?
+kur | Его́ сестра́ живёт в Москве́. | Onun kız kardeşi Moskova'da yaşıyor.
+dinle | Э́то наш сын, а э́то на́ша дочь. | Bu bizim oğlumuz, bu da bizim kızımız.
+dinle | Чей э́то телефо́н? — Э́то её телефо́н. | Bu kimin telefonu? — Onun (kadının) telefonu.
+dinle | Мы живём здесь, а они́ живу́т там. | Biz burada yaşıyoruz, onlar orada yaşıyor.
+
+=== ru-a1-u03 | 3 | Şimdiki zaman | чита́ю, чита́ешь…; говорю́, говори́шь…
+## İki çekim
+Fiil şimdiki zamanda kişiye göre çekilir. İki ana grup var.
+| | 1. çekim: чита́ть | 2. çekim: говори́ть |
+| я | чита́ю | говорю́ |
+| ты | чита́ешь | говори́шь |
+| он, она́ | чита́ет | говори́т |
+| мы | чита́ем | говори́м |
+| вы | чита́ете | говори́те |
+| они́ | чита́ют | говоря́т |
+- Çoğu -ать / -ять fiili 1. çekim: де́лать, рабо́тать, понима́ть, слу́шать.
+- Çoğu -ить fiili 2. çekim: говори́ть, звони́ть, люби́ть (я люблю́).
+## Sık düzensizler
+| | жить | идти́ | хоте́ть |
+| я | живу́ | иду́ | хочу́ |
+| ты | живёшь | идёшь | хо́чешь |
+| он, она́ | живёт | идёт | хо́чет |
+| мы | живём | идём | хоти́м |
+| вы | живёте | идёте | хоти́те |
+| они́ | живу́т | иду́т | хотя́т |
+> Я чита́ю, а ты говори́шь. | Ben okuyorum, sen konuşuyorsun.
+> Где вы живёте? | Nerede yaşıyorsunuz?
+---
+bosluk | Я ___ кни́гу. | чита́ю | чита́ть | Kitap okuyorum.
+bosluk | Ты ___ по-ру́сски? | говори́шь | говори́ть | Rusça konuşuyor musun?
+bosluk | Мы ___ в Анкаре́. | живём | жить | Ankara'da yaşıyoruz.
+bosluk | Они́ ___ му́зыку. | слу́шают | слу́шать | Müzik dinliyorlar.
+bosluk | Что вы ___? | де́лаете | де́лать | Ne yapıyorsunuz?
+bosluk | Она́ ___ ко́фе. | хо́чет | хоте́ть | O kahve istiyor.
+sec | Я ___ домо́й. | иду́ | идёт; иду́т | Eve gidiyorum.
+sec | Он ___ в о́фисе. | рабо́тает | рабо́таю; рабо́тают | O ofiste çalışıyor.
+sec | Вы ___ меня́? | понима́ете | понима́ешь; понима́ем | Beni anlıyor musunuz?
+sec | Я ___ чай. | люблю́ | лю́бит; лю́бишь | Çayı severim.
+sec | Де́ти ___ в па́рке. | гуля́ют | гуля́ет; гуля́ем | Çocuklar parkta yürüyüş yapıyor.
+kur | Я пло́хо понима́ю по-ру́сски. | Rusçayı az anlıyorum.
+kur | Что ты де́лаешь сего́дня? | Bugün ne yapıyorsun?
+kur | Они́ рабо́тают в Москве́. | Onlar Moskova'da çalışıyor.
+dinle | Я живу́ в Анкаре́, а мой сын живёт в Москве́. | Ben Ankara'da yaşıyorum, oğlum ise Moskova'da.
+dinle | Что вы де́лаете ве́чером? — Мы смо́трим фильм. | Akşam ne yapıyorsunuz? — Film izliyoruz.
+dinle | Ты хо́чешь чай и́ли ко́фе? | Çay mı istersin, kahve mi?
+
+=== ru-a1-u04 | 4 | Nerede? в / на + -е | в до́ме, на рабо́те, в Росси́и
+## Nerede? — в / на + -е
+"Nerede?" (где?) sorusunun cevabında yer в ya da на ile söylenir; isim -е alır. Bu hâlin adı предло́жный (edat hâli).
+- в = içinde: в до́ме, в па́рке, в магази́не.
+- на = üstünde; ayrıca iş, sokak, pazar, mutfak gibi yerler: на столе́, на рабо́те, на у́лице, на ры́нке, на ку́хне.
+## Ekler
+| Yalın | Nerede? | Kural |
+| го́род | в го́роде | çoğu isim -е alır |
+| кни́га | в кни́ге | -а → -е |
+| Росси́я | в Росси́и | -ия → -ии |
+| дверь | в двери́ | -ь (dişil) → -и |
+| мо́ре | на мо́ре | -е aynı kalır |
+- Hiç değişmeyenler: ко́фе, метро́, такси́.
+- "Evde" için ayrı sözcük: до́ма.
+- ры́нок → на ры́нке (о düşer).
+> Я живу́ в Москве́. | Moskova'da yaşıyorum.
+> Он сейча́с на рабо́те. | O şu an işte.
+---
+bosluk | Мой друг сейча́с в ___. | Москве́ | Москва́ | Arkadaşım şu an Moskova'da.
+bosluk | Я сейча́с на ___. | рабо́те | рабо́та | Şu an işteyim.
+bosluk | Я живу́ в ___. | Ту́рции | Ту́рция | Türkiye'de yaşıyorum.
+bosluk | Ма́ма сейча́с в ___. | магази́не | магази́н | Annem şu an mağazada.
+bosluk | Мы гуля́ем в ___. | па́рке | парк | Parkta yürüyoruz.
+bosluk | Кто в ___? | ко́мнате | ко́мната | Odada kim var?
+sec | Кни́га ___ столе́. | на | в; у | Kitap masanın üstünde.
+sec | Мы живём в ___. | Москве́ | Москва́; Москву́ | Moskova'da yaşıyoruz.
+sec | Он сейча́с на ___. | у́лице | у́лица; у́лицу | O şu an sokakta.
+sec | Ма́ма на ___. | ку́хне | ку́хня; ку́хню | Annem mutfakta.
+sec | Я ___ рабо́те. | на | в; о | İşteyim.
+kur | Я сейча́с на рабо́те. | Şu an işteyim.
+kur | Мой брат живёт в Росси́и. | Kardeşim Rusya'da yaşıyor.
+kur | Ключи́ на столе́. | Anahtarlar masada.
+dinle | Па́па на рабо́те, а ма́ма до́ма. | Babam işte, annem evde.
+dinle | Ле́том мы отдыха́ем на мо́ре. | Yazın denizde tatil yaparız.
+dinle | Где ты сейча́с? — Я в магази́не. | Şu an neredesin? — Mağazadayım.
+
+=== ru-a1-u05 | 5 | Belirtme hâli: kimi? neyi? | кни́гу, ма́му, бра́та; в шко́лу
+## Kimi? Neyi? (вини́тельный)
+Fiilin doğrudan nesnesi belirtme hâline girer (Türkçedeki "-i" gibi).
+| Cinsiyet | Yalın | Belirtme |
+| dişil -а | кни́га | кни́гу |
+| dişil -я | неде́ля | неде́лю |
+| eril, cansız | суп | суп (aynı) |
+| nötr | молоко́ | молоко́ (aynı) |
+| eril, canlı | брат | бра́та |
+- Dişil -а / -я → -у / -ю; eril cansız ve nötr değişmez; eril canlılar -а / -я alır.
+- Zamirler: меня́, тебя́, его́, её, нас, вас, их.
+> Я чита́ю кни́гу. | Kitap okuyorum.
+> Я люблю́ ма́му и па́пу. | Annemi ve babamı seviyorum.
+> Я жду бра́та. | Kardeşimi bekliyorum.
+## Nereye? в / на + belirtme hâli
+> Я иду́ в шко́лу. | Okula gidiyorum.
+> Мы е́дем на рабо́ту. | İşe gidiyoruz.
+---
+bosluk | Я пью ___. | во́ду | вода́ | Su içiyorum.
+bosluk | Ма́ма чита́ет ___. | газе́ту | газе́та | Annem gazete okuyor.
+bosluk | Я люблю́ ___. | му́зыку | му́зыка | Müziği severim.
+bosluk | Мы ждём ___. | бра́та | брат | Kardeşimizi bekliyoruz.
+bosluk | Я иду́ в ___. | шко́лу | шко́ла | Okula gidiyorum.
+bosluk | Ты зна́ешь ___? | её | она́ | Onu (kadını) tanıyor musun?
+sec | Я ем ___. | суп | су́па; су́пе | Çorba içiyorum.
+sec | Он покупа́ет ___. | ры́бу | ры́ба; ры́бе | O balık alıyor.
+sec | Я ви́жу ___. | дру́га | друг; дру́гу | Arkadaşımı görüyorum.
+sec | Мы е́дем на ___. | рабо́ту | рабо́та; рабо́те | İşe gidiyoruz.
+sec | Я ___ хорошо́ слы́шу. | вас | вы; вам | Sizi iyi duyuyorum.
+kur | Я хочу́ купи́ть маши́ну. | Bir araba almak istiyorum.
+kur | Мы смо́трим фильм. | Film izliyoruz.
+kur | Ма́ма гото́вит ры́бу. | Annem balık pişiriyor.
+dinle | Я чита́ю интере́сную кни́гу. | İlginç bir kitap okuyorum.
+dinle | Па́па пьёт ко́фе, а ма́ма пьёт чай. | Babam kahve içiyor, annem çay.
+dinle | За́втра я иду́ в теа́тр. | Yarın tiyatroya gidiyorum.
+
+=== ru-a1-u06 | 6 | у меня́ есть / нет | var ve yok; нет + -ın hâli
+## "Benim … var": у меня́ есть
+"Sahip olmak" у + kişi + есть ile söylenir.
+| Kişi | var |
+| ben | у меня́ есть |
+| sen | у тебя́ есть |
+| o (erkek) | у него́ есть |
+| o (kadın) | у неё есть |
+| biz | у нас есть |
+| siz | у вас есть |
+| onlar | у них есть |
+> У меня́ есть брат. | Bir erkek kardeşim var.
+> У вас есть вре́мя? | Vaktiniz var mı?
+## "… yok": нет + -ın hâli (роди́тельный)
+Yokluk нет ile söylenir; isim -ın hâline girer.
+| Yalın | нет … | Kural |
+| брат | нет бра́та | eril: +а |
+| молоко́ | нет молока́ | -о → -а |
+| маши́на | нет маши́ны | -а → -ы |
+| неде́ля | нет неде́ли | -я → -и |
+| вре́мя | нет вре́мени | düzensiz |
+> У меня́ нет вре́мени. | Vaktim yok.
+> До́ма нет хле́ба. | Evde ekmek yok.
+---
+sec | У ___ есть маши́на. | меня́ | я; мне | Benim arabam var.
+sec | У ___ есть де́ти? | вас | вы; вам | Çocuklarınız var mı?
+sec | У него́ нет ___. | бра́та | брат; бра́ту | Onun erkek kardeşi yok.
+sec | У нас нет ___. | молока́ | молоко́; молоку́ | Sütümüz yok.
+sec | У ___ есть соба́ка. | неё | она́; ей | Onun (kadının) köpeği var.
+bosluk | У меня́ нет ___. | маши́ны | маши́на | Arabam yok.
+bosluk | У ___ есть вре́мя? | тебя́ | ты | Vaktin var mı?
+bosluk | У меня́ сего́дня нет ___. | вре́мени | вре́мя | Bugün vaktim yok.
+bosluk | До́ма нет ___. | хле́ба | хлеб | Evde ekmek yok.
+bosluk | У ___ есть сын и дочь. | нас | мы | Bir oğlumuz ve bir kızımız var.
+bosluk | Сего́дня нет ___. | дождя́ | дождь | Bugün yağmur yok.
+kur | У меня́ есть ста́рший брат. | Bir ağabeyim var.
+kur | У нас нет ко́шки. | Kedimiz yok.
+kur | У вас есть вопро́сы? | Sorunuz var mı?
+dinle | У меня́ есть сын, но нет до́чери. | Bir oğlum var ama kızım yok.
+dinle | Извини́те, у вас есть вода́? | Affedersiniz, suyunuz var mı?
+dinle | У меня́ сего́дня нет вре́мени. | Bugün vaktim yok.
+
+=== ru-a1-u07 | 7 | Sıfat-isim uyumu | но́вый дом, но́вая маши́на, но́вое окно́
+## Sıfat ismin cinsiyetine uyar
+| | eril | dişil | nötr | çoğul |
+| yeni | но́вый | но́вая | но́вое | но́вые |
+| büyük | большо́й | больша́я | большо́е | больши́е |
+| iyi | хоро́ший | хоро́шая | хоро́шее | хоро́шие |
+| mavi | си́ний | си́няя | си́нее | си́ние |
+- Sonu vurgulu sıfatlar -о́й ile biter: большо́й, молодо́й.
+- г, к, х, ж, ш, ч, щ'den sonra ы yerine и gelir: ру́сский, хоро́шие.
+- Bu: э́тот (eril), э́та (dişil), э́то (nötr), э́ти (çoğul).
+> Э́то но́вый дом. | Bu yeni bir ev.
+> У меня́ больша́я семья́. | Büyük bir ailem var.
+> Э́то о́чень вку́сное я́блоко. | Bu çok lezzetli bir elma.
+---
+sec | Э́то ___ маши́на. | но́вая | но́вый; но́вое | Bu yeni bir araba.
+sec | У нас ___ дом. | большо́й | больша́я; большо́е | Büyük bir evimiz var.
+sec | Э́то ___ окно́. | откры́тое | откры́тый; откры́тая | Bu açık bir pencere.
+sec | Каки́е ___ де́ти! | весёлые | весёлый; весёлая | Ne neşeli çocuklar!
+sec | ___ кни́га интере́сная. | Э́та | Э́тот; Э́ти | Bu kitap ilginç.
+bosluk | Э́то ___ су́мка. | кра́сная | кра́сный | Bu kırmızı bir çanta.
+bosluk | Сего́дня ___ пого́да. | хоро́шая | хоро́ший | Bugün hava güzel.
+bosluk | Я ем ___ моро́женое. | вку́сное | вку́сный | Lezzetli bir dondurma yiyorum.
+bosluk | Мои́ роди́тели уже́ ___. | ста́рые | ста́рый | Annemle babam artık yaşlı.
+bosluk | Э́то ___ ме́сто? | свобо́дное | свобо́дный | Burası boş mu?
+bosluk | Э́то ___ кварти́ра. | ую́тная | ую́тный | Bu sıcacık bir daire.
+kur | У меня́ больша́я семья́. | Büyük bir ailem var.
+kur | Э́то о́чень интере́сный фильм. | Bu çok ilginç bir film.
+kur | Мой ста́рший брат — врач. | Ağabeyim doktor.
+dinle | На столе́ бе́лая ча́шка и си́ний стака́н. | Masada beyaz bir fincan ve mavi bir bardak var.
+dinle | Э́то ста́рый го́род, но он о́чень краси́вый. | Bu eski bir şehir ama çok güzel.
+dinle | Каки́е краси́вые цветы́! | Ne güzel çiçekler!
+
+=== ru-a1-u08 | 8 | Geçmiş zaman | был, была́, бы́ло, бы́ли; чита́л, чита́ла
+## -л, -ла, -ло, -ли
+Mastarın -ть'si atılır; öznenin cinsiyetine ve sayısına göre ek gelir.
+| Özne | Ek | чита́ть | быть |
+| он, я (erkek) | -л | чита́л | был |
+| она́, я (kadın) | -ла | чита́ла | была́ |
+| оно́ | -ло | чита́ло | бы́ло |
+| мы, вы, они́ | -ли | чита́ли | бы́ли |
+- Kişiye göre değil, cinsiyete göre değişir: я чита́л (erkek), я чита́ла (kadın).
+- Düzensizler: идти́ → шёл, шла, шли; есть → ел, е́ла; мочь → мог, могла́.
+> Вчера́ я был до́ма. | Dün evdeydim.
+> Что ты де́лал вчера́? | Dün ne yaptın?
+> Мы смотре́ли фильм. | Film izledik.
+---
+bosluk | Вчера́ я ___ до́ма. | был | быть | Dün evdeydim.
+bosluk | Ма́ма ___ суп. | гото́вила | гото́вить | Annem çorba yaptı.
+bosluk | Мы ___ фильм. | смотре́ли | смотре́ть | Film izledik.
+bosluk | Где ты ___ вчера́? | был | быть | Dün neredeydin?
+bosluk | Она́ ___ в Москве́. | жила́ | жить | O Moskova'da yaşadı.
+sec | Вчера́ мы ___ в теа́тре. | бы́ли | был; была́ | Dün tiyatrodaydık.
+sec | Сестра́ ___ мне. | звони́ла | звони́л; звони́ли | Kız kardeşim beni aradı.
+sec | Па́па ___ э́ту кни́гу. | чита́л | чита́ла; чита́ли | Babam bu kitabı okudu.
+sec | Де́ти ___ в па́рке. | гуля́ли | гуля́л; гуля́ла | Çocuklar parkta yürüyüş yaptı.
+sec | Вчера́ ___ хо́лодно. | бы́ло | был; была́ | Dün hava soğuktu.
+kur | Вчера́ мы бы́ли в музе́е. | Dün müzedeydik.
+kur | Что ты де́лал в суббо́ту? | Cumartesi ne yaptın?
+kur | Ле́том я жил в дере́вне. | Yazın köyde yaşadım.
+dinle | Вчера́ я весь день рабо́тал, а ве́чером смотре́л телеви́зор. | Dün bütün gün çalıştım, akşam da televizyon izledim.
+dinle | Где вы бы́ли? Мы вас жда́ли! | Neredeydiniz? Sizi bekledik!
+dinle | Ра́ньше она́ жила́ в Москве́. | Eskiden Moskova'da yaşıyordu.
+
+=== ru-a1-u09 | 9 | Gelecek zaman | бу́ду рабо́тать; куплю́, позвоню́
+## Süren iş: бу́ду + mastar
+| | быть (gelecek) |
+| я | бу́ду |
+| ты | бу́дешь |
+| он, она́ | бу́дет |
+| мы | бу́дем |
+| вы | бу́дете |
+| они́ | бу́дут |
+> За́втра я бу́ду рабо́тать. | Yarın çalışacağım.
+> Ве́чером мы бу́дем смотре́ть фильм. | Akşam film izleyeceğiz.
+## Bir kez yapılıp bitecek iş: tamamlanmış fiil
+Tamamlanmış fiil şimdiki zaman gibi çekilir ama anlamı gelecektir.
+> За́втра я куплю́ хлеб. | Yarın ekmek alacağım.
+> Я позвоню́ тебе́ ве́чером. | Akşam seni arayacağım.
+## "Olacak": бу́дет
+> За́втра бу́дет дождь. | Yarın yağmur yağacak.
+---
+bosluk | За́втра я ___ до́ма. | бу́ду | быть | Yarın evde olacağım.
+bosluk | Ве́чером мы ___ гуля́ть. | бу́дем | быть | Akşam yürüyüş yapacağız.
+bosluk | Что ты ___ де́лать в суббо́ту? | бу́дешь | быть | Cumartesi ne yapacaksın?
+bosluk | За́втра ___ хо́лодно. | бу́дет | быть | Yarın hava soğuk olacak.
+bosluk | Они́ ___ рабо́тать в Москве́. | бу́дут | быть | Moskova'da çalışacaklar.
+sec | Я ___ тебе́ за́втра. | позвоню́ | звоню́; звони́л | Yarın seni arayacağım.
+sec | Ве́чером я ___ чита́ть. | бу́ду | бу́дет; был | Akşam okuyacağım.
+sec | За́втра мы ___ но́вую маши́ну. | ку́пим | покупа́ем; купи́ли | Yarın yeni bir araba alacağız.
+sec | Ле́том ___ жа́рко. | бу́дет | бу́ду; бу́дут | Yazın hava sıcak olacak.
+sec | Вы ___ ко́фе? | бу́дете | бу́дем; бу́дешь | Kahve alır mısınız?
+kur | За́втра я бу́ду рабо́тать. | Yarın çalışacağım.
+kur | Ле́том мы пое́дем на мо́ре. | Yazın denize gideceğiz.
+kur | Я позвоню́ тебе́ ве́чером. | Akşam seni arayacağım.
+dinle | В суббо́ту мы бу́дем отдыха́ть в дере́вне. | Cumartesi köyde dinleneceğiz.
+dinle | За́втра бу́дет хоро́шая пого́да. | Yarın hava güzel olacak.
+dinle | Что вы бу́дете есть? — Я бу́ду суп. | Ne yiyeceksiniz? — Çorba alacağım.
+
+=== ru-a1-u10 | 10 | Hareket fiilleri | идти́ / ходи́ть, е́хать / е́здить; при-, у-, по-
+## Bir yöne / genel
+"Gitmek" fiilleri çifttir: biri şu an bir yöne gidiş için, öbürü genel, düzenli ya da gidip gelme için.
+| | Bir yöne, şimdi | Genel, düzenli |
+| yürüyerek | идти́ | ходи́ть |
+| araçla | е́хать | е́здить |
+| uçarak | лете́ть | лета́ть |
+| koşarak | бежа́ть | бе́гать |
+| taşıyarak | нести́ | носи́ть |
+> Сейча́с я иду́ в магази́н. | Şu an mağazaya gidiyorum.
+> Я ча́сто хожу́ в магази́н. | Sık sık mağazaya giderim.
+> Сего́дня мы е́дем в Москву́. | Bugün Moskova'ya gidiyoruz (araçla).
+> Ка́ждое ле́то мы е́здим на мо́ре. | Her yaz denize gideriz.
+## Çekimler
+| | идти́ | ходи́ть | е́хать | е́здить |
+| я | иду́ | хожу́ | е́ду | е́зжу |
+| ты | идёшь | хо́дишь | е́дешь | е́здишь |
+| он, она́ | идёт | хо́дит | е́дет | е́здит |
+| мы | идём | хо́дим | е́дем | е́здим |
+| вы | идёте | хо́дите | е́дете | е́здите |
+| они́ | иду́т | хо́дят | е́дут | е́здят |
+## Önekler
+- по-: yola çıkmak: пойти́, пое́хать. Пойдём! = Hadi gidelim!
+- при-: varmak, gelmek: прийти́, прие́хать.
+- у-: ayrılıp gitmek: уйти́, уе́хать.
+- вы-: çıkmak (выходи́ть); в-: girmek (входи́ть).
+---
+sec | Сейча́с я ___ в парк. | иду́ | хожу́; е́зжу | Şu an parka gidiyorum.
+sec | Ка́ждый день я ___ на рабо́ту пешко́м. | хожу́ | иду́; е́ду | Her gün işe yürüyerek giderim.
+sec | Сего́дня мы ___ в аэропо́рт на такси́. | е́дем | е́здим; идём | Bugün havalimanına taksiyle gidiyoruz.
+sec | Ле́том они́ ча́сто ___ в дере́вню. | е́здят | е́дут; иду́т | Yazın sık sık köye giderler.
+sec | Куда́ ты ___? | идёшь | хо́дишь; хо́дит | Nereye gidiyorsun?
+sec | Я ча́сто ___ в Росси́ю. | лета́ю | лечу́; бегу́ | Sık sık Rusya'ya uçarım.
+bosluk | Сейча́с я ___ домо́й. | иду́ | идти́ | Şu an eve gidiyorum.
+bosluk | Мы ча́сто ___ в теа́тр. | хо́дим | ходи́ть | Sık sık tiyatroya gideriz.
+bosluk | За́втра я ___ в Москву́. | е́ду | е́хать | Yarın Moskova'ya gidiyorum (araçla).
+bosluk | Ка́ждое у́тро он ___ в па́рке. | бе́гает | бе́гать | Her sabah parkta koşar.
+bosluk | Когда́ ты ___? | прие́дешь | прие́хать | Ne zaman geleceksin?
+kur | Сейча́с я иду́ в магази́н. | Şu an mağazaya gidiyorum.
+kur | Мы ча́сто е́здим на мо́ре. | Sık sık denize gideriz.
+kur | Пойдём в кино́ ве́чером. | Akşam sinemaya gidelim.
+dinle | Обы́чно я хожу́ на рабо́ту пешко́м, но сего́дня я е́ду на авто́бусе. | Genelde işe yürüyerek giderim ama bugün otobüsle gidiyorum.
+dinle | Куда́ ты идёшь? — Я иду́ в апте́ку. | Nereye gidiyorsun? — Eczaneye gidiyorum.
+dinle | Сын прие́дет в суббо́ту. | Oğlum cumartesi gelecek.
+
+=== ru-a1-u11 | 11 | мне нра́вится, мне … лет | yönelme hâli: kime?
+## Kime? (да́тельный)
+Bazı kalıplarda kişi yönelme hâline girer.
+| Kişi | Kime? |
+| я | мне |
+| ты | тебе́ |
+| он | ему́ |
+| она́ | ей |
+| мы | нам |
+| вы | вам |
+| они́ | им |
+## Hoşuma gidiyor: нра́вится / нра́вятся
+> Мне нра́вится Москва́. | Moskova hoşuma gidiyor.
+> Ей нра́вятся цветы́. | Çiçekler onun hoşuna gidiyor.
+- Beğenilen tekilse нра́вится, çoğulsa нра́вятся.
+## Yaş: мне … лет
+> Мне шестьдеся́т пять лет. | Altmış beş yaşındayım.
+- 1 → год (два́дцать оди́н год); 2–4 → го́да (два́дцать два го́да); 5 ve üstü → лет.
+## Başka kalıplar
+- мне на́до / ну́жно: bana gerek. Мне на́до рабо́тать.
+- мне хо́лодно / жа́рко: üşüyorum / sıcakladım.
+- İsimlerde: ма́ма → ма́ме, брат → бра́ту. Я звоню́ ма́ме.
+---
+sec | ___ нра́вится чай. | Мне | Я; Меня́ | Çay hoşuma gidiyor.
+sec | Ему́ ___ э́тот фильм. | нра́вится | нра́вятся; нра́влюсь | Bu film onun hoşuna gidiyor.
+sec | Нам ___ ру́сские пе́сни. | нра́вятся | нра́вится; нра́вишься | Rus şarkıları hoşumuza gidiyor.
+sec | Ско́лько ___ лет? | вам | вы; вас | Kaç yaşındasınız?
+sec | Ему́ два́дцать два ___. | го́да | год; лет | O yirmi iki yaşında.
+bosluk | ___ нра́вится Москва́? | Тебе́ | ты | Moskova hoşuna gidiyor mu?
+bosluk | Ба́бушке во́семьдесят ___. | лет | год | Büyükannem seksen yaşında.
+bosluk | ___ на́до рабо́тать. | Ему́ | он | Onun çalışması gerek.
+bosluk | Я звоню́ ___. | ма́ме | ма́ма | Anneme telefon ediyorum.
+bosluk | ___ хо́лодно. | Нам | мы | Üşüyoruz.
+kur | Мне о́чень нра́вится э́та кни́га. | Bu kitap çok hoşuma gidiyor.
+kur | Ско́лько тебе́ лет? | Kaç yaşındasın?
+kur | Мне ну́жно купи́ть хлеб. | Ekmek almam gerek.
+dinle | Мне нра́вится зима́, а мое́й жене́ нра́вится ле́то. | Kış hoşuma gidiyor, eşimin ise yaz hoşuna gidiyor.
+dinle | Мое́й вну́чке пять лет. | Kız torunum beş yaşında.
+dinle | Нам на́до идти́, уже́ по́здно. | Gitmemiz gerek, artık geç oldu.
+
+=== ru-a1-u12 | 12 | Sayılar, saat, tarih | два часа́, пять рубле́й, в пя́тницу
+## Saat kaç?
+> Ско́лько сейча́с вре́мени? | Saat kaç?
+> Кото́рый час? | Saat kaç?
+| Sayı | Saat | Ruble |
+| 1 | час | рубль |
+| 2, 3, 4 | часа́ | рубля́ |
+| 5–20 | часо́в | рубле́й |
+> Сейча́с три часа́. | Saat şimdi üç.
+> Уро́к в де́вять часо́в. | Ders saat dokuzda.
+- "Saatte": в + saat: в два часа́, в семь часо́в.
+- Buçuk: полови́на + sonraki saat: полови́на второ́го = 1.30.
+> Э́то сто́ит пятьдеся́т рубле́й. | Bu elli ruble.
+## Gün ve ay
+- Haftanın gününde: в + belirtme hâli: в понеде́льник, в сре́ду, в пя́тницу.
+- Ayda: в + -е: в январе́, в ма́е.
+> Како́е сего́дня число́? — Пя́тое ма́я. | Bugün ayın kaçı? — Beş Mayıs.
+---
+sec | Сейча́с два ___. | часа́ | час; часо́в | Saat şimdi iki.
+sec | Уро́к в семь ___. | часо́в | часа́; час | Ders saat yedide.
+sec | Э́то сто́ит три ___. | рубля́ | рубль; рубле́й | Bu üç ruble.
+sec | Я рабо́таю ___ понеде́льник. | в | на; у | Pazartesi çalışıyorum.
+sec | Мой день рожде́ния в ___. | ма́е | май; ма́я | Doğum günüm mayısta.
+bosluk | Сейча́с пять ___. | часо́в | час | Saat şimdi beş.
+bosluk | Э́то сто́ит сто ___. | рубле́й | рубль | Bu yüz ruble.
+bosluk | Встре́ча в ___. | пя́тницу | пя́тница | Buluşma cuma günü.
+bosluk | В ___ хо́лодно. | январе́ | янва́рь | Ocakta hava soğuk.
+bosluk | Обе́д в два ___. | часа́ | час | Öğle yemeği saat ikide.
+kur | Ско́лько сейча́с вре́мени? | Saat kaç?
+kur | Магази́н рабо́тает до восьми́. | Mağaza sekize kadar açık.
+kur | Я встаю́ в семь часо́в. | Saat yedide kalkarım.
+dinle | Сейча́с полови́на тре́тьего. | Saat şimdi iki buçuk.
+dinle | Мы встре́тимся в суббо́ту в шесть часо́в. | Cumartesi saat altıda buluşacağız.
+dinle | Э́то сто́ит три́ста рубле́й. | Bu üç yüz ruble.
+
+=== ru-a1-u13 | 13 | с + araç hâli: kiminle? | с бра́том, с ма́мой, со мной
+## Kiminle? Neyle? (твори́тельный)
+с (ile) + araç hâli.
+| Yalın | с … | Kural |
+| брат | с бра́том | eril, ünsüz: +ом |
+| чай | с ча́ем | -й → -ем |
+| ма́ма | с ма́мой | -а → -ой |
+| семья́ | с семьёй | -я → -ей |
+| молоко́ | с молоко́м | -о → -ом |
+- Zamirler: со мной, с тобо́й, с ним, с ней, с на́ми, с ва́ми, с ни́ми.
+> Я живу́ с семьёй. | Ailemle yaşıyorum.
+> Ко́фе с молоко́м, пожа́луйста. | Sütlü kahve lütfen.
+> Пойдём со мной! | Benimle gel!
+## Meslek: рабо́тать + araç hâli
+> Он рабо́тает врачо́м. | O doktor olarak çalışıyor.
+- Araçla gitmek на + -е ile: на авто́бусе, на метро́.
+---
+sec | Я пью чай с ___. | лимо́ном | лимо́н; лимо́на | Limonlu çay içiyorum.
+sec | Мы гуля́ем с ___. | соба́кой | соба́ка; соба́ку | Köpekle yürüyüş yapıyoruz.
+sec | Ты пойдёшь со ___? | мной | меня́; мне | Benimle gelecek misin?
+sec | Хлеб с ___, пожа́луйста. | ма́слом | ма́сло; ма́сла | Tereyağlı ekmek lütfen.
+sec | Он рабо́тает ___. | учи́телем | учи́тель; учи́теля | O öğretmen olarak çalışıyor.
+bosluk | Я живу́ с ___. | семьёй | семья́ | Ailemle yaşıyorum.
+bosluk | Ко́фе с ___, пожа́луйста. | молоко́м | молоко́ | Sütlü kahve lütfen.
+bosluk | Я говорю́ с ___. | бра́том | брат | Kardeşimle konuşuyorum.
+bosluk | Мы е́дем с ___. | ва́ми | вы | Sizinle gidiyoruz.
+bosluk | Она́ гуля́ет с ___. | ма́мой | ма́ма | O annesiyle yürüyüş yapıyor.
+kur | Я пью ко́фе с молоко́м. | Sütlü kahve içiyorum.
+kur | Пойдём со мной в парк. | Benimle parka gel.
+kur | Мой сын рабо́тает программи́стом. | Oğlum programcı olarak çalışıyor.
+dinle | В суббо́ту я был в теа́тре с жено́й. | Cumartesi eşimle tiyatrodaydım.
+dinle | Мо́жно бутербро́д с сы́ром и чай с са́харом? | Peynirli sandviç ve şekerli çay alabilir miyim?
+dinle | Мы с дру́гом ча́сто игра́ем в ша́хматы. | Arkadaşımla sık sık satranç oynarız.
+
+=== ru-a1-u14 | 14 | Emir kipi | чита́й(те), говори́(те), сади́тесь
+## Rica ve talimat
+Emir kipi şimdiki zamanın köküne -й ya da -и eklenerek yapılır; вы için sonuna -те.
+| Mastar | ты için | вы için |
+| чита́ть | чита́й | чита́йте |
+| слу́шать | слу́шай | слу́шайте |
+| говори́ть | говори́ | говори́те |
+| смотре́ть | смотри́ | смотри́те |
+| идти́ | иди́ | иди́те |
+| сади́ться | сади́сь | сади́тесь |
+- Kök ünlüyle bitiyorsa -й: чита́-ют → чита́й.
+- Kök ünsüzle bitiyorsa -и: говор-я́т → говори́.
+- "Lütfen" eklemek kibarlaştırır: Скажи́те, пожа́луйста…
+- "Hadi …lım": дава́й(те) + fiil: Дава́йте знако́миться!
+> Повтори́те, пожа́луйста. | Lütfen tekrar edin.
+> Не волну́йся! | Endişelenme!
+---
+sec | ___, пожа́луйста, ме́дленно. | Говори́те | Говори́т; Говоря́т | Lütfen yavaş konuşun.
+sec | ___ сюда́! | Иди́ | Идёт; Иду́ | Buraya gel!
+sec | ___, пожа́луйста! | Сади́тесь | Сади́тся; Сажу́сь | Buyurun, oturun!
+sec | Ма́ма, ___! | смотри́ | смо́трит; смотрю́ | Anne, bak!
+sec | ___ мне за́втра. | Позвони́ | Звони́т; Звоню́ | Yarın beni ara.
+bosluk | ___ текст. | Чита́йте | чита́ть | Metni okuyun.
+bosluk | ___, пожа́луйста, ещё раз. | Повтори́те | повтори́ть | Lütfen bir kez daha tekrar edin.
+bosluk | Не ___! | волну́йся | волнова́ться | Endişelenme!
+bosluk | ___ э́ту пе́сню. | Слу́шай | слу́шать | Bu şarkıyı dinle.
+bosluk | ___, пожа́луйста, где метро́? | Скажи́те | сказа́ть | Söyler misiniz, metro nerede?
+kur | Повтори́те, пожа́луйста, ещё раз. | Lütfen bir kez daha tekrar edin.
+kur | Дава́йте пойдём в кафе́. | Hadi kafeye gidelim.
+kur | Не говори́ так гро́мко. | Bu kadar yüksek sesle konuşma.
+dinle | Извини́те, скажи́те, пожа́луйста, где здесь апте́ка? | Affedersiniz, buralarda eczane nerede, söyler misiniz?
+dinle | Иди́те пря́мо, пото́м напра́во. | Dümdüz gidin, sonra sağa.
+dinle | Дава́й встре́тимся за́втра у метро́. | Yarın metronun orada buluşalım.

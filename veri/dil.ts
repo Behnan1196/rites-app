@@ -44,6 +44,7 @@ interface Satir {
   d_aralik: number;
   d_sonraki: string | null;
   d_ilk: string | null;
+  yildiz: number | null;
 }
 
 function satirdan(s: Satir): Kelime {
@@ -80,6 +81,7 @@ function satirdan(s: Satir): Kelime {
       sonraki: (s.d_sonraki ?? null) as Gun | null,
       ilk: (s.d_ilk ?? null) as Gun | null,
     },
+    yildiz: s.yildiz === 1,
   };
 }
 
@@ -93,12 +95,17 @@ export async function kelime(oku: Okuyucu, id: string): Promise<Kelime | null> {
   return s ? satirdan(s) : null;
 }
 
-/** Paketteki kelimeleri ekler; zaten olanları atlar. Eklenen ve atlanan sayısı döner. */
+/**
+ * Paketteki kelimeleri ekler; zaten olanları atlar. Eklenen ve atlanan sayısı döner.
+ * P-147: `guncelle` ile zaten olan kelimenin bilgisi (anlam, tür, örnek, konu…) paketteki ile
+ * değişir (sunucudaki içerik düzeltilince); yıldızı ve paketi kalır.
+ */
 export async function paketiEkle(
   kapi: Kapi,
   paket: Paket,
   bugun: Gun,
   idUret: () => string,
+  guncelle = false,
 ): Promise<{ eklenen: number; atlanan: number }> {
   let eklenen = 0;
   let atlanan = 0;
@@ -112,6 +119,11 @@ export async function paketiEkle(
       ]);
       if (var_) {
         atlanan++;
+        if (guncelle)
+          await y.calistir(
+            'UPDATE dil_kelime SET kelime = ?, anlam = ?, tur = ?, cins = ?, ornek = ?, ornek_anlam = ?, not_metni = ?, ipucu = ?, konu = ? WHERE id = ?',
+            [k.kelime, k.anlam, k.tur, k.cins, k.ornek, k.ornekAnlam, k.not, k.ipucu ?? '', k.konu ?? '', var_.id],
+          );
         continue;
       }
       sira++;
@@ -185,4 +197,9 @@ export function kelimeyiSifirla(kapi: Kapi, id: string): Promise<void> {
 
 export function kelimeyiSil(kapi: Kapi, id: string): Promise<void> {
   return kapi.yaz(['dil'], (y) => y.calistir('DELETE FROM dil_kelime WHERE id = ?', [id]));
+}
+
+/** P-147: Sözlük'te yıldız. */
+export function yildizYaz(kapi: Kapi, id: string, yildiz: boolean): Promise<void> {
+  return kapi.yaz(['dil'], (y) => y.calistir('UPDATE dil_kelime SET yildiz = ? WHERE id = ?', [yildiz ? 1 : 0, id]));
 }

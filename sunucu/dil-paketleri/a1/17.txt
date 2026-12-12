@@ -1,0 +1,34 @@
+# Temel fiiller
+быть | olmak | fiil | | За́втра я бу́ду до́ма. | Yarın evde olacağım. | şimdiki zamanda çoğu zaman söylenmez: Я до́ма.
+хоте́ть | istemek | fiil | | Я хочу́ пить. | İçmek istiyorum (susadım).
+де́лать | yapmak | fiil | | Что ты де́лаешь? | Ne yapıyorsun? | tamamlanmış: сде́лать
+есть | var; yemek | fiil | | У тебя́ есть вре́мя? | Vaktin var mı? | "yemek" anlamında: я ем, ты ешь
+мочь | -ebilmek | fiil | | Я могу́ помо́чь. | Yardım edebilirim. | я могу́, ты мо́жешь
+жить | yaşamak, oturmak | fiil | | Где ты живёшь? | Nerede yaşıyorsun? | я живу́, ты живёшь
+ви́деть | görmek | fiil | | Я тебя́ ви́жу. | Seni görüyorum. | tamamlanmış: уви́деть
+дать | vermek | fiil | | Да́йте, пожа́луйста, воды́. | Biraz su verir misiniz, lütfen. | süren: дава́ть
+стоя́ть | durmak, ayakta olmak | fiil | | Он стои́т у окна́. | Pencerenin yanında duruyor.
+сиде́ть | oturmak | fiil | | Я сижу́ до́ма. | Evde oturuyorum.
+ждать | beklemek | fiil | | Я жду тебя́. | Seni bekliyorum.
+начина́ть | başlamak | fiil | | Я начина́ю рабо́ту в де́вять. | İşe dokuzda başlarım. | tamamlanmış: нача́ть
+брать | almak | fiil | | Я беру́ такси́. | Taksiye biniyorum. | tamamlanmış: взять
+откры́ть | açmak | fiil | | Откро́й окно́, пожа́луйста. | Pencereyi aç, lütfen. | süren: открыва́ть
+закры́ть | kapatmak | fiil | | Закро́й дверь. | Kapıyı kapat. | süren: закрыва́ть
+иска́ть | aramak | fiil | | Я ищу́ ключи́. | Anahtarları arıyorum. | я ищу́, ты и́щешь
+помога́ть | yardım etmek | fiil | | Он помога́ет ма́ме. | Annesine yardım ediyor. | tamamlanmış: помо́чь
+уви́деть | görmek (bir kez) | fiil | | Рад тебя́ уви́деть! | Seni gördüğüme sevindim! | süren: ви́деть
+сде́лать | yapmak (bitirmek) | fiil | | Я всё сде́лал. | Her şeyi yaptım. | süren: де́лать
+нача́ть | başlamak (bir kez) | fiil | | Он на́чал рабо́тать. | Çalışmaya başladı. | süren: начина́ть
+лежа́ть | yatmak; (yatay) durmak | fiil | | Кни́га лежи́т на столе́. | Kitap masada duruyor.
+случи́ться | olmak (başa gelmek) | fiil | | Что случи́лось? | Ne oldu?
+встре́тить | karşılaşmak; karşılamak | fiil | | Я встре́тил дру́га. | Bir arkadaşa rastladım. | süren: встреча́ть
+стать | olmak (dönüşmek) | fiil | | Он стал врачо́м. | Doktor oldu. | süren: станови́ться
+пока́зывать | göstermek | fiil | | Покажи́те, пожа́луйста, на ка́рте. | Lütfen haritada gösterin. | bir kez: показа́ть
+получа́ть | almak (eline geçmek) | fiil | | Я получа́ю письмо́. | Mektup alıyorum.
+сади́ться | oturmak (yerine geçmek) | fiil | | Сади́тесь, пожа́луйста. | Buyurun, oturun.
+остава́ться | kalmak | fiil | | Я остаю́сь до́ма. | Evde kalıyorum.
+про́бовать | denemek, tatmak | fiil | | Я про́бую борщ. | Borş tadıyorum.
+меня́ть | değiştirmek | fiil | | Я меня́ю де́ньги в ба́нке. | Bankada para bozduruyorum.
+находи́ть | bulmak | fiil | | Я всегда́ нахожу́ ключи́. | Anahtarları hep bulurum.
+теря́ть | kaybetmek | fiil | | Я ча́сто теря́ю ключи́. | Anahtarlarımı sık sık kaybederim.
+конча́ться | bitmek | fiil | | Фильм конча́ется в де́сять. | Film onda bitiyor.

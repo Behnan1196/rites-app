@@ -1,0 +1,50 @@
+# Yiyecek ve içecek
+вода́ | su | isim | d | Я пью во́ду. | Su içiyorum. | "su"yu içmek: во́ду (vurgu kayar)
+молоко́ | süt | isim | n | Молоко́ холо́дное. | Süt soğuk.
+хлеб | ekmek | isim | e | Хлеб о́чень вку́сный. | Ekmek çok lezzetli.
+пить | içmek | fiil | | Что ты бу́дешь пить? | Ne içeceksin? | я пью, ты пьёшь
+чай | çay | isim | e | Чай без са́хара, пожа́луйста. | Şekersiz çay, lütfen.
+ко́фе | kahve | isim | e | Ко́фе о́чень горя́чий. | Kahve çok sıcak. | -е ile bitse de eril
+сок | meyve suyu | isim | e | Апельси́новый сок, пожа́луйста. | Portakal suyu, lütfen.
+мя́со | et | isim | n | Я не ем мя́со. | Et yemiyorum.
+ры́ба | balık | isim | d | Сего́дня на у́жин ры́ба. | Bugün akşam yemeğinde balık var.
+сыр | peynir | isim | e | Хлеб с сы́ром. | Peynirli ekmek.
+яйцо́ | yumurta | isim | n | Одно́ яйцо́, пожа́луйста. | Bir yumurta, lütfen.
+я́блоко | elma | isim | n | Я ем я́блоко. | Elma yiyorum.
+за́втрак | kahvaltı | isim | e | Что на за́втрак? | Kahvaltıda ne var?
+обе́д | öğle yemeği | isim | e | Обе́д гото́в. | Öğle yemeği hazır.
+у́жин | akşam yemeği | isim | e | Сего́дня у́жин в семь. | Bugün akşam yemeği yedide.
+суп | çorba | isim | e | Я люблю́ суп. | Çorbayı severim.
+рестора́н | restoran | isim | e | Пойдём в рестора́н! | Restorana gidelim!
+кафе́ | kafe | isim | n | Мы в кафе́. | Kafedeyiz. | hiç değişmez
+ма́сло | yağ, tereyağı | isim | n | Хлеб с ма́слом. | Tereyağlı ekmek.
+са́хар | şeker | isim | e | Чай без са́хара, пожа́луйста. | Şekersiz çay lütfen.
+соль | tuz | isim | d | Переда́й, пожа́луйста, соль. | Tuzu uzatır mısın lütfen.
+пе́рец | biber | isim | e | Суп с пе́рцем. | Biberli çorba.
+рис | pirinç | isim | e | На обе́д рис и ры́ба. | Öğle yemeğinde pilav ve balık var.
+карто́шка | patates | isim | d | Я люблю́ жа́реную карто́шку. | Kızarmış patatesi severim.
+о́вощи | sebzeler | isim | | Ба́бушка покупа́ет о́вощи на ры́нке. | Büyükannem pazarda sebze alıyor. | çoğul
+фру́кты | meyveler | isim | | Фру́кты о́чень поле́зные. | Meyveler çok faydalı. | çoğul
+помидо́р | domates | isim | e | Сала́т из помидо́ров. | Domates salatası.
+огуре́ц | salatalık | isim | e | Огуре́ц и помидо́р. | Salatalık ve domates.
+лук | soğan | isim | e | Суп с лу́ком. | Soğanlı çorba.
+сала́т | salata | isim | e | Я хочу́ сала́т. | Salata istiyorum.
+ку́рица | tavuk | isim | d | На у́жин ку́рица с ри́сом. | Akşam yemeğinde pilavlı tavuk var.
+колбаса́ | salam | isim | d | Бутербро́д с колбасо́й. | Salamlı sandviç.
+бутербро́д | sandviç | isim | e | Я ем бутербро́д. | Sandviç yiyorum.
+ка́ша | lapa, yulaf ezmesi | isim | d | На за́втрак я ем ка́шу. | Kahvaltıda lapa yerim.
+пиро́г | börek, turta | isim | e | Ба́бушка печёт пиро́г с я́блоками. | Büyükannem elmalı turta pişiriyor.
+торт | pasta | isim | e | Торт о́чень вку́сный. | Pasta çok lezzetli.
+моро́женое | dondurma | isim | n | Де́ти лю́бят моро́женое. | Çocuklar dondurma sever.
+шокола́д | çikolata | isim | e | Я не ем шокола́д. | Çikolata yemem.
+пече́нье | bisküvi, kurabiye | isim | n | Чай с пече́ньем. | Bisküvili çay.
+бана́н | muz | isim | e | Да́йте два бана́на. | İki muz verin.
+апельси́н | portakal | isim | e | Сок из апельси́нов. | Portakal suyu.
+лимо́н | limon | isim | e | Чай с лимо́ном. | Limonlu çay.
+вино́ | şarap | isim | n | Кра́сное вино́, пожа́луйста. | Kırmızı şarap lütfen.
+пи́во | bira | isim | n | Он не пьёт пи́во. | O bira içmez.
+еда́ | yemek (yiyecek) | isim | d | Еда́ в рестора́не вку́сная. | Restoranın yemekleri lezzetli.
+меню́ | menü | isim | n | Меню́, пожа́луйста. | Menü lütfen. | değişmez
+счёт | hesap | isim | e | Счёт, пожа́луйста. | Hesap lütfen.
+сла́дкий | tatlı | sıfat | | Я не люблю́ сла́дкий чай. | Şekerli çayı sevmem.
+горя́чий | sıcak (yemek, içecek) | sıfat | | Осторо́жно, суп горя́чий! | Dikkat, çorba sıcak!

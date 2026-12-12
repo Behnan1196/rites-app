@@ -1,0 +1,79 @@
+# Küçük sözcükler
+здесь | burada | zarf | | Я живу́ здесь. | Burada yaşıyorum.
+там | orada | zarf | | Он там. | O orada.
+о́чень | çok | zarf | | Спаси́бо, о́чень вку́сно. | Teşekkürler, çok lezzetli.
+то́же | de, da | zarf | | Я то́же. | Ben de.
+уже́ | artık, çoktan | zarf | | Я уже́ зна́ю. | Artık biliyorum.
+ещё | daha; henüz | zarf | | Ещё ча́ю? | Biraz daha çay?
+не | değil; -me, -ma | ifade | | Э́то не мой дом. | Bu benim evim değil.
+и | ve | bağlaç | | Чай и ко́фе. | Çay ve kahve.
+а | ya, ise (karşılaştırma) | bağlaç | | Я до́ма, а ты? | Ben evdeyim, ya sen?
+но | ama, fakat | bağlaç | | Хочу́, но не могу́. | İstiyorum ama yapamıyorum.
+и́ли | veya; mı | bağlaç | | Чай и́ли ко́фе? | Çay mı kahve mi?
+в | -de; -e (içinde, içine) | edat | | Я в Москве́. | Moskova'dayım. | yer bildirirken isim -е alır
+на | üstünde; -e, -de | edat | | Кни́га на столе́. | Kitap masanın üstünde.
+с | ile | edat | | Ко́фе с молоко́м. | Sütlü kahve.
+без | -sız, -siz | edat | | Ко́фе без молока́. | Sütsüz kahve.
+для | için | edat | | Э́то для тебя́. | Bu senin için.
+из | -den (içinden) | edat | | Я из Ту́рции. | Türkiye'denim.
+у | yanında; у меня́ = bende | edat | | У меня́ есть соба́ка. | Bir köpeğim var.
+хорошо́ | iyi; tamam | zarf | | Всё хорошо́. | Her şey yolunda.
+пло́хо | kötü | zarf | | Мне пло́хо. | Kendimi kötü hissediyorum.
+мно́го | çok (miktar) | zarf | | У меня́ мно́го рабо́ты. | Çok işim var.
+ма́ло | az | zarf | | У нас ма́ло вре́мени. | Az vaktimiz var.
+мо́жно | olur; -ebilir miyim | zarf | | Мо́жно? | Olur mu?
+на́до | gerek | zarf | | Мне на́до идти́. | Gitmem gerek.
+мо́жет быть | belki | zarf | | Мо́жет быть, за́втра. | Belki yarın.
+зна́чит | demek ki, yani | ifade | | Зна́чит, за́втра. | Demek ki yarın.
+кста́ти | bu arada | zarf | | Кста́ти, где ты живёшь? | Bu arada, nerede oturuyorsun?
+вме́сте | birlikte | zarf | | Пойдём вме́сте! | Birlikte gidelim!
+бы́стро | hızlı, çabuk | zarf | | Он бы́стро гото́вит. | Hızlı yemek yapar.
+ме́дленно | yavaş | zarf | | Говори́те ме́дленно, пожа́луйста. | Yavaş konuşun, lütfen.
+вот | işte | ifade | | Вот мой дом. | İşte evim.
+ну | eee; peki | ifade | | Ну, как дела́? | Eee, nasılsın? | konuşmada çok sık
+то́лько | sadece; daha yeni | zarf | | У меня́ то́лько оди́н брат. | Sadece bir erkek kardeşim var.
+да́же | bile | zarf | | Он да́же не зна́ет. | Bilmiyor bile.
+про́сто | sadece; basitçe | zarf | | Я про́сто уста́л. | Sadece yoruldum.
+сра́зу | hemen | zarf | | Я сра́зу по́нял. | Hemen anladım.
+тогда́ | o zaman | zarf | | Тогда́ пойдём! | O zaman gidelim!
+поэ́тому | bu yüzden | zarf | | Я уста́л, поэ́тому сплю. | Yoruldum, bu yüzden uyuyorum.
+потому́ что | çünkü | bağlaç | | Я до́ма, потому́ что идёт дождь. | Evdeyim çünkü yağmur yağıyor.
+е́сли | eğer | bağlaç | | Е́сли хо́чешь, пойдём. | İstersen gidelim.
+что́бы | -mek için | bağlaç | | Я учу́ ру́сский, что́бы понима́ть фи́льмы. | Filmleri anlamak için Rusça öğreniyorum.
+ка́жется | galiba | ifade | | Ка́жется, он до́ма. | Galiba evde.
+вообще́ | genel olarak; hiç | zarf | | Я вообще́ не пью ко́фе. | Hiç kahve içmem.
+наприме́р | örneğin | zarf | | Наприме́р, чай. | Örneğin çay.
+наве́рное | herhalde | zarf | | Наве́рное, он прав. | Herhalde haklı.
+опя́ть | yine | zarf | | Опя́ть дождь! | Yine yağmur!
+по́сле | -den sonra | edat | | По́сле рабо́ты я гуля́ю. | İşten sonra yürüyüşe çıkarım.
+о | hakkında | edat | | Мы говори́м о рабо́те. | İş hakkında konuşuyoruz. | ardından isim -е alır
+про | hakkında (konuşma dili) | edat | | Фильм про любо́вь. | Aşk hakkında bir film.
+к | -e, -a (birine doğru) | edat | | Я иду́ к врачу́. | Doktora gidiyorum.
+от | -den | edat | | Письмо́ от ма́мы. | Annemden mektup.
+по | -de (telefonda); boyunca | edat | | Мы говори́м по телефо́ну. | Telefonda konuşuyoruz.
+че́рез | sonra (zaman); içinden | edat | | Че́рез час. | Bir saat sonra.
+раз | kez | isim | e | Я был там оди́н раз. | Orada bir kez bulundum.
+ну́жно | gerek | zarf | | Мне ну́жно рабо́тать. | Çalışmam gerek.
+сюда́ | buraya | zarf | | Иди́ сюда́! | Buraya gel!
+туда́ | oraya | zarf | | Мы е́дем туда́ за́втра. | Yarın oraya gidiyoruz.
+до́ма | evde | zarf | | Ма́ма сейча́с до́ма. | Annem şimdi evde.
+домо́й | eve | zarf | | Я иду́ домо́й. | Eve gidiyorum.
+сле́ва | solda | zarf | | Апте́ка сле́ва. | Eczane solda.
+спра́ва | sağda | zarf | | Банк спра́ва. | Banka sağda.
+пря́мо | dümdüz | zarf | | Иди́те пря́мо. | Dümdüz gidin.
+далеко́ | uzak | zarf | | Вокза́л далеко́? | Gar uzak mı?
+бли́зко | yakın | zarf | | Метро́ бли́зко. | Metro yakın.
+ря́дом | yanında, yakında | zarf | | Парк ря́дом с до́мом. | Park evin yanında.
+о́коло | yanında, yakınında | edat | | Я живу́ о́коло па́рка. | Parkın yakınında oturuyorum.
+до | -e kadar | edat | | Я рабо́таю до пяти́. | Beşe kadar çalışıyorum.
+за | için; arkasında | edat | | Спаси́бо за чай. | Çay için teşekkürler.
+под | altında | edat | | Ко́шка под столо́м. | Kedi masanın altında.
+над | üstünde (yukarısında) | edat | | Ла́мпа над столо́м. | Lamba masanın üstünde.
+ме́жду | arasında | edat | | Апте́ка ме́жду ба́нком и по́чтой. | Eczane bankayla postanenin arasında.
+пе́ред | önünde; -den önce | edat | | Пе́ред до́мом маши́на. | Evin önünde bir araba var.
+так | böyle, öyle | zarf | | Не говори́ так! | Öyle konuşma!
+то́чно | kesinlikle | zarf | | Ты то́чно придёшь? | Kesin geliyor musun?
+совсе́м | tamamen; hiç | zarf | | Я совсе́м не уста́л. | Hiç yorulmadım.
+ти́хо | sessizce, sessiz | zarf | | Здесь о́чень ти́хо. | Burası çok sessiz.
+гро́мко | yüksek sesle | zarf | | Говори́те гро́мко, пожа́луйста. | Lütfen yüksek sesle konuşun.
+нельзя́ | olmaz, yasak | zarf | | Здесь нельзя́ кури́ть. | Burada sigara içilmez.

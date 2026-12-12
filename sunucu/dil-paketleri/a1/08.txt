@@ -1,0 +1,41 @@
+# Ev ve eşyalar
+дом | ev | isim | e | Мой дом большо́й. | Evim büyük.
+соба́ка | köpek | isim | d | Моя́ соба́ка лю́бит гуля́ть. | Köpeğim yürüyüşe çıkmayı sever.
+ко́шка | kedi | isim | d | Ко́шка спит. | Kedi uyuyor.
+телефо́н | telefon | isim | e | Где мой телефо́н? | Telefonum nerede?
+кварти́ра | daire, ev | isim | d | У нас ма́ленькая кварти́ра. | Küçük bir dairemiz var.
+ко́мната | oda | isim | d | Э́то моя́ ко́мната. | Bu benim odam.
+ку́хня | mutfak | isim | d | Ма́ма на ку́хне. | Annem mutfakta.
+окно́ | pencere | isim | n | Окно́ откры́то. | Pencere açık.
+дверь | kapı | isim | d | Дверь закры́та. | Kapı kapalı. | -ь ile biten dişil
+стол | masa | isim | e | Ключи́ на столе́. | Anahtarlar masada.
+посу́да | bulaşık, tabak çanak | isim | d | Посу́да чи́стая. | Bulaşıklar temiz.
+ключ | anahtar | isim | e | Где мой ключ? | Anahtarım nerede? | çoğulu: ключи́
+стул | sandalye | isim | e | Сади́тесь на стул. | Sandalyeye oturun.
+крова́ть | yatak | isim | d | Крова́ть в спа́льне. | Yatak yatak odasında.
+дива́н | kanepe | isim | e | Кот спит на дива́не. | Kedi kanepede uyuyor.
+шкаф | dolap | isim | e | Оде́жда в шкафу́. | Giysiler dolapta.
+спа́льня | yatak odası | isim | d | Спа́льня ма́ленькая, но ую́тная. | Yatak odası küçük ama rahat.
+ва́нная | banyo | isim | d | Ва́нная спра́ва. | Banyo sağda.
+туале́т | tuvalet | isim | e | Где туале́т? | Tuvalet nerede?
+холоди́льник | buzdolabı | isim | e | Молоко́ в холоди́льнике. | Süt buzdolabında.
+плита́ | ocak | isim | d | Суп на плите́. | Çorba ocakta.
+ла́мпа | lamba | isim | d | Включи́ ла́мпу. | Lambayı yak.
+телеви́зор | televizyon | isim | e | Па́па смо́трит телеви́зор. | Babam televizyon izliyor.
+компью́тер | bilgisayar | isim | e | Компью́тер на столе́. | Bilgisayar masada.
+ча́шка | fincan | isim | d | Да́йте, пожа́луйста, ча́шку ча́я. | Bir fincan çay verin lütfen.
+стака́н | bardak | isim | e | Стака́н воды́, пожа́луйста. | Bir bardak su lütfen.
+таре́лка | tabak | isim | d | Таре́лка на столе́. | Tabak masada.
+ло́жка | kaşık | isim | d | Дай мне ло́жку. | Bana bir kaşık ver.
+нож | bıçak | isim | e | Где нож? | Bıçak nerede?
+ви́лка | çatal | isim | d | Ви́лка сле́ва от таре́лки. | Çatal tabağın solunda.
+оде́жда | giysi | isim | d | Я покупа́ю но́вую оде́жду. | Yeni giysiler alıyorum.
+ку́ртка | mont, ceket | isim | d | Где моя́ ку́ртка? | Montum nerede?
+ве́щи | eşyalar | isim | | Где мои́ ве́щи? | Eşyalarım nerede? | çoğul; tekili вещь
+су́мка | çanta | isim | d | Су́мка на сту́ле. | Çanta sandalyenin üstünde.
+часы́ | saat (kol, duvar) | isim | | Мои́ часы́ стоя́т. | Saatim durmuş. | çoğul
+очки́ | gözlük | isim | | Где мои́ очки́? | Gözlüğüm nerede? | çoğul
+кот | kedi (erkek) | isim | e | Наш кот лю́бит ры́бу. | Kedimiz balığı sever.
+эта́ж | kat | isim | e | Я живу́ на пя́том этаже́. | Beşinci katta oturuyorum.
+лифт | asansör | isim | e | Лифт не рабо́тает. | Asansör çalışmıyor.
+сад | bahçe | isim | e | В саду́ мно́го цвето́в. | Bahçede çok çiçek var.

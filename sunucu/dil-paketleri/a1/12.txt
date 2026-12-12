@@ -1,0 +1,28 @@
+# Hava ve doğa
+пого́да | hava (durumu) | isim | d | Кака́я сего́дня пого́да? | Bugün hava nasıl?
+тепло́ | ılık, sıcak (hava) | zarf | | Сего́дня тепло́. | Bugün hava ılık.
+хо́лодно | soğuk (hava) | zarf | | Зимо́й хо́лодно. | Kışın hava soğuk.
+дождь | yağmur | isim | e | Идёт дождь. | Yağmur yağıyor.
+зима́ | kış | isim | d | Зима́ в Москве́ дли́нная. | Moskova'da kış uzun.
+ле́то | yaz | isim | n | Ле́то — моё люби́мое вре́мя. | Yaz en sevdiğim mevsim.
+о́сень | sonbahar | isim | d | Сейча́с о́сень. | Şimdi sonbahar. | -ь ile biten dişil
+весна́ | ilkbahar | isim | d | Весна́ пришла́! | Bahar geldi!
+снег | kar | isim | e | Идёт снег. | Kar yağıyor.
+со́лнце | güneş | isim | n | Сего́дня све́тит со́лнце. | Bugün güneş parlıyor. | okunuşu: "sóntse"
+ве́тер | rüzgâr | isim | e | Сего́дня си́льный ве́тер. | Bugün kuvvetli rüzgâr var.
+не́бо | gökyüzü | isim | n | Не́бо голубо́е. | Gökyüzü mavi.
+жа́рко | sıcak (hava) | zarf | | Ле́том жа́рко. | Yazın hava sıcak.
+прохла́дно | serin | zarf | | Ве́чером прохла́дно. | Akşam serin.
+гра́дус | derece | isim | e | Сего́дня де́сять гра́дусов. | Bugün on derece.
+мо́ре | deniz | isim | n | Мы отдыха́ем на мо́ре. | Denizde tatil yapıyoruz.
+лес | orman | isim | e | Мы гуля́ем в лесу́. | Ormanda yürüyüş yapıyoruz.
+река́ | nehir | isim | d | Река́ широ́кая. | Nehir geniş.
+гора́ | dağ | isim | d | Гора́ о́чень высо́кая. | Dağ çok yüksek.
+о́зеро | göl | isim | n | О́зеро ти́хое. | Göl sakin.
+де́рево | ağaç | isim | n | Во дворе́ большо́е де́рево. | Avluda büyük bir ağaç var.
+цвето́к | çiçek | isim | e | Э́тот цвето́к для тебя́. | Bu çiçek senin için. | çoğul: цветы́
+приро́да | doğa | isim | d | Я люблю́ приро́ду. | Doğayı severim.
+пти́ца | kuş | isim | d | Пти́ца поёт. | Kuş ötüyor.
+живо́тное | hayvan | isim | n | Како́е твоё люби́мое живо́тное? | En sevdiğin hayvan ne?
+пляж | plaj | isim | e | Де́ти игра́ют на пля́же. | Çocuklar plajda oynuyor.
+о́блако | bulut | isim | n | На не́бе облака́. | Gökyüzünde bulutlar var.

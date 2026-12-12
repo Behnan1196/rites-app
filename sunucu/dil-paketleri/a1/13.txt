@@ -1,0 +1,25 @@
+# Vücut ve sağlık
+апте́ка | eczane | isim | d | Где апте́ка? | Eczane nerede?
+врач | doktor | isim | e | Мне ну́жен врач. | Bir doktora ihtiyacım var.
+голова́ | baş, kafa | isim | d | У меня́ боли́т голова́. | Başım ağrıyor.
+рука́ | el, kol | isim | d | Дай ру́ку. | Elini ver.
+нога́ | bacak, ayak | isim | d | У меня́ боли́т нога́. | Bacağım ağrıyor.
+глаз | göz | isim | e | У неё краси́вые глаза́. | Onun güzel gözleri var. | çoğul: глаза́
+у́хо | kulak | isim | n | У меня́ боли́т у́хо. | Kulağım ağrıyor. | çoğul: у́ши
+нос | burun | isim | e | У ребёнка ма́ленький нос. | Çocuğun burnu küçük.
+рот | ağız | isim | e | Откро́йте рот, пожа́луйста. | Lütfen ağzınızı açın.
+зуб | diş | isim | e | У меня́ боли́т зуб. | Dişim ağrıyor.
+лицо́ | yüz | isim | n | Умо́й лицо́! | Yüzünü yıka!
+спина́ | sırt | isim | d | У па́пы боли́т спина́. | Babamın sırtı ağrıyor.
+се́рдце | kalp | isim | n | У де́душки больно́е се́рдце. | Dedemin kalbi hasta. | okunuşu: "sértse"
+живо́т | karın | isim | e | У меня́ боли́т живо́т. | Karnım ağrıyor.
+во́лосы | saç | isim | | У неё дли́нные во́лосы. | Onun uzun saçları var. | çoğul
+боле́ть | ağrımak; hasta olmak | fiil | | У меня́ боли́т голова́. | Başım ağrıyor. | боли́т: ağrıyor
+больно́й | hasta | sıfat | | Больно́й ребёнок спит. | Hasta çocuk uyuyor.
+здоро́вый | sağlıklı | sıfat | | Он здоро́вый и си́льный. | O sağlıklı ve güçlü.
+лека́рство | ilaç | isim | n | Прими́те лека́рство по́сле еды́. | İlacı yemekten sonra alın.
+больни́ца | hastane | isim | d | Ба́бушка в больни́це. | Büyükannem hastanede.
+температу́ра | ateş; sıcaklık | isim | d | У меня́ температу́ра. | Ateşim var.
+просту́да | soğuk algınlığı | isim | d | У меня́ просту́да. | Soğuk algınlığım var.
+здоро́вье | sağlık | isim | n | Как ва́ше здоро́вье? | Sağlığınız nasıl?
+дыша́ть | nefes almak | fiil | | Дыши́те глубоко́. | Derin nefes alın.

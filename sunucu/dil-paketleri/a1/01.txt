@@ -1,0 +1,41 @@
+# Selamlaşma ve kalıplar
+да | evet | ifade | | Да, коне́чно. | Evet, tabii.
+нет | hayır; yok | ifade | | Нет, спаси́бо. | Hayır, teşekkürler.
+спаси́бо | teşekkürler | ifade | | Большо́е спаси́бо! | Çok teşekkürler!
+пожа́луйста | lütfen; rica ederim | ifade | | Ко́фе, пожа́луйста. | Kahve, lütfen.
+здра́вствуйте | merhaba (resmî) | ifade | | Здра́вствуйте! Меня́ зову́т Бехна́н. | Merhaba! Benim adım Behnan.
+приве́т | selam, merhaba (samimi) | ifade | | Приве́т! Как дела́? | Selam! Nasılsın?
+пока́ | hoşça kal (samimi) | ifade | | Пока́, до за́втра! | Hoşça kal, yarın görüşürüz!
+до свида́ния | hoşça kalın | ifade | | До свида́ния, всего́ хоро́шего! | Hoşça kalın, iyi günler! | всего́ okunuşu: "fsivó"
+извини́те | affedersiniz | ifade | | Извини́те, где метро́? | Affedersiniz, metro nerede? | samimi: извини́
+коне́чно | tabii | zarf | | Коне́чно, могу́. | Tabii, yapabilirim. | okunuşu: "kanyéşna"
+ла́дно | peki, tamam | ifade | | Ла́дно, пойдём. | Peki, gidelim.
+норма́льно | iyi, idare eder | zarf | | — Как дела́? — Норма́льно. | — Nasılsın? — İyiyim.
+пойдём | hadi gidelim | ifade | | Пойдём гуля́ть! | Hadi yürüyüşe çıkalım! | пойти́ fiilinden
+дава́й | hadi (…yapalım) | ifade | | Дава́й попьём ча́ю. | Hadi çay içelim.
+ещё раз | bir kez daha | ifade | | Повтори́те ещё раз, пожа́луйста. | Bir kez daha söyler misiniz, lütfen.
+всё равно́ | farketmez | ifade | | Мне всё равно́. | Bana farketmez.
+меня́ зову́т | benim adım | ifade | | Меня́ зову́т Бехна́н. | Benim adım Behnan.
+о́чень прия́тно | memnun oldum | ifade | | — Меня́ зову́т А́нна. — О́чень прия́тно! | — Benim adım Anna. — Memnun oldum!
+не́ за что | bir şey değil | ifade | | — Спаси́бо! — Не́ за что! | — Teşekkürler! — Bir şey değil!
+с удово́льствием | memnuniyetle | ifade | | — Пойдём? — С удово́льствием! | — Gidelim mi? — Memnuniyetle!
+до встре́чи | görüşmek üzere | ifade | | До встре́чи за́втра! | Yarın görüşmek üzere!
+до́брое у́тро | günaydın | ifade | | До́брое у́тро, ма́ма! | Günaydın anne!
+до́брый день | iyi günler, merhaba | ifade | | До́брый день! Как дела́? | İyi günler! Nasılsınız?
+до́брый ве́чер | iyi akşamlar | ifade | | До́брый ве́чер, друзья́! | İyi akşamlar arkadaşlar!
+споко́йной но́чи | iyi geceler | ifade | | Споко́йной но́чи, сын. | İyi geceler oğlum.
+как дела́ | nasılsın, ne var ne yok | ifade | | Приве́т! Как дела́? | Selam! Nasılsın?
+извини́ | özür dilerim (samimi) | ifade | | Извини́, я опозда́л. | Özür dilerim, geç kaldım.
+прости́те | affedersiniz, pardon | ifade | | Прости́те, где метро́? | Pardon, metro nerede?
+большо́е спаси́бо | çok teşekkürler | ifade | | Большо́е спаси́бо за по́мощь! | Yardımın için çok teşekkürler!
+добро́ пожа́ловать | hoş geldiniz | ifade | | Добро́ пожа́ловать в Москву́! | Moskova'ya hoş geldiniz!
+с днём рожде́ния | doğum günün kutlu olsun | ifade | | С днём рожде́ния, па́па! | Doğum günün kutlu olsun baba!
+с Но́вым го́дом | mutlu yıllar | ifade | | С Но́вым го́дом, друзья́! | Mutlu yıllar arkadaşlar!
+поздравля́ю | tebrik ederim | ifade | | Поздравля́ю тебя́! | Seni tebrik ederim!
+уда́чи | iyi şanslar | ifade | | Уда́чи на экза́мене! | Sınavda iyi şanslar!
+прия́тного аппети́та | afiyet olsun | ifade | | Прия́тного аппети́та, де́ти! | Afiyet olsun çocuklar!
+всего́ хоро́шего | her şey gönlünce olsun (vedalaşma) | ifade | | Спаси́бо, всего́ хоро́шего! | Teşekkürler, her şey gönlünüzce olsun!
+ничего́ стра́шного | önemli değil | ifade | | — Извини́те! — Ничего́ стра́шного. | — Affedersiniz! — Önemli değil.
+я не понима́ю | anlamıyorum | ifade | | Извини́те, я не понима́ю. | Affedersiniz, anlamıyorum.
+повтори́те, пожа́луйста | tekrar eder misiniz | ifade | | Повтори́те, пожа́луйста, ме́дленно. | Lütfen yavaşça tekrar eder misiniz?
+отли́чно | harika, çok iyi | zarf | | — Как дела́? — Отли́чно! | — Nasılsın? — Harika!

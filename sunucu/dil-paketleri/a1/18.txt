@@ -1,0 +1,26 @@
+# Günlük işler
+спать | uyumak | fiil | | Я сплю во́семь часо́в. | Sekiz saat uyuyorum.
+уста́ть | yorulmak | fiil | | Я о́чень уста́л. | Çok yoruldum. | geçmiş: уста́л (e), уста́ла (d)
+просыпа́ться | uyanmak | fiil | | Я просыпа́юсь в семь. | Yedide uyanırım. | tamamlanmış: просну́ться
+встава́ть | kalkmak | fiil | | Когда́ ты встаёшь? | Ne zaman kalkarsın? | я встаю́, ты встаёшь
+умыва́ться | yüzünü yıkamak | fiil | | Я умыва́юсь холо́дной водо́й. | Yüzümü soğuk suyla yıkarım.
+одева́ться | giyinmek | fiil | | Я бы́стро одева́юсь. | Çabucak giyinirim.
+за́втракать | kahvaltı yapmak | fiil | | Мы за́втракаем в во́семь. | Sekizde kahvaltı yaparız.
+обе́дать | öğle yemeği yemek | fiil | | Где ты обе́даешь? | Öğle yemeğini nerede yersin?
+у́жинать | akşam yemeği yemek | fiil | | Мы у́жинаем до́ма. | Akşam yemeğini evde yeriz.
+гото́вить | yemek yapmak, hazırlamak | fiil | | Я гото́влю суп. | Çorba yapıyorum. | я гото́влю, ты гото́вишь
+мыть | yıkamak | fiil | | Я мо́ю посу́ду. | Bulaşık yıkıyorum. | я мо́ю, ты мо́ешь
+убира́ть | toplamak, temizlemek | fiil | | Ве́чером я убира́ю ко́мнату. | Akşam odayı toplarım.
+чи́стить | temizlemek; (diş) fırçalamak | fiil | | Я чи́щу зу́бы. | Dişlerimi fırçalıyorum.
+принима́ть душ | duş almak | ifade | | Я принима́ю душ у́тром. | Sabah duş alırım.
+ложи́ться спать | yatmak (uyumak için) | ifade | | Я ложу́сь спать в оди́ннадцать. | On birde yatarım.
+стира́ть | (çamaşır) yıkamak | fiil | | Ма́ма стира́ет оде́жду. | Annem giysileri yıkıyor.
+гла́дить | ütülemek | fiil | | Я гла́жу руба́шку. | Gömlek ütülüyorum.
+включа́ть | açmak (cihaz, ışık) | fiil | | Я включа́ю телеви́зор. | Televizyonu açıyorum.
+выключа́ть | kapatmak (cihaz, ışık) | fiil | | Выключа́й свет, когда́ ухо́дишь. | Çıkarken ışığı kapat.
+надева́ть | giymek | fiil | | Я надева́ю ку́ртку. | Montumu giyiyorum.
+снима́ть | çıkarmak | fiil | | Снима́йте о́бувь, пожа́луйста. | Ayakkabılarınızı çıkarın lütfen.
+кури́ть | sigara içmek | fiil | | Я не курю́. | Sigara içmem.
+корми́ть | beslemek, yemek vermek | fiil | | Я кормлю́ соба́ку. | Köpeği besliyorum.
+о́тдых | dinlenme, tatil | isim | e | Нам ну́жен о́тдых. | Dinlenmeye ihtiyacımız var.
+спеши́ть | acele etmek | fiil | | Не спеши́! | Acele etme!

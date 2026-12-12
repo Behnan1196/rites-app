@@ -13,13 +13,12 @@ import { Yazi } from '@/bilesen/Yazi';
 import { ProgramSatiri } from '@/bilesen/yasam/parcalar';
 import { useProgramFormu } from '@/bilesen/yasam/ProgramFormu';
 import { useProgramlar } from '@/bilesen/yasam/useProgramlar';
-import { bugunkuKartlar, bugunMetni, izGorunumu, VARSAYILAN_GUNLUK_YENI } from '@/mantik/dil';
+import { SEVIYE_ADI, seviyeOzeti, siradakiUnite } from '@/mantik/dilKurs';
 import { kutuphaneSayiMetni } from '@/mantik/kutuphane';
 import { yildizMetni } from '@/mantik/program';
-import { kelimeler } from '@/veri/dil';
-import { useAyar, useSorgu } from '@/veri/kancalar';
+import { uniteler } from '@/veri/dilKurs';
+import { useSorgu } from '@/veri/kancalar';
 import { kutuphaneSayisi } from '@/veri/kutuphane';
-import { useBugun } from '@/veri/useBugun';
 
 /** Uygulanmayan programlardan Yaşam Tarzım'da gösterilen en çok sayı; fazlası Kütüphanem'de. */
 const OBURLERI_EN_COK = 3;
@@ -27,20 +26,16 @@ const OBURLERI_EN_COK = 3;
 export default function Programlar() {
   const { yukleniyor, ozetler } = useProgramlar();
   const kayitSayisi = useSorgu(['kutuphane', 'plan'], (o) => kutuphaneSayisi(o), []);
-  const bugunGun = useBugun();
-  const rusca = useSorgu(['dil'], (o) => kelimeler(o, 'ru'), []).veri ?? [];
-  const gunlukYeni = useAyar('dil_gunluk_yeni').veri ?? VARSAYILAN_GUNLUK_YENI;
-  const ruscaIz = useAyar('dil_yazma').veri === true ? 'yazim' : 'anlam';
+  // P-147: Rusça kurs gibi; sıradaki ünite.
+  const ruscaUniteleri = useSorgu(['dil'], (o) => uniteler(o, 'ru'), []).veri ?? [];
+  const siradaki = siradakiUnite(ruscaUniteleri);
+  const ruscaOzet = seviyeOzeti(ruscaUniteleri);
   const ruscaMetni =
-    rusca.length === 0
-      ? 'Kelime kartlarıyla kendi kendine dil çalışması'
-      : `Bugün: ${bugunMetni(
-          bugunkuKartlar(
-            rusca.map((k) => izGorunumu(k, ruscaIz)),
-            bugunGun,
-            gunlukYeni,
-          ),
-        )} · ${rusca.length} kelime`;
+    ruscaUniteleri.length === 0
+      ? 'Kurs gibi: üniteler, sözlük, dinleme'
+      : siradaki
+        ? `${SEVIYE_ADI[siradaki.seviye] ?? siradaki.seviye} · Sıradaki: ${siradaki.sira}. ${siradaki.baslik}`
+        : `${ruscaOzet.tamam} / ${ruscaOzet.toplam} ünite tamamlandı`;
   const programFormu = useProgramFormu((id) => router.push({ pathname: '/yasam/program/[id]', params: { id } }));
 
   const uygulananlar = ozetler.filter((o) => o.durum === 'uygulaniyor');

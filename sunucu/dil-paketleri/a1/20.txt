@@ -1,0 +1,40 @@
+# Konuşma, düşünce, duygu
+знать | bilmek | fiil | | Я не зна́ю. | Bilmiyorum.
+говори́ть | konuşmak, söylemek | fiil | | Вы говори́те по-ру́сски? | Rusça konuşuyor musunuz? | tamamlanmış: сказа́ть
+люби́ть | sevmek | fiil | | Я люблю́ тебя́. | Seni seviyorum.
+ду́мать | düşünmek | fiil | | Я ду́маю, что да. | Sanırım evet.
+понима́ть | anlamak | fiil | | Я не понима́ю. | Anlamıyorum. | tamamlanmış: поня́ть
+сказа́ть | söylemek (bir kez) | fiil | | Скажи́те, пожа́луйста… | Söyler misiniz, lütfen… | говори́ть'nin tamamlanmışı
+нра́виться | hoşa gitmek | fiil | | Мне нра́вится Москва́. | Moskova'yı beğeniyorum. | beğenen kişi: мне, тебе́
+пра́вда | gerçek; doğru | isim | d | Э́то пра́вда? | Bu doğru mu?
+звони́ть | telefon etmek | fiil | | Я звоню́ ма́ме. | Anneme telefon ediyorum. | tamamlanmış: позвони́ть
+по́мнить | hatırlamak | fiil | | Я по́мню э́то. | Bunu hatırlıyorum.
+забы́ть | unutmak | fiil | | Я забы́л ключи́. | Anahtarları unuttum. | süren: забыва́ть; kadın: забы́ла
+спра́шивать | sormak | fiil | | Он спра́шивает, где метро́. | Metro nerede diye soruyor. | tamamlanmış: спроси́ть
+отвеча́ть | cevap vermek | fiil | | Она́ не отвеча́ет. | Cevap vermiyor. | tamamlanmış: отве́тить
+поня́ть | anlamak (bir kez) | fiil | | Я не по́нял. | Anlamadım. | süren: понима́ть; kadın: поняла́
+спроси́ть | sormak (bir kez) | fiil | | Мо́жно спроси́ть? | Bir şey sorabilir miyim? | süren: спра́шивать
+рассказа́ть | anlatmak | fiil | | Расскажи́ о себе́! | Kendinden bahset! | süren: расска́зывать
+объясни́ть | açıklamak | fiil | | Объясни́, пожа́луйста. | Açıklar mısın, lütfen. | süren: объясня́ть
+ве́рить | inanmak | fiil | | Я тебе́ ве́рю. | Sana inanıyorum.
+реши́ть | karar vermek; çözmek | fiil | | Я реши́л учи́ть ру́сский. | Rusça öğrenmeye karar verdim. | süren: реша́ть
+чу́вствовать | hissetmek | fiil | | Как ты себя́ чу́вствуешь? | Kendini nasıl hissediyorsun? | ilk в okunmaz: "çústvovat"
+слы́шать | duymak | fiil | | Я тебя́ не слы́шу. | Seni duymuyorum.
+боя́ться | korkmak | fiil | | Я бою́сь соба́к. | Köpeklerden korkarım.
+ра́доваться | sevinmek | fiil | | Я ра́дуюсь весне́. | Bahara seviniyorum.
+улыба́ться | gülümsemek | fiil | | Она́ всегда́ улыба́ется. | O hep gülümser.
+смея́ться | gülmek | fiil | | Почему́ ты смеёшься? | Neden gülüyorsun?
+пла́кать | ağlamak | fiil | | Ребёнок пла́чет. | Çocuk ağlıyor.
+сове́товать | tavsiye etmek | fiil | | Что вы сове́туете? | Ne tavsiye edersiniz?
+проси́ть | rica etmek, istemek | fiil | | Я прошу́ вас помо́чь. | Yardım etmenizi rica ediyorum.
+благодари́ть | teşekkür etmek | fiil | | Благодарю́ вас! | Size teşekkür ederim!
+знако́миться | tanışmak | fiil | | Дава́йте знако́миться! | Hadi tanışalım!
+мечта́ть | hayal etmek | fiil | | Я мечта́ю о путеше́ствии. | Bir seyahat hayal ediyorum.
+наде́яться | ummak | fiil | | Наде́юсь, всё бу́дет хорошо́. | Umarım her şey iyi olur.
+волнова́ться | endişelenmek | fiil | | Не волну́йся! | Endişelenme!
+сча́стье | mutluluk | isim | n | Жела́ю тебе́ сча́стья! | Sana mutluluklar dilerim! | okunuşu: "şşástye"
+жела́ть | dilemek | fiil | | Жела́ю уда́чи! | İyi şanslar dilerim!
+переводи́ть | çevirmek (tercüme) | fiil | | Как э́то переводи́ть? | Bunu nasıl çevirmeli?
+по́мощь | yardım | isim | d | Спаси́бо за по́мощь! | Yardımın için teşekkürler!
+мне́ние | fikir, görüş | isim | n | Како́е ва́ше мне́ние? | Fikriniz ne?
+письмо́ | mektup | isim | n | Я пишу́ письмо́ дру́гу. | Arkadaşıma mektup yazıyorum.

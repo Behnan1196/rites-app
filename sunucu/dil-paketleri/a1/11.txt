@@ -1,0 +1,41 @@
+# Şehir ve yolculuk
+го́род | şehir | isim | e | Москва́ — большо́й го́род. | Moskova büyük bir şehir.
+у́лица | sokak, cadde | isim | d | Я живу́ на э́той у́лице. | Bu sokakta oturuyorum.
+маши́на | araba | isim | d | У нас но́вая маши́на. | Yeni bir arabamız var.
+парк | park | isim | e | Мы идём в парк. | Parka gidiyoruz.
+страна́ | ülke | isim | d | Кака́я краси́вая страна́! | Ne güzel bir ülke!
+ме́сто | yer | isim | n | Э́то моё ме́сто. | Burası benim yerim.
+по́езд | tren | isim | e | По́езд идёт в Москву́. | Tren Moskova'ya gidiyor.
+авто́бус | otobüs | isim | e | Где авто́бус? | Otobüs nerede?
+биле́т | bilet | isim | e | У тебя́ есть биле́т? | Biletin var mı?
+метро́ | metro | isim | n | Я е́ду на метро́. | Metroyla gidiyorum. | değişmez
+вокза́л | gar | isim | e | Как пройти́ к вокза́лу? | Gara nasıl gidilir?
+аэропо́рт | havalimanı | isim | e | Мы е́дем в аэропо́рт. | Havalimanına gidiyoruz.
+самолёт | uçak | isim | e | Самолёт уже́ в аэропорту́. | Uçak artık havalimanında.
+такси́ | taksi | isim | n | Возьмём такси́. | Taksi tutalım. | değişmez
+трамва́й | tramvay | isim | e | Трамва́й идёт в центр. | Tramvay merkeze gidiyor.
+остано́вка | durak | isim | d | Где остано́вка авто́буса? | Otobüs durağı nerede?
+доро́га | yol | isim | d | Доро́га домо́й до́лгая. | Eve dönüş yolu uzun.
+центр | merkez | isim | e | Музе́й в це́нтре. | Müze merkezde.
+пло́щадь | meydan | isim | d | Кра́сная пло́щадь о́чень краси́вая. | Kızıl Meydan çok güzel.
+мост | köprü | isim | e | Мы идём по мосту́. | Köprüden geçiyoruz.
+музе́й | müze | isim | e | Музе́й закры́т в понеде́льник. | Müze pazartesi kapalı.
+теа́тр | tiyatro | isim | e | Ве́чером мы идём в теа́тр. | Akşam tiyatroya gidiyoruz.
+гости́ница | otel | isim | d | Гости́ница ря́дом с вокза́лом. | Otel garın yanında.
+по́чта | postane | isim | d | По́чта откры́та? | Postane açık mı?
+це́рковь | kilise | isim | d | Ста́рая це́рковь в це́нтре. | Eski kilise merkezde.
+мече́ть | cami | isim | d | В Каза́ни есть больша́я мече́ть. | Kazan'da büyük bir cami var.
+дере́вня | köy | isim | d | Ле́том мы живём в дере́вне. | Yazın köyde yaşıyoruz.
+па́спорт | pasaport | isim | e | Ваш па́спорт, пожа́луйста. | Pasaportunuz lütfen.
+ви́за | vize | isim | d | Вам нужна́ ви́за. | Size vize gerekiyor.
+чемода́н | bavul | isim | e | Чемода́н о́чень тяжёлый. | Bavul çok ağır.
+пое́здка | yolculuk | isim | d | Пое́здка была́ интере́сная. | Yolculuk ilginçti.
+путеше́ствовать | seyahat etmek | fiil | | Мы лю́бим путеше́ствовать. | Seyahat etmeyi severiz.
+путеше́ствие | seyahat | isim | n | Путеше́ствие по Росси́и. | Rusya seyahati.
+Росси́я | Rusya | isim | d | Я хочу́ пое́хать в Росси́ю. | Rusya'ya gitmek istiyorum.
+Москва́ | Moskova | isim | d | Москва́ — столи́ца Росси́и. | Moskova Rusya'nın başkenti.
+Ту́рция | Türkiye | isim | d | Я из Ту́рции. | Türkiye'denim.
+столи́ца | başkent | isim | d | Анкара́ — столи́ца Ту́рции. | Ankara Türkiye'nin başkenti.
+светофо́р | trafik ışığı | isim | e | Иди́те до светофо́ра. | Trafik ışığına kadar gidin.
+перехо́д | yaya geçidi | isim | e | Подзе́мный перехо́д там. | Alt geçit orada.
+а́дрес | adres | isim | e | Како́й у вас а́дрес? | Adresiniz ne?

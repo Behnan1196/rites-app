@@ -1,0 +1,60 @@
+# Zaman ve takvim
+вре́мя | zaman, vakit | isim | n | У меня́ нет вре́мени. | Vaktim yok. | -мя ile biten nötr isim
+день | gün | isim | e | Хоро́ший день! | Güzel bir gün!
+сейча́с | şimdi | zarf | | Я сейча́с до́ма. | Şimdi evdeyim.
+сего́дня | bugün | zarf | | Сего́дня хо́лодно. | Bugün hava soğuk. | okunuşu: "sivódnya"
+за́втра | yarın | zarf | | До за́втра! | Yarın görüşürüz!
+вчера́ | dün | zarf | | Вчера́ я был до́ма. | Dün evdeydim.
+всегда́ | her zaman | zarf | | Он всегда́ рад. | O her zaman memnun.
+у́тро | sabah | isim | n | До́брое у́тро! | Günaydın!
+ве́чер | akşam | isim | e | До́брый ве́чер! | İyi akşamlar!
+ночь | gece | isim | d | Споко́йной но́чи! | İyi geceler! | -ь ile biten dişil
+у́тром | sabahleyin | zarf | | У́тром я пью ко́фе. | Sabahları kahve içerim.
+днём | gündüz, öğleyin | zarf | | Днём я рабо́таю. | Gündüzleri çalışırım.
+ве́чером | akşamleyin | zarf | | Ве́чером мы смо́трим фильм. | Akşamları film izleriz.
+но́чью | geceleyin | zarf | | Но́чью я сплю. | Geceleri uyurum.
+час | saat (süre) | isim | e | Я гуля́ю час. | Bir saat yürürüm. | Кото́рый час? = Saat kaç?
+мину́та | dakika | isim | d | Подожди́ мину́ту! | Bir dakika bekle!
+неде́ля | hafta | isim | d | Я рабо́таю всю неде́лю. | Bütün hafta çalışıyorum.
+суббо́та | cumartesi | isim | d | В суббо́ту мы отдыха́ем. | Cumartesi dinleniriz.
+воскресе́нье | pazar (günü) | isim | n | В воскресе́нье я до́ма. | Pazar günü evdeyim.
+понеде́льник | pazartesi | isim | e | В понеде́льник я рабо́таю. | Pazartesi çalışırım.
+ра́но | erken | zarf | | Я встаю́ ра́но. | Erken kalkarım.
+по́здно | geç | zarf | | Уже́ по́здно. | Artık geç oldu. | okunuşu: "pózna"
+пото́м | sonra | zarf | | Снача́ла ко́фе, пото́м рабо́та. | Önce kahve, sonra iş.
+снача́ла | önce | zarf | | Снача́ла я умыва́юсь. | Önce yüzümü yıkarım.
+обы́чно | genelde | zarf | | Обы́чно я встаю́ в семь. | Genelde yedide kalkarım.
+иногда́ | bazen | zarf | | Иногда́ я гото́влю. | Bazen yemek yaparım.
+ча́сто | sık sık | zarf | | Я ча́сто гуля́ю. | Sık sık yürüyüşe çıkarım.
+никогда́ | hiçbir zaman | zarf | | Я никогда́ не был в Москве́. | Moskova'da hiç bulunmadım.
+год | yıl | isim | e | В э́том году́ я учу́ ру́сский. | Bu yıl Rusça öğreniyorum. | "yıl" sayılarda: лет
+ме́сяц | ay (takvim) | isim | e | Я был там ме́сяц. | Orada bir ay kaldım.
+вто́рник | salı | isim | e | Во вто́рник у меня́ уро́к. | Salı günü dersim var.
+среда́ | çarşamba | isim | d | В сре́ду я до́ма. | Çarşamba evdeyim.
+четве́рг | perşembe | isim | e | В четве́рг мы идём в кино́. | Perşembe sinemaya gidiyoruz.
+пя́тница | cuma | isim | d | В пя́тницу ве́чером я отдыха́ю. | Cuma akşamı dinlenirim.
+янва́рь | ocak (ay) | isim | e | В январе́ хо́лодно. | Ocakta hava soğuk.
+февра́ль | şubat | isim | e | Февра́ль — коро́ткий ме́сяц. | Şubat kısa bir ay.
+март | mart | isim | e | В ма́рте начина́ется весна́. | Martta bahar başlar.
+апре́ль | nisan | isim | e | В апре́ле ча́сто идёт дождь. | Nisanda sık sık yağmur yağar.
+май | mayıs | isim | e | В ма́е уже́ тепло́. | Mayısta hava artık ılık.
+ию́нь | haziran | isim | e | В ию́не начина́ется ле́то. | Haziranda yaz başlar.
+ию́ль | temmuz | isim | e | В ию́ле жа́рко. | Temmuzda hava sıcak.
+а́вгуст | ağustos | isim | e | В а́вгусте у меня́ о́тпуск. | Ağustosta iznim var.
+сентя́брь | eylül | isim | e | В сентябре́ де́ти иду́т в шко́лу. | Eylülde çocuklar okula gider.
+октя́брь | ekim | isim | e | В октябре́ па́дают ли́стья. | Ekimde yapraklar dökülür.
+ноя́брь | kasım | isim | e | В ноябре́ уже́ хо́лодно. | Kasımda hava artık soğuk.
+дека́брь | aralık | isim | e | В декабре́ идёт снег. | Aralıkta kar yağar.
+вы́ходные | hafta sonu | isim | | Что ты де́лаешь в вы́ходные? | Hafta sonu ne yapıyorsun? | çoğul
+пора́ | vakit (…zamanı) | ifade | | Пора́ спать! | Uyku vakti!
+неда́вно | yakın zamanda | zarf | | Я неда́вно был в Москве́. | Yakın zamanda Moskova'daydım.
+до́лго | uzun süre | zarf | | Я до́лго ждал. | Uzun süre bekledim.
+ско́ро | yakında | zarf | | Ско́ро Но́вый год. | Yakında yılbaşı.
+наконе́ц | sonunda | zarf | | Наконе́ц ты пришёл! | Sonunda geldin!
+полчаса́ | yarım saat | isim | e | Я жду уже́ полчаса́. | Yarım saattir bekliyorum.
+секу́нда | saniye | isim | d | Одну́ секу́нду! | Bir saniye!
+век | yüzyıl | isim | e | Два́дцать пе́рвый век. | Yirmi birinci yüzyıl.
+да́та | tarih (gün) | isim | d | Кака́я да́та на биле́те? | Bilette hangi tarih var?
+число́ | sayı; ayın günü | isim | n | Како́е сего́дня число́? | Bugün ayın kaçı?
+ра́ньше | eskiden; daha erken | zarf | | Ра́ньше я жил в Анкаре́. | Eskiden Ankara'da yaşardım.
+по́зже | daha sonra | zarf | | Позвони́ мне по́зже. | Beni daha sonra ara.

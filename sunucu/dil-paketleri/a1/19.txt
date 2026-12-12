@@ -1,0 +1,27 @@
+# Hareket fiilleri
+идти́ | gitmek (yürüyerek) | fiil | | Я иду́ домо́й. | Eve gidiyorum. | tamamlanmış: пойти́
+е́хать | gitmek (araçla) | fiil | | Мы е́дем домо́й. | Eve gidiyoruz (araçla). | yürüyerek: идти́
+ходи́ть | gidip gelmek (yürüyerek, düzenli) | fiil | | Я хожу́ в спортза́л. | Spor salonuna gidiyorum (düzenli). | tek seferlik gidiş: идти́
+приходи́ть | gelmek | fiil | | Приходи́ в го́сти! | Bize gel! (misafirliğe) | tamamlanmış: прийти́
+пойти́ | gitmek (yola çıkmak) | fiil | | Я пойду́ домо́й. | Ben eve gideyim. | süren: идти́
+прийти́ | gelmek (varmak) | fiil | | Он пришёл домо́й. | Eve geldi. | geçmiş: пришёл, пришла́
+уйти́ | gidip ayrılmak | fiil | | Она́ уже́ ушла́. | O çoktan gitti. | süren: уходи́ть
+е́здить | (araçla) gidip gelmek | fiil | | Я е́зжу на рабо́ту на метро́. | İşe metroyla gidiyorum. | tek seferlik: е́хать
+лете́ть | uçmak (bir yöne, şimdi) | fiil | | Я лечу́ в Москву́ за́втра. | Yarın Moskova'ya uçuyorum. | çifti: лета́ть
+лета́ть | uçmak (gidip gelmek, genel) | fiil | | Я ча́сто лета́ю в Росси́ю. | Sık sık Rusya'ya uçarım. | çifti: лете́ть
+бежа́ть | koşmak (bir yöne, şimdi) | fiil | | Куда́ ты бежи́шь? | Nereye koşuyorsun? | çifti: бе́гать
+бе́гать | koşmak (genel, düzenli) | fiil | | Я бе́гаю у́тром. | Sabahları koşarım. | çifti: бежа́ть
+плыть | yüzmek (bir yöne, şimdi) | fiil | | Мы плывём к бе́регу. | Kıyıya doğru yüzüyoruz. | çifti: пла́вать
+нести́ | taşımak (elde, bir yöne) | fiil | | Я несу́ су́мку. | Çanta taşıyorum. | çifti: носи́ть
+носи́ть | taşımak; giymek, takmak (genel) | fiil | | Он но́сит очки́. | O gözlük takıyor. | çifti: нести́
+везти́ | götürmek (araçla, bir yöne) | fiil | | Такси́ везёт нас в аэропо́рт. | Taksi bizi havalimanına götürüyor. | çifti: вози́ть
+вози́ть | götürüp getirmek (araçla, düzenli) | fiil | | Па́па во́зит дете́й в шко́лу. | Babam çocukları okula götürür. | çifti: везти́
+вести́ | götürmek (yürüyerek, birini) | fiil | | Ма́ма ведёт сы́на в парк. | Annem oğlunu parka götürüyor.
+пое́хать | gitmek (araçla, yola çıkmak) | fiil | | За́втра мы пое́дем на мо́ре. | Yarın denize gideceğiz.
+прие́хать | gelmek (araçla, varmak) | fiil | | Когда́ ты прие́дешь? | Ne zaman geleceksin?
+уе́хать | gidip ayrılmak (araçla) | fiil | | Он уе́хал в Москву́. | Moskova'ya gitti.
+выходи́ть | çıkmak | fiil | | Я выхожу́ из до́ма в во́семь. | Sekizde evden çıkarım.
+входи́ть | girmek | fiil | | Входи́те, пожа́луйста! | Buyurun, girin!
+ухо́дить | ayrılmak, gitmek | fiil | | Ты уже́ ухо́дишь? | Gidiyor musun artık?
+приезжа́ть | gelmek (araçla, düzenli) | fiil | | Сын приезжа́ет ка́ждое ле́то. | Oğlum her yaz gelir.
+возвраща́ться | geri dönmek | fiil | | Я возвраща́юсь домо́й в шесть. | Altıda eve dönerim.

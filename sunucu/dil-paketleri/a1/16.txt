@@ -1,0 +1,66 @@
+# Nitelikler ve renkler
+хоро́ший | iyi | sıfat | | Э́то хоро́ший фильм. | Bu iyi bir film. | хоро́шая (d), хоро́шее (n)
+большо́й | büyük | sıfat | | У нас большо́й дом. | Büyük bir evimiz var. | больша́я (d), большо́е (n)
+но́вый | yeni | sıfat | | Э́то но́вая маши́на. | Bu yeni bir araba. | но́вая (d), но́вое (n)
+рад | memnun, sevinçli | sıfat | | Я рад тебя́ ви́деть. | Seni gördüğüme sevindim. | kadın söylerse: ра́да
+за́нят | meşgul | sıfat | | Я сейча́с за́нят. | Şu an meşgulüm. | kadın söylerse: занята́
+люби́мый | en sevdiği | sıfat | | Мой люби́мый фильм. | En sevdiğim film.
+голо́дный | aç | sıfat | | Я голо́дный. | Açım. | kadın söylerse: голо́дная
+вку́сный | lezzetli | sıfat | | Суп вку́сный. | Çorba lezzetli.
+ма́ленький | küçük | sıfat | | Ма́ленький ребёнок. | Küçük çocuk.
+краси́вый | güzel | sıfat | | Кака́я краси́вая у́лица! | Ne güzel bir sokak!
+друго́й | başka | sıfat | | Э́то друго́й челове́к. | Bu başka bir insan.
+ста́рый | eski; yaşlı | sıfat | | Э́то ста́рый дом. | Bu eski bir ev.
+молодо́й | genç | sıfat | | Он ещё молодо́й. | O daha genç.
+плохо́й | kötü | sıfat | | Плохо́й день. | Kötü bir gün.
+интере́сный | ilginç | sıfat | | Интере́сный фильм! | İlginç bir film!
+ру́сский | Rus; Rusça | sıfat | | Ру́сский язы́к. | Rus dili. | Rusça konuşmak: по-ру́сски
+тру́дный | zor | sıfat | | Э́то тру́дный вопро́с. | Bu zor bir soru.
+лёгкий | kolay; hafif | sıfat | | Э́то лёгкий текст. | Bu kolay bir metin. | okunuşu: "lyóhkiy"
+после́дний | son | sıfat | | Э́то после́дний авто́бус. | Bu son otobüs.
+гото́в | hazır | sıfat | | Я гото́в! | Hazırım! | kadın söylerse: гото́ва
+прав | haklı | sıfat | | Ты прав. | Haklısın. | kadına: права́
+кра́сный | kırmızı | sıfat | | У меня́ кра́сная маши́на. | Kırmızı bir arabam var.
+си́ний | mavi (koyu) | sıfat | | Си́нее мо́ре. | Mavi deniz.
+голубо́й | açık mavi | sıfat | | Голубо́е не́бо. | Masmavi gökyüzü.
+зелёный | yeşil | sıfat | | Зелёный чай. | Yeşil çay.
+жёлтый | sarı | sıfat | | Жёлтый лимо́н. | Sarı limon.
+бе́лый | beyaz | sıfat | | Бе́лый снег. | Beyaz kar.
+чёрный | siyah | sıfat | | Чёрный ко́фе без са́хара. | Şekersiz sade kahve.
+се́рый | gri | sıfat | | Се́рое не́бо. | Gri gökyüzü.
+кори́чневый | kahverengi | sıfat | | Кори́чневая су́мка. | Kahverengi çanta.
+цвет | renk | isim | e | Како́й твой люби́мый цвет? | En sevdiğin renk ne?
+высо́кий | yüksek, uzun boylu | sıfat | | Он высо́кий. | O uzun boylu.
+ни́зкий | alçak, kısa | sıfat | | Ни́зкий стол. | Alçak masa.
+дли́нный | uzun | sıfat | | Дли́нная у́лица. | Uzun cadde.
+коро́ткий | kısa | sıfat | | Коро́ткий фильм. | Kısa film.
+широ́кий | geniş | sıfat | | Широ́кая доро́га. | Geniş yol.
+у́зкий | dar | sıfat | | У́зкая у́лица. | Dar sokak.
+тяжёлый | ağır | sıfat | | Тяжёлая су́мка. | Ağır çanta.
+тёплый | ılık, sıcak tutan | sıfat | | Тёплая оде́жда. | Sıcak tutan giysi.
+холо́дный | soğuk | sıfat | | Холо́дная вода́. | Soğuk su.
+ста́рший | büyük (yaşça) | sıfat | | Мой ста́рший брат. | Ağabeyim.
+мла́дший | küçük (yaşça) | sıfat | | Моя́ мла́дшая сестра́. | Küçük kız kardeşim.
+весёлый | neşeli | sıfat | | Весёлый ребёнок. | Neşeli çocuk.
+гру́стный | üzgün | sıfat | | Почему́ ты гру́стный? | Neden üzgünsün?
+до́брый | iyi kalpli | sıfat | | До́брый челове́к. | İyi kalpli insan.
+у́мный | akıllı | sıfat | | У́мная де́вочка. | Akıllı kız.
+си́льный | güçlü, kuvvetli | sıfat | | Он о́чень си́льный. | O çok güçlü.
+сла́бый | zayıf, güçsüz | sıfat | | Сла́бый чай. | Açık çay.
+бы́стрый | hızlı | sıfat | | Бы́стрый по́езд. | Hızlı tren.
+чи́стый | temiz | sıfat | | Чи́стая ко́мната. | Temiz oda.
+гря́зный | kirli | sıfat | | Гря́зная посу́да. | Kirli bulaşık.
+пусто́й | boş | sıfat | | Пусто́й стака́н. | Boş bardak.
+по́лный | dolu | sıfat | | По́лный авто́бус. | Dolu otobüs.
+свобо́дный | boş, serbest | sıfat | | Свобо́дное ме́сто. | Boş yer.
+откры́тый | açık | sıfat | | Откры́тое окно́. | Açık pencere.
+закры́тый | kapalı | sıfat | | Закры́тая дверь. | Kapalı kapı.
+ва́жный | önemli | sıfat | | Ва́жный вопро́с. | Önemli soru.
+изве́стный | ünlü | sıfat | | Изве́стный писа́тель. | Ünlü yazar.
+ую́тный | rahat, sıcacık | sıfat | | Ую́тная кварти́ра. | Sıcacık bir daire.
+прия́тный | hoş | sıfat | | Прия́тный ве́чер. | Hoş bir akşam.
+ти́хий | sessiz, sakin | sıfat | | Ти́хая у́лица. | Sakin sokak.
+счастли́вый | mutlu | sıfat | | Я счастли́вый челове́к. | Mutlu bir insanım.
+удо́бный | kullanışlı, rahat | sıfat | | Удо́бный стул. | Rahat sandalye.
+ну́жный | gerekli | sıfat | | Ну́жная кни́га. | Gerekli kitap.
+пра́вильный | doğru | sıfat | | Пра́вильный отве́т. | Doğru cevap.

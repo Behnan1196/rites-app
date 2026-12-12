@@ -111,6 +111,16 @@ Claude telefondaki veriyi göremez; kişisel veri telefonda kalır kuralı da s�
 - Rusça ekranı: Bugün · Dinle ve anla · Kelimelerim · Türe göre · Gramer · Ayarlar. Paket listesi, "Paket ekle", "Dağarcığımı paylaş" yok.
 - Yeni paketi Claude yalnız Supabase'e yazar; telefonda bir şey yapmak gerekmez.
 
+## 11. Kurs düzeni (P-147)
+
+Aralıklı tekrarın yerine kurs: **seviye → ünite → bilgi kartı + alıştırmalar**, ayrıca **Sözlük**.
+
+- **Rusça ekranı:** seviye başlığı (A1 · 3 / 14 ünite), üniteler (numara, başlık, kısa özet, ✓ ya da son sonuç), Sözlük satırı, Dinle ve anla satırı.
+- **Ünite:** bilgi kartı (kural, tablo, örnekler; cümleler dinlenir) → "Alıştırmalara başla". Alıştırmalar sırayla: boşluk doldur (yazarak; yalın hâl ipucu), doğru biçimi seç, cümle kur (karışık kelimeler), dinle ve anla. Bitişte "9/12 doğru", yanlışları yeniden çalış; ünite tamamlandı.
+- **Sözlük:** arama (Rusça ya da Türkçe), dizme (A–Я · Tür · Konu), süzgeç (Hepsi · Yıldızlılar · konu), yıldız, + Kelime ekle, kelimenin sayfası (dinle, anlam, tür, cinsiyet, örnek ve Türkçesi). "Dinle" düğmesi görünen kelimelerin örnek cümlelerini kart kart okutur.
+- **İçerik:** üniteler `dil_unite` (kural metni), alıştırmalar `dil_alistirma`; kelimeler eskisi gibi `dil_paket_kelime`, `konu` sütununda konu. Yeni ya da değişen içerik kendiliğinden iner (P-146).
+- **A2:** aynı düzen, ikinci seviye.
+
 ## Açık sorular
 
 - Yazmada yanlış cevap verilince "Aslında biliyordum" diye düzeltme olsun mu?

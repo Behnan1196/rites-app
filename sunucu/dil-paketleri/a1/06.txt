@@ -1,0 +1,41 @@
+# Sayılar
+оди́н | bir | sayı | | Оди́н ко́фе, пожа́луйста. | Bir kahve, lütfen. | одна́ (d), одно́ (n)
+два | iki | sayı | | Два биле́та. | İki bilet. | две (d)
+три | üç | sayı | | Три дня. | Üç gün.
+четы́ре | dört | sayı | | Четы́ре часа́. | Saat dört.
+пять | beş | sayı | | Пять мину́т. | Beş dakika.
+шесть | altı | sayı | | В шесть часо́в. | Saat altıda.
+семь | yedi | sayı | | Семь дней. | Yedi gün.
+во́семь | sekiz | sayı | | В во́семь утра́. | Sabah sekizde.
+де́вять | dokuz | sayı | | Де́вять лет. | Dokuz yıl.
+де́сять | on | sayı | | Де́сять рубле́й. | On ruble.
+сто | yüz | sayı | | Сто лет. | Yüz yıl.
+ты́сяча | bin | sayı | | Ты́сяча рубле́й. | Bin ruble.
+пе́рвый | birinci, ilk | sıfat | | Мой пе́рвый уро́к. | İlk dersim.
+оди́ннадцать | on bir | sayı | | Уро́к в оди́ннадцать. | Ders on birde.
+двена́дцать | on iki | sayı | | Обе́д в двена́дцать. | Öğle yemeği on ikide.
+трина́дцать | on üç | sayı | | Ему́ трина́дцать лет. | O on üç yaşında.
+четы́рнадцать | on dört | sayı | | В кла́ссе четы́рнадцать ученико́в. | Sınıfta on dört öğrenci var.
+пятна́дцать | on beş | sayı | | Жди́те пятна́дцать мину́т. | On beş dakika bekleyin.
+шестна́дцать | on altı | sayı | | Ей шестна́дцать лет. | O on altı yaşında.
+семна́дцать | on yedi | sayı | | Авто́бус но́мер семна́дцать. | On yedi numaralı otobüs.
+восемна́дцать | on sekiz | sayı | | Ему́ уже́ восемна́дцать. | O artık on sekiz yaşında.
+девятна́дцать | on dokuz | sayı | | Магази́н рабо́тает до девятна́дцати. | Mağaza on dokuza kadar açık.
+два́дцать | yirmi | sayı | | Два́дцать мину́т пешко́м. | Yürüyerek yirmi dakika.
+три́дцать | otuz | sayı | | В ме́сяце три́дцать дней. | Bir ayda otuz gün var.
+со́рок | kırk | sayı | | Со́рок рубле́й. | Kırk ruble.
+пятьдеся́т | elli | sayı | | Ему́ пятьдеся́т лет. | O elli yaşında.
+шестьдеся́т | altmış | sayı | | Час — э́то шестьдеся́т мину́т. | Bir saat altmış dakikadır.
+се́мьдесят | yetmiş | sayı | | Де́душке се́мьдесят лет. | Dedem yetmiş yaşında.
+во́семьдесят | seksen | sayı | | Ба́бушке во́семьдесят лет. | Büyükannem seksen yaşında.
+девяно́сто | doksan | sayı | | Девяно́сто рубле́й. | Doksan ruble.
+две́сти | iki yüz | sayı | | Две́сти рубле́й. | İki yüz ruble.
+пятьсо́т | beş yüz | sayı | | Пятьсо́т рубле́й. | Beş yüz ruble.
+миллио́н | milyon | sayı | | В го́роде миллио́н люде́й. | Şehirde bir milyon insan var.
+ноль | sıfır | sayı | | Ноль гра́дусов. | Sıfır derece.
+второ́й | ikinci | sıfat | | Э́то мой второ́й уро́к. | Bu benim ikinci dersim.
+тре́тий | üçüncü | sıfat | | Тре́тий эта́ж. | Üçüncü kat.
+четвёртый | dördüncü | sıfat | | Четвёртый день. | Dördüncü gün.
+пя́тый | beşinci | sıfat | | Пя́тый уро́к. | Beşinci ders.
+полови́на | yarım, yarı | isim | d | Полови́на я́блока. | Elmanın yarısı.
+но́мер | numara; otel odası | isim | e | Како́й у вас но́мер телефо́на? | Telefon numaranız ne?

@@ -2,6 +2,8 @@
 // ilerleme (hangi kelime ne durumda) oturum açıksa kişinin kendi satırlarına yazılır.
 
 import { ilerlemeSatirlari, sunucuKelimesi, type DilKodu, type Kelime, type Paket } from '@/mantik/dil';
+import type { Alistirma, AlistirmaTuru, SunucuUnitesi } from '@/mantik/dilKurs';
+import type { Gun } from '@/mantik/tarih';
 
 import { sunucu, sunucuGerekli } from './istemci';
 
@@ -54,6 +56,57 @@ export async function ilerlemeYaz(dil: DilKodu, kelimeler: readonly Kelime[]): P
   const { error } = await sunucuGerekli().rpc('dil_ilerleme_yaz', {
     p_dil: dil,
     p_satirlar: ilerlemeSatirlari(kelimeler),
+  });
+  if (error) throw new Error(error.message);
+}
+
+const TURLER: readonly AlistirmaTuru[] = ['bosluk', 'sec', 'dinle', 'kur'];
+
+/** P-147: etkin üniteler ve alıştırmaları (oturumsuz da okunur). */
+export async function dilUniteleri(dil: DilKodu): Promise<SunucuUnitesi[]> {
+  if (!sunucu) return [];
+  const { data, error } = await sunucu
+    .from('dil_unite')
+    .select(
+      'id, dil, seviye, sira, baslik, ozet, kural, guncelleme, dil_alistirma(sira, tur, cumle, cevap, secenekler, ipucu, anlam)',
+    )
+    .eq('dil', dil)
+    .order('sira');
+  if (error) throw new Error(error.message);
+  return (data ?? []).map((u) => {
+    const ham = (u.dil_alistirma as Record<string, unknown>[] | null) ?? [];
+    const alistirmalar: Alistirma[] = [...ham]
+      .sort((a, b) => Number(a.sira) - Number(b.sira))
+      .filter((a) => TURLER.includes(a.tur as AlistirmaTuru))
+      .map((a) => ({
+        tur: a.tur as AlistirmaTuru,
+        cumle: String(a.cumle ?? ''),
+        cevap: String(a.cevap ?? ''),
+        secenekler: Array.isArray(a.secenekler) ? (a.secenekler as unknown[]).map(String) : [],
+        ipucu: String(a.ipucu ?? ''),
+        anlam: String(a.anlam ?? ''),
+      }));
+    return {
+      id: u.id as string,
+      dil: u.dil as DilKodu,
+      seviye: (u.seviye as string) ?? 'A1',
+      sira: (u.sira as number) ?? 0,
+      baslik: (u.baslik as string) ?? '',
+      ozet: (u.ozet as string) ?? '',
+      kural: (u.kural as string) ?? '',
+      guncelleme: (u.guncelleme as string) ?? '',
+      alistirmalar,
+    };
+  });
+}
+
+/** P-147: ünitenin bitişi kişinin kendi satırına (Claude oradan okur). */
+export async function uniteIlerlemesiYaz(unite: string, tamam: Gun, dogru: number, toplam: number): Promise<void> {
+  const { error } = await sunucuGerekli().rpc('dil_unite_yaz', {
+    p_unite: unite,
+    p_tamam: tamam,
+    p_dogru: dogru,
+    p_toplam: toplam,
   });
   if (error) throw new Error(error.message);
 }

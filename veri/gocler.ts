@@ -453,6 +453,29 @@ export const GOCLER: readonly Goc[] = [
       ALTER TABLE dil_kelime ADD COLUMN d_ilk TEXT;
     `,
   },
+  {
+    // P-147 (12 Aralık): kurs düzeni. Sözlük'te yıldız; üniteler (bilgi kartı ve alıştırmalar, sunucudan)
+    // ve bitip bitmedikleri. Eski boşluk doldurma cümleleri (Hâl 1) ünite 4'ün alıştırmalarına geçti.
+    surum: 38,
+    sql: `
+      ALTER TABLE dil_kelime ADD COLUMN yildiz INTEGER NOT NULL DEFAULT 0;
+      DELETE FROM dil_kelime WHERE tur = 'cumle';
+      CREATE TABLE dil_unite (
+        id TEXT PRIMARY KEY,
+        dil TEXT NOT NULL,
+        seviye TEXT NOT NULL,
+        sira INTEGER NOT NULL DEFAULT 0,
+        baslik TEXT NOT NULL,
+        ozet TEXT NOT NULL DEFAULT '',
+        kural TEXT NOT NULL DEFAULT '',
+        alistirmalar TEXT NOT NULL DEFAULT '[]',
+        guncelleme TEXT NOT NULL DEFAULT '',
+        tamam TEXT,
+        dogru INTEGER NOT NULL DEFAULT 0,
+        toplam INTEGER NOT NULL DEFAULT 0
+      );
+    `,
+  },
 ];
 
 /** Göç listesi 1'den başlayıp birer birer artıyor mu? (Yazım hatasına karşı.) */
