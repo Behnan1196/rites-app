@@ -42,6 +42,8 @@ Kendi kendine çalışma; koçluk değil. İlk dil Rusça, sonra başka diller d
 
 ## 3. Claude ile köprü (veri telefonda kalır)
 
+> P-146: "Paket ekle" ve "Dağarcığımı paylaş" ekrandan kalktı. Paketler sunucudan kendiliğinden kurulur (§10); Claude dağarcığı sunucudaki ilerlemeden okur (§7). Aşağıdaki metin biçimi paket dosyalarının (`sunucu/dil-paketleri/`) biçimi olarak sürüyor.
+
 Claude telefondaki veriyi göremez; kişisel veri telefonda kalır kuralı da sürüyor. Köprü elle ve metinle kurulur.
 
 - **Paket içeri.** Claude paketi bir metin olarak hazırlar, kişi Rusça çalışma ekranında "Paket ekle"ye yapıştırır. Zaten olan kelime atlanır.
@@ -102,6 +104,12 @@ Claude telefondaki veriyi göremez; kişisel veri telefonda kalır kuralı da s�
 - Hedef: A1 kelime listesi (ТРКИ ≈ 780), sonra A2 (≈ 1300). Sıklık paketleri + podcast bölümlerinden paketler.
 - Yazma seçenek; "Dinle ve anla": bilinen kelimelerin cümleleri yazısız dinlenir, Anladım / Anlamadım.
 - Gramer (boşluk doldurma) dinleme oturduktan sonra sürer.
+
+## 10. Tek müfredat, sade ekran (P-146)
+
+- Sunucudaki etkin paketler tek bir A1 müfredatı gibi, sırasıyla, kendiliğinden kurulur. Sunucuda değişen (`dil_paket.guncelleme`) ya da yeni eklenen paket bir sonraki açılışta iner; olan kelimeler atlanır, yeni gelenler kısa mesajla duyurulur.
+- Rusça ekranı: Bugün · Dinle ve anla · Kelimelerim · Türe göre · Gramer · Ayarlar. Paket listesi, "Paket ekle", "Dağarcığımı paylaş" yok.
+- Yeni paketi Claude yalnız Supabase'e yazar; telefonda bir şey yapmak gerekmez.
 
 ## Açık sorular
 

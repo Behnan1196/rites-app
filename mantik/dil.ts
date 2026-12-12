@@ -484,3 +484,15 @@ export function sunucuKelimesi(s: {
     konu: s.konu ?? '',
   };
 }
+
+/**
+ * P-146: sunucudaki paketler tek bir müfredat gibi kendiliğinden kurulur. Telefonda hiç kurulmamış
+ * ya da sunucuda değişmiş olanlar (sırasıyla) döner. Daha önce elle eklenmiş paketler (adı
+ * telefonda varsa) sürümü yokken de kurulur; eklenen zaten var olanları atlar.
+ */
+export function kurulacakPaketler<T extends { id: string; guncelleme: string }>(
+  paketler: readonly T[],
+  surumler: Readonly<Record<string, string>>,
+): T[] {
+  return paketler.filter((p) => surumler[p.id] !== p.guncelleme);
+}

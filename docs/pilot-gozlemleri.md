@@ -741,3 +741,8 @@ Sonuç: → kararlar.md (Dil: gramer, boşluk doldurma). "Hâl 1 · Nerede? (-е
 Ne dedi: "Tüm kelime listemize bakıyorum, hemen hepsini tanıyorum. Ancak daha fazla konuşma dinleyerek aşina olmam gerektiğini düşünüyorum, cümle içinde zor yakalıyorum. Bu amaçla youtube da Natasha RusNow ve katya_talks_russian ve benzeri podcastleri takip ediyorum. A1-A2 seviyesi konuşmaları anlamaya başladım ama hala bilmediğim ve bizim listemizde olmayan bir çok kelime var. Acaba A1 ve A2 düzeyi için bizim dağarcığımız mı yetersiz? Gramer konusunda çok ilerleyemedim ama sanırım öncelikle konuşmalara aşina olmak, grameri tam bilmesem de anlayabilmek şu an benim için daha yararlı" Seçimler: sıklık paketleri ve podcast paketleri birlikte; dinle-anla kartı; "Yazımı şu aşamada tamamen kaldıralım, daha doğrusu eskisi gibi sadece seçenek olsun".
 Nerede: Rusça; Supabase paketleri
 Sonuç: Cevap: ТРКИ kelime listeleri A1 ≈ 780, A2 ≈ 1300, B1 ≈ 2300; paketlerde 230 kelime (yazarak bildiği 136). → kararlar.md (Dil: dinlemeye ağırlık). "Temel 3" (100 kelime) Supabase'e yazıldı.
+
+### P-146 · 12 Aralık 2026 · Behnan · iPhone, 1.6.0 (14)
+Ne dedi: "Yeni gelen paketteki hemen tüm kelimelere hakimim, tabi hareket fiilleri hariç. Ekran parça parça kalabalık oldu, acaba baştan A1 paketi varmış, sadece onu yüklemişiz gibi mi davransaydık. Ekranda Dağarcığımı paylaş, paket ekle gibi şeylere gerek olmayabilir."
+Nerede: Rusça ekranı
+Sonuç: → kararlar.md (Dil: tek müfredat, sade ekran). Temel 3'te zorlandığı yer hareket fiilleri (идти́ / ходи́ть, е́хать / е́здить…); ayrı bir paket önerildi.

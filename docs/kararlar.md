@@ -947,3 +947,10 @@ Kart modelinin bir sonraki adımı. Çeşitler alan alan tasarlanır; pilotta il
 - **Dinle ve anla:** Rusça ekranında ayrı bölüm ve "Dinleyerek çalış". Bilinen kelimelerin örnek cümleleri (ve bilinen boşluk doldurma cümlelerinin dolu hâli) yazısız okunur (normal, yavaş); Göster → Rusçası, Türkçesi ve kelime; Anladım / Anlamadım. Kendi takvimi (yerel göç 37, `d_*`); "Anladığın cümleler: x / y". Yeni kelimenin cümlesi gelmez (önce kelime öğrenilir). — Ürün sahibi (P-145: dinle-anla kartı); ayrıntılar: Öneri
 - **Temel 3** (100 kelime): dinlemede sık geçen bağlaç ve konuşma sözcükleri (вот, ну, то́лько, потому́ что, е́сли, кото́рый…), tamamlanmış fiiller (поня́ть, пойти́, прийти́, купи́ть…), tanışma kalıpları, zaman, yolculuk, mevsimler, sık sıfatlar. — Öneri (P-145)
 - **Podcast paketi:** bölümün dökümü (YouTube → "Dökümü göster") sohbete yapıştırılır; Claude dağarcıkla karşılaştırır, yeni kelimelerden bölümün kendi cümleleriyle paket yazar. — Öneri (P-145)
+
+## Dil: tek müfredat, sade ekran (12 Aralık, P-146)
+
+- **Paketler kendiliğinden kurulur:** sunucudaki etkin paketler (deneme, Temel 1–3, Hâl 1 ve sonrakiler) tek bir A1 müfredatı gibi sırasıyla telefona iner; sunucuda değişen ya da yeni eklenen paket bir sonraki açılışta gelir, olan kelimeler atlanır. Yeni kartlar gelince "Temel 4: 100 yeni kelime geldi." gibi kısa mesaj. Kurulan paketlerin sürümü telefonda (`dil_paket_surumleri`). — Ürün sahibi (P-146: "baştan A1 paketi varmış gibi"); sürüm denetimi ve mesaj: Öneri
+- **Ekrandan kalkanlar:** Paketler listesi (Ekle, Kuralı oku), "Paket ekle" (yapıştırma), "Dağarcığımı paylaş", boş ekrandaki deneme düğmesi. Kurallar Gramer bölümünde ve kartta "Kuralı gör"de sürüyor; Claude dağarcığı sunucudaki ilerlemeden okur. İnternet yokken ilk açılışta "Yeniden dene". — Ürün sahibi (P-146)
+- **Alt başlık** "A1 düzeyi: kelime, dinleme ve gramer kartları."; Kelimelerim sayısı yalnız kelimeleri sayar (gramer cümleleri hariç, gruplarla aynı). — Öneri (P-146)
+

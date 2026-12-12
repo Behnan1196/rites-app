@@ -1,5 +1,6 @@
 import {
   anahtar,
+  kurulacakPaketler,
   dinlemeMetni,
   dinlemeSayilari,
   dinlenebilirMi,
@@ -238,5 +239,19 @@ describe('Dinle-anla (P-145)', () => {
     expect(dinlemeSayilari(liste)).toEqual({ anladigim: 0, toplam: 2 });
     const c = k(5, { tur: 'cumle', kelime: 'до́ме', ornek: `В ${BOSLUK} тепло́.`, aralik: 1, sonraki: BUGUN });
     expect(dinlemeMetni(c)).toBe('В до́ме тепло́.');
+  });
+});
+
+describe('kurulacakPaketler (P-146)', () => {
+  const p = [
+    { id: 'a', guncelleme: '1' },
+    { id: 'b', guncelleme: '2' },
+    { id: 'c', guncelleme: '3' },
+  ];
+  it('hiç kurulmamışları ve sunucuda değişenleri sırasıyla verir', () => {
+    expect(kurulacakPaketler(p, { a: '1', b: 'eski' }).map((x) => x.id)).toEqual(['b', 'c']);
+  });
+  it('hepsi güncelse boş', () => {
+    expect(kurulacakPaketler(p, { a: '1', b: '2', c: '3' })).toEqual([]);
   });
 });

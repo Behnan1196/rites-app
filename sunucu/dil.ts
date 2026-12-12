@@ -15,13 +15,15 @@ export interface SunucuPaketi {
   tur: string;
   /** P-144: gramer paketinin kısa kuralı. */
   kural: string;
+  /** P-146: paket sunucuda en son ne zaman değişti (telefon değişince yeniden kurar). */
+  guncelleme: string;
 }
 
 export async function dilPaketleri(dil: DilKodu): Promise<SunucuPaketi[]> {
   if (!sunucu) return [];
   const { data, error } = await sunucu
     .from('dil_paket')
-    .select('id, dil, ad, aciklama, sira, tur, kural, dil_paket_kelime(count)')
+    .select('id, dil, ad, aciklama, sira, tur, kural, guncelleme, dil_paket_kelime(count)')
     .eq('dil', dil)
     .order('sira');
   if (error) throw new Error(error.message);
@@ -33,6 +35,7 @@ export async function dilPaketleri(dil: DilKodu): Promise<SunucuPaketi[]> {
     sayi: (p.dil_paket_kelime as { count: number }[] | null)?.[0]?.count ?? 0,
     tur: (p.tur as string) ?? 'kelime',
     kural: (p.kural as string) ?? '',
+    guncelleme: (p.guncelleme as string) ?? '',
   }));
 }
 

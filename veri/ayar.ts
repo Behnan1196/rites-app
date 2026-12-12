@@ -55,6 +55,8 @@ export interface Ayarlar {
   dil_yazma: boolean;
   /** P-144: gramer paketlerinin kuralları (paket adı → kural metni). */
   dil_kurallar: Record<string, string>;
+  /** P-146: telefona kurulan sunucu paketleri (paket id → sunucudaki guncelleme). */
+  dil_paket_surumleri: Record<string, string>;
 }
 
 export type AyarAnahtari = keyof Ayarlar;
