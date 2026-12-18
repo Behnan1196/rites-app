@@ -3,11 +3,17 @@
 
 import { gunEkle, uzunTarih, type Gun } from './tarih';
 
-export type DilKodu = 'ru';
+export type DilKodu = 'ru' | 'it';
 
-export const DIL_ADI: Record<DilKodu, string> = { ru: 'Rusça' };
+export const DILLER: readonly DilKodu[] = ['ru', 'it'];
+export const DIL_ADI: Record<DilKodu, string> = { ru: 'Rusça', it: 'İtalyanca' };
 /** Seslendirmede kullanılan dil etiketi. */
-export const SES_DILI: Record<DilKodu, string> = { ru: 'ru-RU' };
+export const SES_DILI: Record<DilKodu, string> = { ru: 'ru-RU', it: 'it-IT' };
+
+/** Adres parametresinden dil (P-150); bilinmeyen ya da boş: Rusça. */
+export function dilKodu(deger: unknown): DilKodu {
+  return deger === 'it' ? 'it' : 'ru';
+}
 
 /** Kelimenin bilgisi (paketten gelir). */
 export interface KelimeBilgisi {
@@ -135,16 +141,22 @@ export const YENIDEN_GELME = 3;
 
 // ── Yazım ──────────────────────────────────────────────────────────────────
 
-const VURGU = /́/g;
+/** Kiril ünlünün ardındaki vurgu işareti (U+0301). İtalyancadaki é gibi harfler korunur. */
+const VURGU = /([\u0400-\u04ff])\u0301/g;
+/** Latin harfin üstündeki işaretler (à, é…): yalnız karşılaştırmada atılır (P-150). */
+const LATIN_IMLER = /([A-Za-z])[\u0300-\u036f]+/g;
 
-/** Vurgu işaretini kaldırır (seslendirme ve karşılaştırma için). */
+/** Rusçadaki vurgu işaretini kaldırır (seslendirme ve karşılaştırma için). */
 export function vurgusuz(metin: string): string {
-  return metin.normalize('NFD').replace(VURGU, '').normalize('NFC');
+  return metin.normalize('NFD').replace(VURGU, '$1').normalize('NFC');
 }
 
-/** Karşılaştırma biçimi: küçük harf, vurgusuz, ё → е, noktalama yok, tek boşluk. */
+/** Karşılaştırma biçimi: küçük harf, vurgusuz, ё → е, Latin im yok (è = e), noktalama yok, tek boşluk. */
 export function sade(metin: string): string {
   return vurgusuz(metin)
+    .normalize('NFD')
+    .replace(LATIN_IMLER, '$1')
+    .normalize('NFC')
     .toLocaleLowerCase('ru')
     .replace(/ё/g, 'е')
     .replace(/[.,!?;:«»"'()—–-]/g, ' ')
@@ -167,7 +179,7 @@ export function harfKarsilastir(
   const y = [...vurgusuz(yazilan).trim()];
   const d = [...sade(kelime)];
   const harfler = y.map((h, i) => {
-    const k = h.toLocaleLowerCase('ru').replace('ё', 'е');
+    const k = h.normalize('NFD').replace(LATIN_IMLER, '$1').normalize('NFC').toLocaleLowerCase('ru').replace('ё', 'е');
     return { h, dogru: d[i] === k };
   });
   return { harfler, eksik: Math.max(0, d.length - y.length) };

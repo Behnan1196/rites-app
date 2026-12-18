@@ -1,10 +1,10 @@
 // Sözlük (P-147; P-138'deki Kelimelerim'in yerine). Kelimelerin hepsi bilindiği varsayılır; takip
-// yalnız yıldız. Arama (Rusça ya da Türkçe), dizme (А–Я · Tür · Konu), Yıldızlılar süzgeci,
+// yalnız yıldız. P-150: `?dil=it` İtalyanca. Arama (öğrenilen dil ya da Türkçe), dizme (А–Я / A–Z · Tür · Konu), Yıldızlılar süzgeci,
 // + Kelime ekle. Kelimeye dokununca: dinle, tür, anlam, örnek ve Türkçesi, yıldız; kendi eklediğin
 // kelimede Sil. "Dinle": görünen kelimelerin örnek cümleleri kart kart (dinle ve anla).
 
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { router } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, StyleSheet, TextInput, View } from 'react-native';
 
@@ -18,11 +18,12 @@ import { useKisaMesaj } from '@/bilesen/KisaMesaj';
 import { SecenekHapi } from '@/bilesen/Secim';
 import { olcu, renk } from '@/bilesen/tema';
 import { Yazi } from '@/bilesen/Yazi';
-import { turMetni, type DilKodu, type Kelime } from '@/mantik/dil';
+import { DIL_ADI, dilKodu, turMetni, type DilKodu, type Kelime } from '@/mantik/dil';
 import {
   BENIM_KELIMELERIM,
   dinlemeOgeleri,
   EKLENEBILIR_TURLER,
+  harfSirasiAdi,
   SOZLUK_SIRASI_ADI,
   sozlukAra,
   sozlukBolumleri,
@@ -35,17 +36,24 @@ import { yeniKimlik } from '@/veri/kimlik';
 import { useBugun } from '@/veri/useBugun';
 import { useVeri } from '@/veri/VeriSaglayici';
 
-const DIL: DilKodu = 'ru';
 const SIRALAR: SozlukSirasi[] = ['harf', 'tur', 'konu'];
 const CINSLER: { k: string; ad: string }[] = [
   { k: 'e', ad: 'eril' },
   { k: 'd', ad: 'dişil' },
   { k: 'n', ad: 'nötr' },
 ];
+/** İtalyancada nötr yok. */
+const DIL_CINSLERI: Record<DilKodu, string[]> = { ru: ['e', 'd', 'n'], it: ['e', 'd'] };
+const ORNEKLER: Record<DilKodu, { kelime: string; cumle: string }> = {
+  ru: { kelime: 'молоко́', cumle: 'Я пью молоко.' },
+  it: { kelime: 'latte', cumle: 'Bevo il latte.' },
+};
 
 const BOS_TASLAK = { kelime: '', anlam: '', tur: 'isim', cins: '', ornek: '', ornekAnlam: '' };
 
 export default function Sozluk() {
+  const { dil } = useLocalSearchParams<{ dil?: string }>();
+  const DIL = dilKodu(dil);
   const { kapi } = useVeri();
   const bugun = useBugun();
   const kisaMesaj = useKisaMesaj();
@@ -67,7 +75,7 @@ export default function Sozluk() {
   const dinle = () => {
     const ad = [aranan.trim() && `"${aranan.trim()}"`, yalnizYildiz && 'Yıldızlılar'].filter(Boolean).join(' · ');
     dinlemeListesiniKur(cumleler, ad);
-    router.push('/dil/calis?mod=dinle');
+    router.push(`/dil/calis?mod=dinle&dil=${DIL}`);
   };
 
   const ekle = () => {
@@ -105,7 +113,7 @@ export default function Sozluk() {
 
   return (
     <EkranKabi
-      geri="Rusça"
+      geri={DIL_ADI[DIL]}
       baslik="Sözlük"
       altBaslik={[`${hepsi.length} kelime`, yildizlilar > 0 && `★ ${yildizlilar}`].filter(Boolean).join(' · ')}
       baslikSag={
@@ -125,7 +133,7 @@ export default function Sozluk() {
         <TextInput
           value={aranan}
           onChangeText={setAranan}
-          placeholder="Ara: Rusça ya da Türkçe"
+          placeholder={`Ara: ${DIL_ADI[DIL]} ya da Türkçe`}
           placeholderTextColor={renk.soluk}
           autoCapitalize="none"
           autoCorrect={false}
@@ -137,7 +145,12 @@ export default function Sozluk() {
 
       <View style={stiller.cipler}>
         {SIRALAR.map((s) => (
-          <SecenekHapi key={s} etiket={SOZLUK_SIRASI_ADI[s]} secili={sira === s} onPress={() => setSira(s)} />
+          <SecenekHapi
+            key={s}
+            etiket={s === 'harf' ? harfSirasiAdi(DIL) : SOZLUK_SIRASI_ADI[s]}
+            secili={sira === s}
+            onPress={() => setSira(s)}
+          />
         ))}
         <SecenekHapi
           etiket={`★ ${yildizlilar}`}
@@ -171,6 +184,7 @@ export default function Sozluk() {
               k={k}
               onAc={() => setAcikId(k.id)}
               onYildiz={() => void yildizYaz(kapi, k.id, !k.yildiz)}
+              dil={DIL}
             />
           ))}
         </View>
@@ -206,7 +220,7 @@ export default function Sozluk() {
         {acik && (
           <View style={stiller.sayfa}>
             <View style={stiller.kelimeBasi}>
-              <RusYazi boyut={34} kalin style={stiller.esnek} accessibilityLanguage="ru">
+              <RusYazi boyut={34} kalin style={stiller.esnek} accessibilityLanguage={DIL}>
                 {acik.kelime}
               </RusYazi>
               <Pressable
@@ -230,7 +244,7 @@ export default function Sozluk() {
               >
                 <View style={stiller.ornekSatir}>
                   <Ionicons name="volume-medium-outline" size={22} color={renk.ana} />
-                  <RusYazi boyut={19} style={stiller.esnek} accessibilityLanguage="ru">
+                  <RusYazi boyut={19} style={stiller.esnek} accessibilityLanguage={DIL}>
                     {acik.ornek}
                   </RusYazi>
                 </View>
@@ -265,10 +279,10 @@ export default function Sozluk() {
       >
         <View style={stiller.sayfa}>
           <Alan
-            etiket="Rusça"
+            etiket={DIL_ADI[DIL]}
             deger={taslak.kelime}
             onDegis={(v) => setTaslak((t) => ({ ...t, kelime: v }))}
-            ornek="молоко́"
+            ornek={ORNEKLER[DIL].kelime}
             rus
           />
           <Alan
@@ -292,7 +306,7 @@ export default function Sozluk() {
             <>
               <Yazi kalinlik="yariKalin">Cinsiyeti</Yazi>
               <View style={stiller.cipler}>
-                {CINSLER.map((c) => (
+                {CINSLER.filter((c) => DIL_CINSLERI[DIL].includes(c.k)).map((c) => (
                   <SecenekHapi
                     key={c.k}
                     etiket={c.ad}
@@ -307,7 +321,7 @@ export default function Sozluk() {
             etiket="Örnek cümle (isteğe bağlı)"
             deger={taslak.ornek}
             onDegis={(v) => setTaslak((t) => ({ ...t, ornek: v }))}
-            ornek="Я пью молоко."
+            ornek={ORNEKLER[DIL].cumle}
             rus
           />
           <Alan
@@ -322,7 +336,17 @@ export default function Sozluk() {
   );
 }
 
-function KelimeSatiri({ k, onAc, onYildiz }: { k: Kelime; onAc: () => void; onYildiz: () => void }) {
+function KelimeSatiri({
+  k,
+  onAc,
+  onYildiz,
+  dil: DIL,
+}: {
+  k: Kelime;
+  onAc: () => void;
+  onYildiz: () => void;
+  dil: DilKodu;
+}) {
   return (
     <View style={stiller.satir}>
       <Pressable
@@ -331,7 +355,7 @@ function KelimeSatiri({ k, onAc, onYildiz }: { k: Kelime; onAc: () => void; onYi
         accessibilityLabel={`${k.kelime}, ${k.anlam}`}
         style={({ pressed }) => [stiller.satirIci, pressed && { opacity: 0.7 }]}
       >
-        <RusYazi boyut={19} kalin style={stiller.kelime} accessibilityLanguage="ru">
+        <RusYazi boyut={19} kalin style={stiller.kelime} accessibilityLanguage={DIL}>
           {k.kelime}
         </RusYazi>
         <Yazi tur="ikincil" style={stiller.esnek} numberOfLines={1}>

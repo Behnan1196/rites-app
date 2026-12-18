@@ -1,0 +1,32 @@
+# İnsanlar ve aile
+uomo | adam, erkek | isim | e | È un uomo gentile. | O nazik bir adam. | çoğul: uomini
+donna | kadın | isim | d | Quella donna è mia moglie. | Şu kadın benim eşim.
+persona | kişi | isim | d | È una brava persona. | O iyi bir insan.
+gente | insanlar | isim | d | C'è molta gente. | Çok kalabalık. | tekil kullanılır
+bambino | çocuk | isim | e | Il bambino gioca. | Çocuk oynuyor. | kız: bambina
+ragazzo | genç, delikanlı | isim | e | È un bravo ragazzo. | İyi bir genç. | kız: ragazza
+famiglia | aile | isim | d | La mia famiglia è grande. | Ailem büyük.
+padre | baba | isim | e | Mio padre ha ottant'anni. | Babam seksen yaşında. | gündelik: papà
+madre | anne | isim | d | Mia madre cucina bene. | Annem iyi yemek yapar. | gündelik: mamma
+marito | koca, eş | isim | e | Mio marito lavora. | Kocam çalışıyor.
+moglie | karı, eş | isim | d | Mia moglie è dietista. | Eşim diyetisyen.
+figlio | oğul | isim | e | Mio figlio abita a Londra. | Oğlum Londra'da oturuyor.
+figlia | kız evlat | isim | d | Ha una figlia. | Bir kızı var.
+fratello | erkek kardeş | isim | e | Ho un fratello. | Bir erkek kardeşim var.
+sorella | kız kardeş | isim | d | Mia sorella è più giovane. | Kız kardeşim daha genç.
+nonno | dede | isim | e | Il nonno racconta storie. | Dede hikâye anlatıyor.
+nonna | nine | isim | d | La nonna fa la pasta. | Nine makarna yapıyor.
+nipote | torun; yeğen | isim | e | Ho due nipoti. | İki torunum var. | dişil de olabilir
+zio | amca, dayı | isim | e | Mio zio vive a Napoli. | Amcam Napoli'de yaşıyor. | teyze, hala: zia
+genitori | anne baba | isim | e | I miei genitori sono in pensione. | Annemle babam emekli. | çoğul
+amico | arkadaş | isim | e | Marco è un mio amico. | Marco bir arkadaşım. | çoğul: amici; kız: amica
+vicino di casa | komşu | isim | e | Il mio vicino di casa è simpatico. | Komşum sevimli.
+signore | bey | isim | e | Buongiorno, signor Rossi! | Günaydın Bay Rossi! | addan önce: signor
+signora | hanım | isim | d | La signora Bianchi è qui. | Bayan Bianchi burada.
+nome | ad | isim | e | Qual è il tuo nome? | Adın ne?
+cognome | soyadı | isim | e | Il mio cognome è Öztürkmen. | Soyadım Öztürkmen.
+età | yaş | isim | d | Che età ha? | Kaç yaşında? | değişmez
+anni | yıl, yaş | isim | e | Ho sessant'anni. | Altmış yaşındayım. | tekil: anno
+sposato | evli | sıfat | | Sono sposato. | Evliyim. | kadın: sposata
+cane | köpek | isim | e | Il mio cane si chiama Rex. | Köpeğimin adı Rex.
+gatto | kedi | isim | e | Il gatto dorme. | Kedi uyuyor.

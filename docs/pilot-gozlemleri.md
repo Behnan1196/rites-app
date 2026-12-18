@@ -762,3 +762,8 @@ Ne dedi: "Peki Rusça da seviye olarak değerlendirdiğimiz A1-A2-B1 gibi tanım
 Nerede: Rusça / İtalyanca (genel)
 Sonuç: Görüş verildi: seviyeler (CEFR) ortak ve "neler yapabilir" diye tanımlı; kelime listesi ve gramer her dilin kendi sınav kurumunda (Rusça ТРКИ resmî listeler; İtalyancada CILS, CELI, PLIDA ve "Profilo della lingua italiana"). Uygulamada değişiklik yok.
 
+
+### P-150 · 18 Aralık 2026 · Behnan
+Ne dedi: "Aslında A1 seviyesi italyancayı aynı şekilde Rites da kurarsak, kendimi değerlendirmem ve motivasyon açısından hoş olacak gibi"
+Nerede: Programlar → İtalyanca (yeni)
+Sonuç: Yapıldı. Programlar'da Rusça'nın altında İtalyanca; aynı kurs düzeni: A1, 13 ünite (208 alıştırma), Sözlük 613 kelime (aynı 20 konu). Ekranlar dili adresten alır (`?dil=it`). → kararlar.md (Dil: İtalyanca A1).

@@ -1,0 +1,31 @@
+# Temel fiiller
+essere | olmak | fiil | | Sono stanco. | Yorgunum. | sono, sei, è, siamo, siete, sono
+avere | sahip olmak | fiil | | Ho una casa. | Bir evim var. | ho, hai, ha, abbiamo, avete, hanno
+fare | yapmak | fiil | | Cosa fai? | Ne yapıyorsun? | faccio, fai, fa, facciamo, fate, fanno
+stare | durmak; olmak (hâl) | fiil | | Come stai? | Nasılsın? | sto, stai, sta, stiamo, state, stanno
+andare | gitmek | fiil | | Vado a casa. | Eve gidiyorum. | vado, vai, va, andiamo, andate, vanno
+venire | gelmek | fiil | | Vieni con me? | Benimle gelir misin? | vengo, vieni, viene, veniamo, venite, vengono
+volere | istemek | fiil | | Voglio un caffè. | Bir kahve istiyorum. | voglio, vuoi, vuole, vogliamo, volete, vogliono
+potere | -ebilmek | fiil | | Posso entrare? | Girebilir miyim? | posso, puoi, può, possiamo, potete, possono
+dovere | -meli, zorunda olmak | fiil | | Devo andare. | Gitmeliyim. | devo, devi, deve, dobbiamo, dovete, devono
+sapere | bilmek | fiil | | Non lo so. | Bilmiyorum. | so, sai, sa, sappiamo, sapete, sanno
+conoscere | tanımak | fiil | | Conosci Marco? | Marco'yu tanıyor musun?
+dare | vermek | fiil | | Mi dai il sale? | Tuzu verir misin? | do, dai, dà, diamo, date, danno
+dire | söylemek | fiil | | Cosa dici? | Ne diyorsun? | dico, dici, dice, diciamo, dite, dicono
+prendere | almak | fiil | | Prendo un caffè. | Bir kahve alıyorum.
+mettere | koymak | fiil | | Metto il libro sul tavolo. | Kitabı masaya koyuyorum.
+vedere | görmek | fiil | | Ci vediamo domani. | Yarın görüşürüz.
+sentire | duymak; hissetmek | fiil | | Non ti sento. | Seni duymuyorum.
+trovare | bulmak | fiil | | Non trovo le chiavi. | Anahtarları bulamıyorum.
+cercare | aramak | fiil | | Cerco un albergo. | Bir otel arıyorum.
+aspettare | beklemek | fiil | | Ti aspetto qui. | Seni burada bekliyorum.
+aiutare | yardım etmek | fiil | | Mi puoi aiutare? | Bana yardım edebilir misin?
+abitare | oturmak (ikamet) | fiil | | Abito a Istanbul. | İstanbul'da oturuyorum.
+vivere | yaşamak | fiil | | Vivo con mia moglie. | Eşimle yaşıyorum.
+aprire | açmak | fiil | | Apri la finestra. | Pencereyi aç.
+chiudere | kapatmak | fiil | | Chiudi la porta. | Kapıyı kapat.
+cominciare | başlamak | fiil | | Il film comincia alle nove. | Film dokuzda başlıyor.
+finire | bitirmek, bitmek | fiil | | Finisco alle sei. | Altıda bitiriyorum. | -isc-: finisco, finisci…
+usare | kullanmak | fiil | | Uso il computer. | Bilgisayar kullanıyorum.
+portare | getirmek; taşımak; giymek | fiil | | Porto il vino. | Şarabı ben getiriyorum.
+piacere | hoşa gitmek | fiil | | Mi piace la pizza. | Pizzayı severim. | mi piace / mi piacciono

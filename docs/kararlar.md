@@ -964,3 +964,10 @@ Kart modelinin bir sonraki adımı. Çeşitler alan alan tasarlanır; pilotta il
 - **Sözlükten dinleme kart kart:** seçili konu, tür ya da yıldızlıların örnek cümleleri yazısız okunur; Göster → Rusçası ve Türkçesi; Sonraki. — Ürün sahibi (P-147)
 - **İlerleme sunucuda da** (P-139 istisnası sürer): yıldızlı kelimeler ve ünitelerin tamamlanma durumu; Claude buradan okur. — Öneri (P-147)
 
+
+## Dil: İtalyanca A1 (18 Aralık, P-150)
+
+- **İkinci dil İtalyanca, Rusça ile aynı kurs düzeninde:** Programlar'da ayrı satır; seviye → ünite (bilgi kartı + alıştırmalar) → Sözlük; ilerleme diller arasında karışmaz (kelimeler, yıldızlar, ünite sonuçları dil başına). — Ürün sahibi (P-150: "aynı şekilde")
+- **A1 üniteleri ("Profilo della lingua italiana" sırasına göre):** 1 Essere ve zamirler · 2 Cinsiyet, çoğul, un/una · 3 Belirli artikel · 4 Avere, c'è / ci sono · 5 -are fiilleri · 6 -ere / -ire (-isc-) · 7 Düzensizler ve modal fiiller · 8 Sıfat uyumu, iyelik · 9 Edatlar ve birleşik edatlar · 10 Dönüşlü fiiller · 11 Saat, tarih, sayılar · 12 Mi piace · 13 Passato prossimo giriş. Her ünitede 15–17 alıştırma, dört tür. — Öneri (P-150)
+- **A1 sözlüğü ≈ 600 kelime** (613), Rusçadaki 20 konu adıyla; İtalyancada cins yalnız eril / dişil. Rusçadan az: İtalyanca A1 listeleri daha kısa ve kelimelerin çoğu İngilizceden tanıdık. — Öneri (P-150)
+- **Yazım denetimi:** à, è, é gibi imler ve büyük harf sayılmaz (Rusçada vurgu işareti gibi); kesme işaretli cevaplar (l', dall') imsiz yazılabilir. — Öneri (P-150)

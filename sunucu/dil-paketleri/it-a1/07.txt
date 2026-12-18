@@ -1,0 +1,47 @@
+# Zaman ve takvim
+tempo | zaman; hava | isim | e | Non ho tempo. | Vaktim yok.
+ora | saat; şimdi | isim | d | Che ora è? | Saat kaç? | zarf olarak: şimdi
+minuto | dakika | isim | e | Aspetta un minuto. | Bir dakika bekle.
+giorno | gün | isim | e | Ogni giorno cammino. | Her gün yürürüm.
+settimana | hafta | isim | d | La settimana prossima. | Gelecek hafta.
+mese | ay | isim | e | Questo mese. | Bu ay.
+anno | yıl | isim | e | L'anno scorso. | Geçen yıl.
+oggi | bugün | zarf | | Oggi fa caldo. | Bugün hava sıcak.
+domani | yarın | zarf | | Domani parto. | Yarın yola çıkıyorum.
+ieri | dün | zarf | | Ieri ho lavorato. | Dün çalıştım.
+adesso | şimdi | zarf | | Adesso non posso. | Şimdi yapamam.
+presto | erken; yakında | zarf | | Mi alzo presto. | Erken kalkarım.
+tardi | geç | zarf | | È tardi. | Geç oldu.
+mattina | sabah | isim | d | La mattina bevo il caffè. | Sabahları kahve içerim.
+pomeriggio | öğleden sonra | isim | e | Ci vediamo nel pomeriggio. | Öğleden sonra görüşürüz.
+sera | akşam | isim | d | Stasera esco. | Bu akşam çıkıyorum. | bu akşam: stasera
+notte | gece | isim | d | Di notte dormo. | Gece uyurum.
+mezzogiorno | öğle | isim | e | A mezzogiorno pranziamo. | Öğlen yemek yeriz.
+lunedì | pazartesi | isim | e | Lunedì lavoro. | Pazartesi çalışıyorum. | günler küçük harfle
+martedì | salı | isim | e | Martedì vado in palestra. | Salı spor salonuna giderim.
+mercoledì | çarşamba | isim | e | Ci vediamo mercoledì. | Çarşamba görüşürüz.
+giovedì | perşembe | isim | e | Giovedì c'è il mercato. | Perşembe pazar kuruluyor.
+venerdì | cuma | isim | e | Venerdì sera. | Cuma akşamı.
+sabato | cumartesi | isim | e | Il sabato riposo. | Cumartesileri dinlenirim. | il sabato: her cumartesi
+domenica | pazar | isim | d | Domenica andiamo al mare. | Pazar denize gidiyoruz.
+gennaio | ocak | isim | e | A gennaio fa freddo. | Ocakta hava soğuk. | aylar küçük harfle
+febbraio | şubat | isim | e | Il 14 febbraio. | 14 Şubat.
+marzo | mart | isim | e | A marzo arriva la primavera. | Martta bahar gelir.
+aprile | nisan | isim | e | Ad aprile piove. | Nisanda yağmur yağar.
+maggio | mayıs | isim | e | Il primo maggio. | Bir Mayıs.
+giugno | haziran | isim | e | A giugno vado in Italia. | Haziranda İtalya'ya gidiyorum.
+luglio | temmuz | isim | e | Luglio è caldo. | Temmuz sıcak.
+agosto | ağustos | isim | e | Ad agosto tutti sono in vacanza. | Ağustosta herkes tatilde.
+settembre | eylül | isim | e | A settembre ricomincia la scuola. | Eylülde okul yeniden başlar.
+ottobre | ekim | isim | e | Il mio compleanno è a ottobre. | Doğum günüm ekimde.
+novembre | kasım | isim | e | Novembre è piovoso. | Kasım yağmurlu.
+dicembre | aralık | isim | e | Il 25 dicembre è Natale. | 25 Aralık Noel.
+primavera | ilkbahar | isim | d | In primavera. | İlkbaharda.
+estate | yaz | isim | d | D'estate vado al mare. | Yazın denize giderim.
+autunno | sonbahar | isim | e | In autunno. | Sonbaharda.
+inverno | kış | isim | e | D'inverno nevica. | Kışın kar yağar.
+compleanno | doğum günü | isim | e | Buon compleanno! | Doğum günün kutlu olsun!
+fine settimana | hafta sonu | isim | e | Buon fine settimana! | İyi hafta sonları! | eşi: weekend
+prossimo | gelecek, sonraki | sıfat | | Il mese prossimo. | Gelecek ay.
+scorso | geçen | sıfat | | La settimana scorsa. | Geçen hafta.
+ogni | her | sıfat | | Ogni mattina. | Her sabah. | değişmez

@@ -1,0 +1,466 @@
+# İtalyanca A1 üniteleri (P-150). Biçim Rusça a1-uniteler.txt ile aynı:
+# "=== kimlik | sıra | başlık | özet", bilgi kartı satırları, "---", alıştırmalar:
+#   bosluk | boşluklu cümle (___) | cevap | ipucu (mastar / yalın) | Türkçesi
+#   sec    | boşluklu cümle (___) | cevap | yanlış1; yanlış2 | Türkçesi
+#   kur    | cümle | Türkçesi
+#   dinle  | cümle | Türkçesi
+# Sıra "Profilo della lingua italiana" A1 dilbilgisine göre.
+
+=== it-a1-u01 | 1 | Essere ve kişi zamirleri | io sono, tu sei, lui/lei è…
+## Essere: olmak
+İtalyancada fiil kişiye göre çekilir; bu yüzden zamir çoğu zaman söylenmez: "Sono turco" yeter.
+| Kişi | Essere |
+| io | sono |
+| tu | sei |
+| lui / lei / Lei | è |
+| noi | siamo |
+| voi | siete |
+| loro | sono |
+- "Lei" (büyük harfle) resmî "siz"dir ve 3. tekil kişi gibi çekilir: Lei è italiano?
+- è (fiil) ile e (ve) farklıdır: aksan işareti anlamı değiştirir.
+## Olumsuz ve soru
+Olumsuz için fiilden önce "non". Soru için sıra değişmez, ses yükselir.
+> Non sono italiano. | İtalyan değilim.
+> Sei stanco? | Yorgun musun?
+> Di dove sei? — Sono di Istanbul. | Nerelisin? — İstanbulluyum.
+---
+sec | Io ___ turco. | sono | sei; è | Ben Türküm.
+sec | Tu ___ italiano? | sei | sono; è | Sen İtalyan mısın?
+sec | Lui ___ mio figlio. | è | e; sono | O benim oğlum.
+sec | Noi ___ in vacanza. | siamo | siete; sono | Biz tatildeyiz.
+sec | Voi ___ stanchi? | siete | siamo; sei | Siz yorgun musunuz?
+sec | Loro ___ amici. | sono | siamo; è | Onlar arkadaş.
+bosluk | Mia moglie ___ dietista. | è | essere | Eşim diyetisyen.
+bosluk | Io e Marco ___ colleghi. | siamo | essere | Marco ile ben iş arkadaşıyız.
+bosluk | Scusi, Lei ___ il signor Rossi? | è | essere | Affedersiniz, siz Bay Rossi misiniz?
+bosluk | Io ___ sono russo. | non | | Ben Rus değilim.
+bosluk | Di dove ___? — Sono di Ankara. | sei | essere | Nerelisin? — Ankaralıyım.
+kur | Io sono di Istanbul. | Ben İstanbulluyum.
+kur | Non sono stanco oggi. | Bugün yorgun değilim.
+kur | Lei è italiana? | Siz İtalyan mısınız?
+dinle | Mi chiamo Behnan e sono turco. | Adım Behnan, Türküm.
+dinle | Siamo in Italia per una settimana. | Bir haftalığına İtalya'dayız.
+
+=== it-a1-u02 | 2 | İsmin cinsiyeti, çoğul ve un/una | -o eril, -a dişil; libro → libri
+## İki cinsiyet
+İtalyancada nötr yoktur: her isim eril ya da dişildir. Çoğunu son harf söyler.
+| Cinsiyet | Sonu | Örnek |
+| eril | -o | libro, ragazzo |
+| dişil | -a | casa, ragazza |
+| ikisi de | -e | il pane (e), la notte (d) |
+- -e ile bitenleri sözlükteki e/d etiketiyle öğren.
+- Bazı istisnalar: il problema (eril), la mano (dişil), la foto (dişil).
+## Çoğul
+| Tekil | Çoğul | Kural |
+| libro | libri | -o → -i |
+| casa | case | -a → -e |
+| pane | pani | -e → -i |
+| città | città | vurgulu son harf: değişmez |
+| film | film | yabancı kelime: değişmez |
+- -ca / -ga → -che / -ghe: amica → amiche. -co çoğu zaman -ci ya da -chi: amico → amici, gioco → giochi.
+- Düzensiz: uomo → uomini, uovo → le uova, mano → le mani.
+## Belirsiz artikel: bir
+| | Eril | Dişil |
+| çoğu | un libro | una casa |
+| s+ünsüz, z | uno studente, uno zio | una zia |
+| sesli | un amico | un'amica |
+---
+sec | Ho ___ fratello. | un | una; uno | Bir erkek kardeşim var.
+sec | Ho ___ sorella. | una | un; uno | Bir kız kardeşim var.
+sec | È ___ studente. | uno | un; una | O bir öğrenci.
+sec | Lei è ___amica. | un' | una; uno | O bir arkadaş (kadın).
+sec | Voglio ___ caffè. | un | una; uno | Bir kahve istiyorum.
+sec | C'è ___ zio a Roma. | uno | un; una | Roma'da bir amca var.
+bosluk | Ho due ___. | figli | figlio | İki çocuğum var.
+bosluk | Compro tre ___. | mele | mela | Üç elma alıyorum.
+bosluk | Ci sono molte ___ a Roma. | chiese | chiesa | Roma'da çok kilise var.
+bosluk | Ho due ___. | amiche | amica | İki kadın arkadaşım var.
+bosluk | Mi lavo le ___. | mani | mano | Ellerimi yıkıyorum.
+bosluk | Ci sono tre ___ in casa. | televisori | televisore | Evde üç televizyon var.
+kur | Ho un cane e un gatto. | Bir köpeğim ve bir kedim var.
+kur | Vorrei una pizza e una birra. | Bir pizza ve bir bira istiyorum.
+dinle | Due caffè e due cornetti, per favore. | İki kahve ve iki kruvasan lütfen.
+dinle | In questa città ci sono molti musei e molte chiese. | Bu şehirde çok müze ve kilise var.
+
+=== it-a1-u03 | 3 | Belirli artikel | il, lo, l', la, i, gli, le
+## Belirli artikel: "o / şu belli olan"
+Artikel ismin cinsiyetine, sayısına ve ilk sesine göre değişir. İtalyanlar ismi neredeyse hep artikelle söyler.
+| | Tekil | Çoğul |
+| eril, çoğu ünsüz | il libro | i libri |
+| eril, s+ünsüz, z, ps, gn, y | lo studente | gli studenti |
+| eril, sesli | l'amico | gli amici |
+| dişil, ünsüz | la casa | le case |
+| dişil, sesli | l'amica | le amiche |
+- Genel konuşurken de artikel kullanılır: Mi piace il caffè (Kahveyi severim).
+- İyelikle de: il mio libro, la mia casa. Ama tekil aile üyesinde yok: mia madre.
+---
+sec | ___ libro è sul tavolo. | Il | Lo; La | Kitap masada.
+sec | ___ studente è bravo. | Lo | Il; L' | Öğrenci çalışkan.
+sec | ___amico di Marco è qui. | L' | Il; Lo | Marco'nun arkadaşı burada.
+sec | ___ casa è grande. | La | Il; Le | Ev büyük.
+sec | ___ ragazzi giocano. | I | Gli; Le | Çocuklar oynuyor.
+sec | ___ studenti sono in classe. | Gli | I; Le | Öğrenciler sınıfta.
+sec | ___ chiavi sono qui. | Le | I; Gli | Anahtarlar burada.
+sec | Dov'è ___ zucchero? | lo | il; la | Şeker nerede?
+bosluk | Mi piace ___ musica. | la | | Müziği severim.
+bosluk | Dove sono ___ amici? | gli | | Arkadaşlar nerede?
+bosluk | ___acqua è fredda. | L' | | Su soğuk.
+bosluk | Compro ___ pane. | il | | Ekmek alıyorum.
+kur | Il treno parte alle otto. | Tren sekizde kalkıyor.
+kur | Gli zii abitano a Napoli. | Amcalar Napoli'de oturuyor.
+dinle | Il caffè italiano è molto buono. | İtalyan kahvesi çok güzel.
+dinle | Le scarpe sono nell'armadio. | Ayakkabılar dolapta.
+
+=== it-a1-u04 | 4 | Avere, c'è / ci sono | ho, hai, ha…; ho fame, ho sessant'anni
+## Avere: sahip olmak
+| Kişi | Avere |
+| io | ho |
+| tu | hai |
+| lui / lei | ha |
+| noi | abbiamo |
+| voi | avete |
+| loro | hanno |
+- h okunmaz: ho = "o", hanno = "anno".
+## Türkçede "olmak" denen ama avere ile söylenenler
+| İtalyanca | Türkçe |
+| ho sessant'anni | altmış yaşındayım |
+| ho fame / sete | acıktım / susadım |
+| ho caldo / freddo | sıcakladım / üşüyorum |
+| ho sonno | uykum var |
+| ho ragione / torto | haklıyım / haksızım |
+| ho paura | korkuyorum |
+## C'è / ci sono: var
+> C'è un bar qui vicino. | Yakında bir bar var.
+> Ci sono due farmacie. | İki eczane var.
+> Non c'è latte. | Süt yok.
+---
+sec | Io ___ due figli. | ho | hai; ha | İki çocuğum var.
+sec | Tu ___ un cane? | hai | ho; ha | Köpeğin var mı?
+sec | Mio padre ___ ottant'anni. | ha | è; hanno | Babam seksen yaşında.
+sec | Noi ___ una casa al mare. | abbiamo | avete; hanno | Deniz kenarında bir evimiz var.
+sec | Loro ___ fame. | hanno | sono; abbiamo | Onlar aç.
+sec | Qui ___ molti negozi. | ci sono | c'è; è | Burada çok dükkân var.
+sec | ___ una farmacia qui vicino? | C'è | Ci sono; È | Yakında eczane var mı?
+bosluk | Quanti anni ___? | hai | avere | Kaç yaşındasın?
+bosluk | Ho ___, apri la finestra. | caldo | | Sıcakladım, pencereyi aç.
+bosluk | Voi ___ tempo stasera? | avete | avere | Bu akşam vaktiniz var mı?
+bosluk | Non ___ problemi. | ci sono | c'è | Sorun yok.
+bosluk | Hai ___, è vero. | ragione | | Haklısın, doğru.
+kur | Ho sessantatré anni. | Altmış üç yaşındayım.
+kur | In frigorifero non c'è latte. | Buzdolabında süt yok.
+kur | Abbiamo un cane piccolo. | Küçük bir köpeğimiz var.
+dinle | Ho sete, c'è dell'acqua fresca? | Susadım, soğuk su var mı?
+dinle | Nel mio quartiere ci sono due parchi. | Mahallemde iki park var.
+
+=== it-a1-u05 | 5 | -are fiilleri: şimdiki zaman | parlo, parli, parla…
+## Üç fiil grubu
+İtalyanca fiiller mastar sonuna göre üç grupta: -are, -ere, -ire. En kalabalığı -are.
+## -are: parlare
+| Kişi | Ek | parlare |
+| io | -o | parlo |
+| tu | -i | parli |
+| lui / lei | -a | parla |
+| noi | -iamo | parliamo |
+| voi | -ate | parlate |
+| loro | -ano | parlano |
+- Tek bir şimdiki zaman hem "konuşurum" hem "konuşuyorum" demektir.
+- -care / -gare: sertlik korunur → cerchi, paghiamo. -iare: tek i → mangi, studi.
+- parlano'da vurgu başta: PAR-la-no.
+> Abito a Istanbul e lavoro da casa. | İstanbul'da oturuyorum, evden çalışıyorum.
+---
+sec | Io ___ italiano. | parlo | parli; parla | İtalyanca konuşuyorum.
+sec | Tu dove ___? | abiti | abito; abita | Sen nerede oturuyorsun?
+sec | Marco ___ in banca. | lavora | lavoro; lavorano | Marco bankada çalışıyor.
+sec | Noi ___ la pasta. | mangiamo | mangiate; mangiano | Makarna yiyoruz.
+sec | Voi ___ la TV? | guardate | guardiamo; guardano | TV izliyor musunuz?
+sec | I bambini ___ in giardino. | giocano | giochiamo; gioca | Çocuklar bahçede oynuyor.
+bosluk | Io ___ l'italiano ogni giorno. | studio | studiare | Her gün İtalyanca çalışıyorum.
+bosluk | Tu ___ il conto? | paghi | pagare | Hesabı sen mi ödüyorsun?
+bosluk | Mia moglie ___ molto bene. | cucina | cucinare | Eşim çok iyi yemek yapar.
+bosluk | Noi ___ il treno. | aspettiamo | aspettare | Treni bekliyoruz.
+bosluk | Cosa ___ voi? | cercate | cercare | Ne arıyorsunuz?
+bosluk | I miei amici ___ in Italia. | abitano | abitare | Arkadaşlarım İtalya'da oturuyor.
+kur | Ascolto la musica italiana. | İtalyan müziği dinliyorum.
+kur | Parliamo un po' di italiano. | Biraz İtalyanca konuşuyoruz.
+kur | Dove lavori adesso? | Şimdi nerede çalışıyorsun?
+dinle | La mattina cammino nel parco con il cane. | Sabahları köpekle parkta yürüyorum.
+dinle | Ogni sera mia moglie e io guardiamo un film. | Her akşam eşimle bir film izliyoruz.
+
+=== it-a1-u06 | 6 | -ere ve -ire fiilleri | prendo, dormo, capisco
+## -ere: prendere
+| Kişi | prendere | -ire: dormire | -ire (-isc-): capire |
+| io | prendo | dormo | capisco |
+| tu | prendi | dormi | capisci |
+| lui / lei | prende | dorme | capisce |
+| noi | prendiamo | dormiamo | capiamo |
+| voi | prendete | dormite | capite |
+| loro | prendono | dormono | capiscono |
+- -ire fiillerinin bir kısmı -isc- alır (noi / voi hariç): capire, finire, preferire, pulire.
+- Hangisinin -isc- aldığını sözlük notundan öğren.
+- -sco / -sce okunuşu: capisco "kapisko", capisce "kapişe".
+---
+sec | Io ___ un caffè. | prendo | prendi; prende | Bir kahve alıyorum.
+sec | Tu ___ il giornale? | leggi | leggo; legge | Gazete okuyor musun?
+sec | Lui ___ otto ore. | dorme | dormo; dormono | O sekiz saat uyuyor.
+sec | Io non ___. | capisco | capiamo; capisce | Anlamıyorum.
+sec | Noi ___ alle sei. | finiamo | finiscono; finisco | Altıda bitiriyoruz.
+sec | Loro ___ il tè. | preferiscono | preferiamo; preferisce | Onlar çayı tercih ediyor.
+bosluk | Io ___ una lettera a mio figlio. | scrivo | scrivere | Oğluma mektup yazıyorum.
+bosluk | Voi ___ la porta? | aprite | aprire | Kapıyı açıyor musunuz?
+bosluk | Il treno ___ alle nove. | parte | partire | Tren dokuzda kalkıyor.
+bosluk | Mia moglie ___ la casa il sabato. | pulisce | pulire | Eşim cumartesi evi temizler.
+bosluk | Cosa ___ tu? | prendi | prendere | Sen ne alıyorsun?
+bosluk | I ragazzi ___ la musica. | sentono | sentire | Gençler müziği duyuyor.
+kur | Capisco tutto ma parlo poco. | Her şeyi anlıyorum ama az konuşuyorum.
+kur | Leggo un libro ogni mese. | Her ay bir kitap okuyorum.
+dinle | Preferisco il tè, ma prendo anche il caffè. | Çayı tercih ederim ama kahve de içerim.
+dinle | La sera dormo presto e la mattina scrivo. | Akşam erken yatarım, sabah yazarım.
+
+=== it-a1-u07 | 7 | Düzensiz fiiller | andare, fare, venire, stare, volere, potere, dovere
+## En sık düzensizler
+| | andare | fare | venire | stare |
+| io | vado | faccio | vengo | sto |
+| tu | vai | fai | vieni | stai |
+| lui | va | fa | viene | sta |
+| noi | andiamo | facciamo | veniamo | stiamo |
+| voi | andate | fate | venite | state |
+| loro | vanno | fanno | vengono | stanno |
+## Modal fiiller + mastar
+| | volere | potere | dovere |
+| io | voglio | posso | devo |
+| tu | vuoi | puoi | devi |
+| lui | vuole | può | deve |
+| noi | vogliamo | possiamo | dobbiamo |
+| voi | volete | potete | dovete |
+| loro | vogliono | possono | devono |
+> Posso entrare? | Girebilir miyim?
+> Devo andare. | Gitmem lazım.
+- Kibarca istek: voglio yerine vorrei (isterdim).
+---
+sec | Domani ___ a Roma. | vado | vai; va | Yarın Roma'ya gidiyorum.
+sec | Cosa ___ stasera? | fai | fa; faccio | Bu akşam ne yapıyorsun?
+sec | ___ con noi? | Vieni | Vengo; Viene | Bizimle geliyor musun?
+sec | Come ___, signora? | sta | stai; sto | Nasılsınız hanımefendi?
+sec | Io ___ un gelato. | voglio | vuoi; vuole | Bir dondurma istiyorum.
+sec | ___ pagare con la carta? | Posso | Puoi; Possono | Kartla ödeyebilir miyim?
+sec | Noi ___ partire presto. | dobbiamo | devono; dovete | Erken çıkmamız lazım.
+bosluk | Loro ___ al mare in agosto. | vanno | andare | Ağustosta denize gidiyorlar.
+bosluk | Noi ___ una passeggiata. | facciamo | fare | Bir yürüyüş yapıyoruz.
+bosluk | I miei figli ___ a Natale. | vengono | venire | Çocuklarım Noel'de geliyor.
+bosluk | Tu ___ aiutarmi? | puoi | potere | Bana yardım edebilir misin?
+bosluk | Voi cosa ___ bere? | volete | volere | Siz ne içmek istersiniz?
+bosluk | Lei ___ prendere la medicina. | deve | dovere | İlacını alması gerekiyor.
+kur | Vorrei un caffè, per favore. | Bir kahve rica ediyorum.
+kur | Oggi non posso venire. | Bugün gelemem.
+dinle | Stasera facciamo una cena a casa, vieni anche tu? | Bu akşam evde yemek yapıyoruz, sen de gelir misin?
+dinle | Devo andare in farmacia, ma prima faccio la spesa. | Eczaneye gitmem lazım ama önce market alışverişi yapıyorum.
+
+=== it-a1-u08 | 8 | Sıfat uyumu ve iyelik | bello, bella, belli, belle; il mio, la mia
+## Sıfat ismine uyar
+Sıfat ismin cinsiyetine ve sayısına göre değişir ve genelde isimden sonra gelir.
+| | Tekil | Çoğul |
+| eril (-o) | un libro nuovo | libri nuovi |
+| dişil (-a) | una casa nuova | case nuove |
+| -e ile biten (iki cins) | un uomo gentile / una donna gentile | uomini / donne gentili |
+- Bazı sık sıfatlar isimden önce gelir: un bel giorno, una brava persona, un buon caffè.
+- Değişmeyen renkler: blu, rosa, viola.
+## İyelik: artikel + iyelik
+| | Eril | Dişil | Eril çoğul | Dişil çoğul |
+| benim | il mio | la mia | i miei | le mie |
+| senin | il tuo | la tua | i tuoi | le tue |
+| onun / sizin (Lei) | il suo | la sua | i suoi | le sue |
+| bizim | il nostro | la nostra | i nostri | le nostre |
+| sizin | il vostro | la vostra | i vostri | le vostre |
+| onların | il loro | la loro | i loro | le loro |
+- Tekil aile üyesinde artikel düşer: mia moglie, mio figlio. Çoğulda kalır: i miei figli.
+---
+sec | Una macchina ___. | nuova | nuovo; nuove | Yeni bir araba.
+sec | Due libri ___. | vecchi | vecchio; vecchie | İki eski kitap.
+sec | Le ragazze sono ___. | simpatiche | simpatica; simpatici | Kızlar sevimli.
+sec | Una giacca ___. | blu | blua; blue | Lacivert bir ceket.
+sec | ___ moglie è dietista. | Mia | La mia; Mio | Eşim diyetisyen.
+sec | ___ figli abitano all'estero. | I miei | Miei; Le mie | Çocuklarım yurt dışında oturuyor.
+sec | Dov'è ___ macchina? | la tua | il tuo; tua | Araban nerede?
+bosluk | Le case sono ___. | grandi | grande | Evler büyük.
+bosluk | Una camicia ___. | bianca | bianco | Beyaz bir gömlek.
+bosluk | Gli occhi ___. | azzurri | azzurro | Mavi gözler.
+bosluk | ___ casa è piccola ma bella. | La nostra | nostro | Evimiz küçük ama güzel.
+bosluk | Marco e ___ sorella. | sua | suo | Marco ve kız kardeşi.
+kur | Mio figlio è alto e simpatico. | Oğlum uzun boylu ve sevimli.
+kur | Le mie scarpe nuove sono comode. | Yeni ayakkabılarım rahat.
+dinle | La nostra casa ha un giardino piccolo ma molto bello. | Evimizin küçük ama çok güzel bir bahçesi var.
+dinle | I suoi genitori sono anziani ma stanno bene. | Annesiyle babası yaşlı ama iyiler.
+
+=== it-a1-u09 | 9 | Edatlar ve birleşik edatlar | a, in, da, di, su + il = al, nel, dal, del, sul
+## Temel edatlar
+| Edat | Kullanım | Örnek |
+| a | şehir; -e, -de | Vado a Roma. Sono a casa. |
+| in | ülke, bölge, oda; araçla | Vado in Italia, in cucina, in treno. |
+| da | -den; birinin yanına | Vengo da Istanbul. Vado dal medico. |
+| di | -in; -li (memleket) | Il libro di Marco. Sono di Ankara. |
+| su | üzerinde | Sul tavolo. |
+| con / per / tra | ile / için / içinde (süre) | Con te. Per te. Tra dieci minuti. |
+## Edat + belirli artikel birleşir
+| | il | lo | l' | la | i | gli | le |
+| a | al | allo | all' | alla | ai | agli | alle |
+| da | dal | dallo | dall' | dalla | dai | dagli | dalle |
+| di | del | dello | dell' | della | dei | degli | delle |
+| in | nel | nello | nell' | nella | nei | negli | nelle |
+| su | sul | sullo | sull' | sulla | sui | sugli | sulle |
+> Il libro è sul tavolo. | Kitap masanın üstünde.
+> Vado al mercato. | Pazara gidiyorum.
+---
+sec | Abito ___ Istanbul. | a | in; da | İstanbul'da oturuyorum.
+sec | Vado ___ Italia a giugno. | in | a; di | Haziranda İtalya'ya gidiyorum.
+sec | Vengo ___ Turchia. | dalla | della; nella | Türkiye'den geliyorum.
+sec | Il libro è ___ tavolo. | sul | sulla; nel | Kitap masanın üstünde.
+sec | Le chiavi sono ___ borsa. | nella | nel; sulla | Anahtarlar çantada.
+sec | Vado ___ medico. | dal | al; del | Doktora gidiyorum.
+sec | Andiamo ___ cinema. | al | alla; nel | Sinemaya gidelim.
+bosluk | Il latte è ___ frigorifero. | nel | in + il | Süt buzdolabında.
+bosluk | La casa ___ nonni è grande. | dei | di + i | Dedemlerin evi büyük.
+bosluk | Vado ___ stazione. | alla | a + la | İstasyona gidiyorum.
+bosluk | Il gatto dorme ___ divano. | sul | su + il | Kedi kanepede uyuyor.
+bosluk | Torno ___ufficio alle sei. | dall' | da + l' | Ofisten altıda dönüyorum.
+kur | Vado al mercato in bicicletta. | Pazara bisikletle gidiyorum.
+kur | Il cane dorme nel giardino. | Köpek bahçede uyuyor.
+dinle | Domani andiamo dai nonni con i bambini. | Yarın çocuklarla dedemlere gidiyoruz.
+dinle | Il treno per Firenze parte dal binario tre. | Floransa treni üçüncü perondan kalkıyor.
+
+=== it-a1-u10 | 10 | Dönüşlü fiiller ve günlük düzen | mi alzo, ti svegli, si lava
+## Dönüşlü fiil: kişi kendine yapar
+Mastar -si ile biter: alzarsi, svegliarsi, lavarsi, chiamarsi. Fiilden önce dönüşlü zamir gelir.
+| Kişi | Zamir | alzarsi |
+| io | mi | mi alzo |
+| tu | ti | ti alzi |
+| lui / lei | si | si alza |
+| noi | ci | ci alziamo |
+| voi | vi | vi alzate |
+| loro | si | si alzano |
+- Olumsuz: non zamirden önce → Non mi alzo presto.
+- Adını söylerken de dönüşlü: Mi chiamo Behnan.
+## Sıklık sözcükleri
+| sempre | her zaman |
+| di solito | genellikle |
+| spesso | sık sık |
+| a volte | bazen |
+| non … mai | asla |
+> Di solito mi sveglio alle sette. | Genellikle yedide uyanırım.
+---
+sec | Io ___ alzo alle sette. | mi | ti; si | Yedide kalkarım.
+sec | Come ___ chiami? | ti | mi; si | Adın ne?
+sec | Lei ___ chiama Anna. | si | mi; ci | Onun adı Anna.
+sec | Noi ___ riposiamo la domenica. | ci | vi; si | Pazar günü dinleniriz.
+sec | A che ora vi ___? | svegliate | svegliamo; svegliano | Kaçta uyanıyorsunuz?
+sec | Non bevo ___ vino. | mai | sempre; spesso | Hiç şarap içmem.
+bosluk | I bambini si ___ alle otto. | alzano | alzarsi | Çocuklar sekizde kalkar.
+bosluk | Io mi ___ le mani. | lavo | lavarsi | Ellerimi yıkıyorum.
+bosluk | Tu ti ___ in fretta. | vesti | vestirsi | Aceleyle giyiniyorsun.
+bosluk | Mio figlio si ___ Emre. | chiama | chiamarsi | Oğlumun adı Emre.
+bosluk | Di ___ faccio colazione alle otto. | solito | | Genellikle sekizde kahvaltı yaparım.
+kur | La domenica mi riposo a casa. | Pazar günü evde dinlenirim.
+kur | Non mi sveglio mai tardi. | Asla geç uyanmam.
+dinle | Mi alzo, faccio la doccia e poi porto fuori il cane. | Kalkıyorum, duş alıyorum, sonra köpeği gezdiriyorum.
+dinle | Di solito ci addormentiamo verso le undici. | Genellikle on bire doğru uykuya dalarız.
+
+=== it-a1-u11 | 11 | Saat, tarih ve sayılar | Che ore sono? Sono le tre e mezza.
+## Saat
+| Soru / cevap | Türkçe |
+| Che ore sono? / Che ora è? | Saat kaç? |
+| È l'una. | Saat bir. |
+| Sono le tre. | Saat üç. |
+| Sono le tre e un quarto. | Üçü çeyrek geçiyor. |
+| Sono le tre e mezza. | Üç buçuk. |
+| Sono le quattro meno un quarto. | Dörde çeyrek var. |
+| È mezzogiorno / mezzanotte. | Öğle / gece yarısı. |
+- "Saat kaçta?" A che ora? → Alle otto, all'una.
+## Tarih
+- Ayın ilk günü primo, öbürleri düz sayı: il primo maggio, il due giugno.
+- Gün ve ay küçük harfle yazılır: lunedì 3 marzo.
+> Oggi è il quindici dicembre. | Bugün on beş aralık.
+## Sayı oluşumu
+- venti + uno → ventuno, venti + otto → ventotto (sesli düşer).
+- cento, mille → duemila (çoğul -mila).
+---
+sec | Che ore ___? | sono | è; ha | Saat kaç?
+sec | ___ l'una. | È | Sono; Ha | Saat bir.
+sec | Sono le cinque e ___. | mezza | metà; mezzo giorno | Beş buçuk.
+sec | Il film comincia ___ nove. | alle | a; le | Film dokuzda başlıyor.
+sec | Il mio compleanno è ___ ottobre. | a | nel; da | Doğum günüm ekimde.
+sec | Oggi è ___ maggio. | il primo | il uno; primo | Bugün bir mayıs.
+bosluk | Sono le sei e un ___. | quarto | | Altıyı çeyrek geçiyor.
+bosluk | Sono le otto ___ dieci. | meno | | Sekize on var.
+bosluk | Ci vediamo ___una. | all' | a + l' | Saat birde görüşürüz.
+bosluk | Ho ___ anni. | ventotto | venti + otto | Yirmi sekiz yaşındayım.
+bosluk | Costa ___ euro. | duemila | due + mille | İki bin avro.
+kur | Il treno parte alle dieci e mezza. | Tren on buçukta kalkıyor.
+kur | Oggi è lunedì tre marzo. | Bugün 3 Mart pazartesi.
+dinle | Scusi, che ore sono? — Sono le quattro meno un quarto. | Affedersiniz, saat kaç? — Dörde çeyrek var.
+dinle | Il negozio è aperto dalle nove alle tredici. | Dükkân dokuzdan on üçe kadar açık.
+
+=== it-a1-u12 | 12 | Mi piace ve sevmek | mi piace il caffè, mi piacciono i libri
+## Piacere: "hoşuma gidiyor"
+İtalyancada sevilen şey öznedir; kişi "bana, sana" ile söylenir.
+| Kime | Tekil / mastar | Çoğul |
+| bana | mi piace | mi piacciono |
+| sana | ti piace | ti piacciono |
+| ona (erkek) | gli piace | gli piacciono |
+| ona (kadın), size (Lei) | le piace | le piacciono |
+| bize | ci piace | ci piacciono |
+| size | vi piace | vi piacciono |
+| onlara | gli piace | gli piacciono |
+- Mastarla hep tekil: Mi piace viaggiare.
+- Olumsuz: Non mi piace il freddo.
+- İsimle: A Marco piace il calcio. A me piace, a te?
+> Mi piacciono i film italiani. | İtalyan filmlerini severim.
+> Anche a me! / Neanche a me. | Ben de! / Ben de değil.
+---
+sec | Mi ___ la pizza. | piace | piacciono; piaci | Pizzayı severim.
+sec | Mi ___ i gatti. | piacciono | piace; piaccio | Kedileri severim.
+sec | Ti ___ viaggiare? | piace | piacciono; piaci | Seyahat etmeyi sever misin?
+sec | A mia moglie ___ i fiori. | piacciono | piace; piacere | Eşim çiçekleri sever.
+sec | A Marco? Sì, ___ piace il calcio. | gli | le; mi | Marco mu? Evet, futbolu sever.
+sec | Signora, ___ piace Roma? | le | gli; ti | Hanımefendi, Roma'yı beğendiniz mi?
+bosluk | Non mi ___ il freddo. | piace | piacere | Soğuğu sevmem.
+bosluk | ___ piacciono le canzoni italiane. | Ci | noi | İtalyan şarkılarını severiz.
+bosluk | A Marco ___ cucinare. | piace | piacere | Marco yemek yapmayı sever.
+bosluk | Vi ___ questi dolci? | piacciono | piacere | Bu tatlıları sevdiniz mi?
+bosluk | — Mi piace il mare. — Anche a ___! | me | | — Denizi severim. — Ben de!
+kur | Mi piace molto camminare la mattina. | Sabahları yürümeyi çok severim.
+kur | Non mi piacciono i film tristi. | Hüzünlü filmleri sevmem.
+dinle | A mio figlio piace la musica, a me piacciono i libri. | Oğlum müziği sever, ben kitapları severim.
+dinle | Ti piace la cucina italiana? — Sì, moltissimo! | İtalyan mutfağını sever misin? — Evet, çok!
+
+=== it-a1-u13 | 13 | Passato prossimo: giriş | ho mangiato, sono andato
+## Geçmiş zaman: avere / essere + geçmiş ortaç
+| Mastar | Ortaç |
+| -are: parlare | parlato |
+| -ere: vendere | venduto |
+| -ire: dormire | dormito |
+- Fiillerin çoğu avere alır: Ho mangiato, hai dormito, abbiamo parlato.
+- Hareket ve durum değişikliği (andare, venire, partire, arrivare, tornare, uscire, restare) ve dönüşlüler essere alır.
+- Essere ile ortaç özneye uyar: Marco è andato, Anna è andata, siamo andati.
+## Sık düzensiz ortaçlar
+| fare → fatto | prendere → preso |
+| vedere → visto | leggere → letto |
+| scrivere → scritto | bere → bevuto |
+| aprire → aperto | essere → stato |
+> Ieri ho visto un bel film. | Dün güzel bir film izledim.
+> Mia moglie è tornata tardi. | Eşim geç döndü.
+---
+sec | Ieri ___ mangiato la pizza. | ho | sono; hai | Dün pizza yedim.
+sec | Marco ___ andato a Roma. | è | ha; sono | Marco Roma'ya gitti.
+sec | Anna è ___ ieri. | arrivata | arrivato; arrivati | Anna dün geldi.
+sec | Noi ___ dormito bene. | abbiamo | siamo; avete | İyi uyuduk.
+sec | Ieri sera ___ uscito con gli amici. | sono | ho; è stato | Dün akşam arkadaşlarla çıktım.
+sec | Hai ___ il giornale? | letto | leggito; leggiuto | Gazeteyi okudun mu?
+bosluk | Ho ___ un caffè. | preso | prendere | Bir kahve aldım.
+bosluk | Cosa hai ___ ieri? | fatto | fare | Dün ne yaptın?
+bosluk | Abbiamo ___ un bel film. | visto | vedere | Güzel bir film izledik.
+bosluk | I miei figli sono ___ a casa. | tornati | tornare | Çocuklarım eve döndü.
+bosluk | Ho ___ una lettera. | scritto | scrivere | Bir mektup yazdım.
+bosluk | Mia moglie è ___ in Italia. | stata | essere | Eşim İtalya'da bulundu.
+kur | Ieri ho lavorato tutto il giorno. | Dün bütün gün çalıştım.
+kur | Siamo andati al mare in agosto. | Ağustosta denize gittik.
+dinle | Sabato abbiamo fatto una passeggiata e poi abbiamo mangiato fuori. | Cumartesi yürüyüş yaptık, sonra dışarıda yedik.
+dinle | Sono arrivato a Roma alle dieci e ho preso un taxi. | Saat onda Roma'ya vardım ve taksiye bindim.

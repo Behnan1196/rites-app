@@ -1,10 +1,10 @@
-// Rusça (P-138; `docs/dil-ogrenimi.md`): Programlar → Rusça. P-147: kurs düzeni. Seviye (A1 · tamamlanan
+// Dil kursu (P-138; `docs/dil-ogrenimi.md`): Programlar → Rusça / İtalyanca (P-150, `?dil=it`). P-147: kurs düzeni. Seviye (A1 · tamamlanan
 // üniteler), üniteler (bilgi kartı ve alıştırmalar), Sözlük, Dinle ve anla. Kelime paketleri ve üniteler
 // sunucudan kendiliğinden iner (P-146); oturum açıksa yıldızlar ve ünite sonuçları kişinin kendi
 // sunucu satırlarına yazılır.
 
 import Ionicons from '@expo/vector-icons/Ionicons';
-import { router } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { Pressable, StyleSheet, View } from 'react-native';
 
 import { dinlemeListesiniKur } from '@/bilesen/dil/dinlemeListesi';
@@ -14,7 +14,7 @@ import { EkranKabi } from '@/bilesen/EkranKabi';
 import { Bolum } from '@/bilesen/Secim';
 import { olcu, renk } from '@/bilesen/tema';
 import { Yazi } from '@/bilesen/Yazi';
-import type { DilKodu } from '@/mantik/dil';
+import { DIL_ADI, dilKodu, type DilKodu } from '@/mantik/dil';
 import {
   dinlemeOgeleri,
   karistir,
@@ -30,9 +30,9 @@ import { uniteler } from '@/veri/dilKurs';
 import { useSorgu } from '@/veri/kancalar';
 import { useBugun } from '@/veri/useBugun';
 
-const DIL: DilKodu = 'ru';
-
-export default function Rusca() {
+export default function DilEkrani() {
+  const { dil } = useLocalSearchParams<{ dil?: string }>();
+  const DIL = dilKodu(dil);
   const bugun = useBugun();
   const liste = useSorgu(['dil'], (o) => kelimeler(o, DIL), []);
   const uniteListesi = useSorgu(['dil'], (o) => uniteler(o, DIL), []);
@@ -48,11 +48,11 @@ export default function Rusca() {
 
   const hepsiniDinle = () => {
     dinlemeListesiniKur(karistir(dinlemeOgeleri(sozluk)), 'Bütün sözlük');
-    router.push('/dil/calis?mod=dinle');
+    router.push(`/dil/calis?mod=dinle&dil=${DIL}`);
   };
 
   return (
-    <EkranKabi geri="Programlar" baslik="Rusça" altBaslik="Kurs gibi: üniteler, sözlük, dinleme.">
+    <EkranKabi geri="Programlar" baslik={DIL_ADI[DIL]} altBaslik="Kurs gibi: üniteler, sözlük, dinleme.">
       {bos && (
         <Bolum style={stiller.bolum}>
           {icerik.hata && !icerik.kuruluyor ? (
@@ -86,7 +86,7 @@ export default function Rusca() {
               </View>
             </View>
             {seviyeUniteleri.map((u) => (
-              <UniteSatiri key={u.id} u={u} siradaki={siradaki?.id === u.id} bugun={bugun} />
+              <UniteSatiri key={u.id} u={u} siradaki={siradaki?.id === u.id} bugun={bugun} dil={DIL} />
             ))}
           </View>
         );
@@ -98,7 +98,7 @@ export default function Rusca() {
             simge="book-outline"
             baslik="Sözlük"
             alt={[`${sozluk.length} kelime`, yildizli > 0 && `★ ${yildizli}`].filter(Boolean).join(' · ')}
-            onPress={() => router.push('/yasam/dil/kelimeler')}
+            onPress={() => router.push(`/yasam/dil/kelimeler?dil=${DIL}`)}
           />
           <Satir
             simge="headset-outline"
@@ -112,7 +112,7 @@ export default function Rusca() {
   );
 }
 
-function UniteSatiri({ u, siradaki, bugun }: { u: Unite; siradaki: boolean; bugun: Gun }) {
+function UniteSatiri({ u, siradaki, bugun, dil }: { u: Unite; siradaki: boolean; bugun: Gun; dil: DilKodu }) {
   const bitti = u.tamam !== null;
   const durum = bitti
     ? `Tamamlandı · ${u.dogru}/${u.toplam} · ${goreliTarih(u.tamam ?? bugun, bugun)}`
@@ -121,7 +121,7 @@ function UniteSatiri({ u, siradaki, bugun }: { u: Unite; siradaki: boolean; bugu
       : '';
   return (
     <Pressable
-      onPress={() => router.push(`/yasam/dil/unite/${u.id}`)}
+      onPress={() => router.push(`/yasam/dil/unite/${u.id}?dil=${dil}`)}
       accessibilityRole="button"
       accessibilityLabel={`Ünite ${u.sira}: ${u.baslik}. ${durum}`}
       style={({ pressed }) => [stiller.unite, siradaki && stiller.uniteSiradaki, pressed && { opacity: 0.75 }]}

@@ -1,0 +1,27 @@
+# Boş zaman ve kültür
+tempo libero | boş zaman | isim | e | Cosa fai nel tempo libero? | Boş zamanında ne yaparsın?
+musica | müzik | isim | d | Ascolto la musica. | Müzik dinliyorum.
+canzone | şarkı | isim | d | Una bella canzone. | Güzel bir şarkı.
+film | film | isim | e | Guardiamo un film. | Bir film izleyelim. | değişmez
+cinema | sinema | isim | e | Andiamo al cinema. | Sinemaya gidelim. | değişmez
+teatro | tiyatro | isim | e | Stasera vado a teatro. | Bu akşam tiyatroya gidiyorum.
+concerto | konser | isim | e | Un concerto di musica classica. | Klasik müzik konseri.
+sport | spor | isim | e | Faccio sport. | Spor yapıyorum. | değişmez
+calcio | futbol | isim | e | Guardi il calcio? | Futbol izler misin?
+palestra | spor salonu | isim | d | Vado in palestra. | Spor salonuna gidiyorum.
+partita | maç | isim | d | La partita comincia alle otto. | Maç sekizde başlıyor.
+gioco | oyun | isim | e | Un gioco di carte. | Bir kâğıt oyunu.
+foto | fotoğraf | isim | d | Facciamo una foto! | Bir fotoğraf çekelim! | değişmez
+festa | parti; bayram | isim | d | Una festa di compleanno. | Doğum günü partisi.
+giornale | gazete | isim | e | Leggo il giornale. | Gazete okuyorum.
+arte | sanat | isim | d | L'arte italiana. | İtalyan sanatı.
+passeggiata | yürüyüş, gezinti | isim | d | Facciamo una passeggiata. | Bir yürüyüş yapalım.
+viaggiare | seyahat etmek | fiil | | Mi piace viaggiare. | Seyahat etmeyi severim.
+ascoltare | dinlemek | fiil | | Ascolto un podcast. | Bir podcast dinliyorum.
+guardare | bakmak, izlemek | fiil | | Guardo la TV. | TV izliyorum.
+giocare | oynamak | fiil | | Giochiamo a carte. | Kâğıt oynuyoruz.
+ballare | dans etmek | fiil | | Balliamo! | Dans edelim!
+cantare | şarkı söylemek | fiil | | Canta molto bene. | Çok güzel şarkı söylüyor.
+nuotare | yüzmek | fiil | | Nuoto in piscina. | Havuzda yüzüyorum.
+camminare | yürümek | fiil | | Cammino ogni mattina. | Her sabah yürürüm.
+suonare | çalmak (enstrüman) | fiil | | Suono la chitarra. | Gitar çalıyorum.

@@ -1,5 +1,6 @@
 import {
   anahtar,
+  dilKodu,
   kurulacakPaketler,
   dinlemeMetni,
   dinlemeSayilari,
@@ -69,6 +70,18 @@ describe('Yazım (P-138)', () => {
     const r = harfKarsilastir('малак', 'молоко́');
     expect(r.harfler.map((h) => h.dogru)).toEqual([true, false, true, false, true]);
     expect(r.eksik).toBe(1);
+  });
+
+  it('İtalyanca (P-150): à, è imleri karşılaştırmada sayılmaz; й ve yazılan biçim kalır', () => {
+    expect(sade('Perché? Già!')).toBe('perche gia');
+    expect(yaziDogruMu('citta', 'città')).toBe(true);
+    expect(yaziDogruMu("l'amico", "L'amico")).toBe(true);
+    expect(vurgusuz('città')).toBe('città');
+    expect(sade('чай')).toBe('чай');
+    expect(harfKarsilastir('perche', 'perché').harfler.every((h) => h.dogru)).toBe(true);
+    expect(dilKodu('it')).toBe('it');
+    expect(dilKodu('fr')).toBe('ru');
+    expect(dilKodu(undefined)).toBe('ru');
   });
 });
 

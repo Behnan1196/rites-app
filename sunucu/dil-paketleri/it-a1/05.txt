@@ -1,0 +1,24 @@
+# Meslekler
+lavoro | iş | isim | e | Cerco lavoro. | İş arıyorum.
+medico | doktor | isim | e | Il medico è bravo. | Doktor iyi.
+dottore | doktor | isim | e | Buongiorno, dottore! | Günaydın doktor! | kadın: dottoressa
+infermiere | hemşire | isim | e | L'infermiere è gentile. | Hemşire nazik. | kadın: infermiera
+insegnante | öğretmen | isim | e | Mia sorella è insegnante. | Kız kardeşim öğretmen. | kadın için de
+professore | öğretmen, profesör | isim | e | Il professore spiega bene. | Öğretmen iyi anlatıyor. | kadın: professoressa
+ingegnere | mühendis | isim | e | Ero ingegnere. | Mühendistim.
+avvocato | avukat | isim | e | Ho bisogno di un avvocato. | Bir avukata ihtiyacım var.
+cuoco | aşçı | isim | e | Il cuoco prepara la cena. | Aşçı akşam yemeğini hazırlıyor. | kadın: cuoca
+cameriere | garson | isim | e | Cameriere, il conto! | Garson, hesap! | kadın: cameriera
+commesso | tezgâhtar | isim | e | Il commesso è gentile. | Tezgâhtar nazik.
+autista | şoför | isim | e | L'autista guida l'autobus. | Şoför otobüsü kullanıyor. | kadın için de
+poliziotto | polis | isim | e | Chiedi a un poliziotto. | Bir polise sor.
+studente | öğrenci | isim | e | Sono uno studente di italiano. | İtalyanca öğrencisiyim. | kadın: studentessa
+pensionato | emekli | isim | e | Sono pensionato. | Emekliyim. | kadın: pensionata
+programmatore | programcı | isim | e | Ero programmatore. | Programcıydım.
+giornalista | gazeteci | isim | e | Lei è giornalista. | O gazeteci. | kadın için de
+attore | oyuncu | isim | e | È un attore famoso. | Ünlü bir oyuncu. | kadın: attrice
+cantante | şarkıcı | isim | e | La cantante è brava. | Şarkıcı yetenekli.
+farmacista | eczacı | isim | e | Chiedo al farmacista. | Eczacıya soruyorum.
+ufficio | ofis, büro | isim | e | Lavoro in ufficio. | Ofiste çalışıyorum.
+azienda | şirket | isim | d | Lavora in una grande azienda. | Büyük bir şirkette çalışıyor.
+collega | iş arkadaşı | isim | e | È un mio collega. | O bir iş arkadaşım.

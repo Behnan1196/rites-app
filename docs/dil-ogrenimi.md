@@ -121,6 +121,14 @@ Aralıklı tekrarın yerine kurs: **seviye → ünite → bilgi kartı + alışt
 - **İçerik:** üniteler `dil_unite` (kural metni), alıştırmalar `dil_alistirma`; kelimeler eskisi gibi `dil_paket_kelime`, `konu` sütununda konu. Yeni ya da değişen içerik kendiliğinden iner (P-146).
 - **A2:** aynı düzen, ikinci seviye.
 
+## 12. İtalyanca (P-150)
+
+Rusçayla aynı düzen, ayrı dil (`dil = 'it'`): Programlar → İtalyanca → A1 üniteleri, Sözlük, Dinle ve anla.
+
+- **İçerik:** 13 ünite (208 alıştırma), 613 kelime, aynı 20 konu. Ünite sırası "Profilo della lingua italiana" A1 dilbilgisine göre (kararlar.md, P-150).
+- **Farklar:** cins yalnız eril / dişil; sıralama A–Z; telefonun İtalyanca sesi (it-IT); klavye ipucu "à, è gibi imler gerekmez"; yazımda imler sayılmaz.
+- **Ölçü:** Rusçayla yan yana ilerleme (ünite sayısı, yıldızlar) kendini değerlendirmek için; Claude dil başına okur.
+
 ## Açık sorular
 
 - Yazmada yanlış cevap verilince "Aslında biliyordum" diye düzeltme olsun mu?

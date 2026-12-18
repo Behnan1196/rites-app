@@ -1,5 +1,5 @@
 // Programlar (eski Yaşam Tarzım; pilot 20 Ekim, P-133): Programlarım (uygulananlar, sonra
-// öbürleri), Rusça (P-138), Rites önerileri, Kütüphanem. P-133: yaşam alanları kalktı.
+// öbürleri), Rusça (P-138) ve İtalyanca (P-150), Rites önerileri, Kütüphanem. P-133: yaşam alanları kalktı.
 
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { router } from 'expo-router';
@@ -13,6 +13,7 @@ import { Yazi } from '@/bilesen/Yazi';
 import { ProgramSatiri } from '@/bilesen/yasam/parcalar';
 import { useProgramFormu } from '@/bilesen/yasam/ProgramFormu';
 import { useProgramlar } from '@/bilesen/yasam/useProgramlar';
+import { DIL_ADI, DILLER, type DilKodu } from '@/mantik/dil';
 import { SEVIYE_ADI, seviyeOzeti, siradakiUnite } from '@/mantik/dilKurs';
 import { kutuphaneSayiMetni } from '@/mantik/kutuphane';
 import { yildizMetni } from '@/mantik/program';
@@ -26,16 +27,6 @@ const OBURLERI_EN_COK = 3;
 export default function Programlar() {
   const { yukleniyor, ozetler } = useProgramlar();
   const kayitSayisi = useSorgu(['kutuphane', 'plan'], (o) => kutuphaneSayisi(o), []);
-  // P-147: Rusça kurs gibi; sıradaki ünite.
-  const ruscaUniteleri = useSorgu(['dil'], (o) => uniteler(o, 'ru'), []).veri ?? [];
-  const siradaki = siradakiUnite(ruscaUniteleri);
-  const ruscaOzet = seviyeOzeti(ruscaUniteleri);
-  const ruscaMetni =
-    ruscaUniteleri.length === 0
-      ? 'Kurs gibi: üniteler, sözlük, dinleme'
-      : siradaki
-        ? `${SEVIYE_ADI[siradaki.seviye] ?? siradaki.seviye} · Sıradaki: ${siradaki.sira}. ${siradaki.baslik}`
-        : `${ruscaOzet.tamam} / ${ruscaOzet.toplam} ünite tamamlandı`;
   const programFormu = useProgramFormu((id) => router.push({ pathname: '/yasam/program/[id]', params: { id } }));
 
   const uygulananlar = ozetler.filter((o) => o.durum === 'uygulaniyor');
@@ -102,22 +93,10 @@ export default function Programlar() {
           )}
           <Dugme tur="vurgu" etiket="+ Yeni program" onPress={() => programFormu.ac({ tur: 'yeni' })} />
 
-          {/* P-138: dil öğrenimi. */}
-          <Pressable
-            onPress={() => router.push('/yasam/dil')}
-            accessibilityRole="button"
-            accessibilityLabel={`Rusça, ${ruscaMetni}`}
-            style={({ pressed }) => [stiller.kutuphane, pressed && { opacity: 0.75 }]}
-          >
-            <View style={stiller.kutuphaneSimge}>
-              <Ionicons name="language-outline" size={22} color={renk.ana} />
-            </View>
-            <View style={stiller.esnek}>
-              <Yazi tur="kartBasligi">Rusça</Yazi>
-              <Yazi tur="ikincil">{ruscaMetni}</Yazi>
-            </View>
-            <Ionicons name="chevron-forward" size={20} color={renk.soluk} />
-          </Pressable>
+          {/* P-138: dil öğrenimi; P-150: İtalyanca da. */}
+          {DILLER.map((d) => (
+            <DilSatiri key={d} dil={d} />
+          ))}
 
           {/* P-79: öneriler Kütüphanem'den ayrı. */}
           <Pressable
@@ -155,6 +134,36 @@ export default function Programlar() {
 
       {programFormu.oge}
     </EkranKabi>
+  );
+}
+
+/** Programlar'da bir dil kursunun satırı: sıradaki ünite ya da tamamlanan sayısı. */
+function DilSatiri({ dil }: { dil: DilKodu }) {
+  const hepsi = useSorgu(['dil'], (o) => uniteler(o, dil), [dil]).veri ?? [];
+  const siradaki = siradakiUnite(hepsi);
+  const ozet = seviyeOzeti(hepsi);
+  const metin =
+    hepsi.length === 0
+      ? 'Kurs gibi: üniteler, sözlük, dinleme'
+      : siradaki
+        ? `${SEVIYE_ADI[siradaki.seviye] ?? siradaki.seviye} · Sıradaki: ${siradaki.sira}. ${siradaki.baslik}`
+        : `${ozet.tamam} / ${ozet.toplam} ünite tamamlandı`;
+  return (
+    <Pressable
+      onPress={() => router.push(`/yasam/dil?dil=${dil}`)}
+      accessibilityRole="button"
+      accessibilityLabel={`${DIL_ADI[dil]}, ${metin}`}
+      style={({ pressed }) => [stiller.kutuphane, pressed && { opacity: 0.75 }]}
+    >
+      <View style={stiller.kutuphaneSimge}>
+        <Ionicons name="language-outline" size={22} color={renk.ana} />
+      </View>
+      <View style={stiller.esnek}>
+        <Yazi tur="kartBasligi">{DIL_ADI[dil]}</Yazi>
+        <Yazi tur="ikincil">{metin}</Yazi>
+      </View>
+      <Ionicons name="chevron-forward" size={20} color={renk.soluk} />
+    </Pressable>
   );
 }
 

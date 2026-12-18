@@ -65,7 +65,7 @@ export function KuralGorunumu({ kural, dil }: { kural: string; dil: DilKodu }) {
               >
                 <Ionicons name="volume-medium-outline" size={20} color={renk.ana} />
                 <View style={stiller.esnek}>
-                  <RusYazi boyut={18} accessibilityLanguage="ru">
+                  <RusYazi boyut={18} accessibilityLanguage={dil}>
                     {b.ru}
                   </RusYazi>
                   {!!b.tr && <Yazi tur="ikincil">{b.tr}</Yazi>}

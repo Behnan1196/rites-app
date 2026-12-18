@@ -1,0 +1,41 @@
+# Nitelikler ve renkler
+grande | büyük | sıfat | | Una casa grande. | Büyük bir ev.
+piccolo | küçük | sıfat | | Un cane piccolo. | Küçük bir köpek.
+nuovo | yeni | sıfat | | Una macchina nuova. | Yeni bir araba.
+vecchio | eski; yaşlı | sıfat | | Un vecchio amico. | Eski bir arkadaş.
+giovane | genç | sıfat | | È ancora giovane. | Hâlâ genç.
+bello | güzel | sıfat | | Che bella giornata! | Ne güzel bir gün!
+brutto | çirkin; kötü | sıfat | | Che brutto tempo! | Ne kötü hava!
+buono | iyi | sıfat | | È un buon libro. | İyi bir kitap. | isimden önce: buon
+cattivo | kötü | sıfat | | Un cattivo odore. | Kötü bir koku.
+lungo | uzun | sıfat | | Una strada lunga. | Uzun bir yol.
+corto | kısa | sıfat | | Capelli corti. | Kısa saç.
+alto | uzun boylu; yüksek | sıfat | | Mio figlio è alto. | Oğlum uzun boylu.
+basso | kısa boylu; alçak | sıfat | | Il tavolo è basso. | Masa alçak.
+felice | mutlu | sıfat | | Sono felice. | Mutluyum.
+triste | üzgün | sıfat | | Perché sei triste? | Neden üzgünsün?
+contento | memnun | sıfat | | Sono contento di vederti. | Seni gördüğüme sevindim.
+simpatico | sevimli, cana yakın | sıfat | | È molto simpatica. | Çok cana yakın. | çoğul: simpatici
+gentile | nazik | sıfat | | Grazie, sei gentile. | Teşekkürler, naziksin.
+bravo | iyi, becerikli | sıfat | | Bravo! | Aferin!
+importante | önemli | sıfat | | È molto importante. | Çok önemli.
+pieno | dolu | sıfat | | Il bicchiere è pieno. | Bardak dolu.
+vuoto | boş | sıfat | | La bottiglia è vuota. | Şişe boş.
+pulito | temiz | sıfat | | La casa è pulita. | Ev temiz.
+sporco | kirli | sıfat | | Le mani sono sporche. | Eller kirli.
+veloce | hızlı | sıfat | | Un treno veloce. | Hızlı bir tren.
+lento | yavaş | sıfat | | Parla lento, per favore. | Yavaş konuş lütfen.
+ultimo | son | sıfat | | L'ultimo treno. | Son tren.
+stesso | aynı | sıfat | | La stessa cosa. | Aynı şey.
+colore | renk | isim | e | Di che colore è? | Ne renk?
+bianco | beyaz | sıfat | | Vino bianco. | Beyaz şarap. | çoğul: bianchi
+nero | siyah | sıfat | | Un gatto nero. | Siyah bir kedi.
+rosso | kırmızı | sıfat | | Una mela rossa. | Kırmızı bir elma.
+verde | yeşil | sıfat | | Gli occhi verdi. | Yeşil gözler.
+azzurro | mavi (açık) | sıfat | | Il cielo azzurro. | Mavi gökyüzü.
+blu | lacivert, mavi | sıfat | | Una giacca blu. | Lacivert bir ceket. | değişmez
+giallo | sarı | sıfat | | Un fiore giallo. | Sarı bir çiçek.
+grigio | gri | sıfat | | Una giornata grigia. | Gri bir gün.
+marrone | kahverengi | sıfat | | Scarpe marroni. | Kahverengi ayakkabı.
+rosa | pembe | sıfat | | Una camicia rosa. | Pembe bir gömlek. | değişmez
+arancione | turuncu | sıfat | | Un'arancia è arancione. | Portakal turuncudur.

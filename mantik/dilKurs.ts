@@ -165,6 +165,11 @@ export type SozlukSirasi = 'harf' | 'tur' | 'konu';
 
 export const SOZLUK_SIRASI_ADI: Record<SozlukSirasi, string> = { harf: 'А–Я', tur: 'Tür', konu: 'Konu' };
 
+/** Sözlükte harf sırası düğmesinin adı. */
+export function harfSirasiAdi(dil: DilKodu): string {
+  return dil === 'ru' ? 'А–Я' : 'A–Z';
+}
+
 /** Kendi eklediği kelimelerin paketi. */
 export const BENIM_KELIMELERIM = 'Benim kelimelerim';
 
@@ -189,7 +194,7 @@ function turkceKucuk(metin: string): string {
   return metin.toLocaleLowerCase('tr');
 }
 
-/** Rusçada (vurgusuz, ё = е) ya da Türkçe anlamda geçenler. */
+/** Öğrenilen dilde (vurgusuz, ё = е, è = e) ya da Türkçe anlamda geçenler. */
 export function sozlukAra(kelimeler: readonly Kelime[], aranan: string): Kelime[] {
   const a = aranan.trim();
   if (!a) return [...kelimeler];

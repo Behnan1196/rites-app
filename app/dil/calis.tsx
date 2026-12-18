@@ -1,11 +1,11 @@
 // Dil alıştırmaları (P-147; `docs/dil-ogrenimi.md` §11). `?unite=<id>`: ünitenin alıştırmaları sırayla
 // (boşluğu doldur · doğru biçimi seç · cümleyi kur · dinle ve anla); bitince "9/12 doğru", ünite
 // tamamlandı, yanlışlar yeniden çalışılabilir. `?mod=dinle`: Sözlük'ten gelen örnek cümleler kart kart,
-// yazısız; Göster → Rusçası ve Türkçesi; Anladım / Anlamadım. (P-138–P-146'daki aralıklı tekrar yerine.)
+// yazısız; Göster → cümle ve Türkçesi; P-150: `dil` (ru, it); Anladım / Anlamadım. (P-138–P-146'daki aralıklı tekrar yerine.)
 
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { router, useLocalSearchParams } from 'expo-router';
-import { useEffect, useRef, useState } from 'react';
+import { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
@@ -17,7 +17,7 @@ import { ACILIS_BEKLEMESI, sesiDurdur, sesVarMi, seslendir } from '@/bilesen/dil
 import { Dugme } from '@/bilesen/Dugme';
 import { olcu, renk } from '@/bilesen/tema';
 import { Yazi } from '@/bilesen/Yazi';
-import { BOSLUK, harfKarsilastir, yaziDogruMu, type DilKodu } from '@/mantik/dil';
+import { BOSLUK, dilKodu, harfKarsilastir, yaziDogruMu, type DilKodu } from '@/mantik/dil';
 import {
   ALISTIRMA_ADI,
   doluAlistirma,
@@ -33,7 +33,13 @@ import { useSorgu } from '@/veri/kancalar';
 import { useBugun } from '@/veri/useBugun';
 import { useVeri } from '@/veri/VeriSaglayici';
 
-const DIL: DilKodu = 'ru';
+/** P-150: çalışılan dil (adresteki `dil`); kartlar seslendirmede kullanır. */
+const DilBaglami = createContext<DilKodu>('ru');
+
+const KLAVYE_IPUCU: Record<DilKodu, string> = {
+  ru: 'Klavyeyi 🌐 ile Rusçaya çevir. Vurgu işareti gerekmez.',
+  it: 'à, è gibi imler gerekmez.',
+};
 
 /** Dinlemede cümlenin hangi kelimeden geldiği (Göster'de altında). */
 type Gorev = Alistirma & { kelime?: string; kelimeAnlam?: string };
@@ -43,7 +49,8 @@ export default function Alistirmalar() {
   const bugun = useBugun();
   const ust = useSafeAreaInsets();
   const oturum = useOturum();
-  const { unite: uniteId, mod } = useLocalSearchParams<{ unite?: string; mod?: string }>();
+  const { unite: uniteId, mod, dil } = useLocalSearchParams<{ unite?: string; mod?: string; dil?: string }>();
+  const DIL = dilKodu(dil);
   const dinleModu = mod === 'dinle';
   const liste = useSorgu(['dil'], (o) => uniteler(o, DIL), []);
   const unite = uniteId ? (liste.veri ?? []).find((u) => u.id === uniteId) : undefined;
@@ -112,97 +119,99 @@ export default function Alistirmalar() {
   };
 
   return (
-    <View style={[stiller.kap, { paddingTop: ust.top + 8 }]}>
-      <View style={stiller.ustCubuk}>
-        <Pressable
-          onPress={() => router.back()}
-          accessibilityRole="button"
-          accessibilityLabel="Kapat"
-          hitSlop={10}
-          style={stiller.kapat}
-        >
-          <Ionicons name="close" size={28} color={renk.yazi} />
-        </Pressable>
-        <Yazi tur="kartBasligi" style={stiller.esnek} numberOfLines={1}>
-          {baslik}
-        </Yazi>
-        {!bitti && toplam > 0 && <Yazi tur="ikincil">{`${Math.min(sira + 1, toplam)} / ${toplam}`}</Yazi>}
-        {!!unite?.kural && (
+    <DilBaglami.Provider value={DIL}>
+      <View style={[stiller.kap, { paddingTop: ust.top + 8 }]}>
+        <View style={stiller.ustCubuk}>
           <Pressable
-            onPress={() => setKuralAcik(true)}
+            onPress={() => router.back()}
             accessibilityRole="button"
-            accessibilityLabel="Bilgi kartı"
-            hitSlop={8}
+            accessibilityLabel="Kapat"
+            hitSlop={10}
             style={stiller.kapat}
           >
-            <Ionicons name="book-outline" size={24} color={renk.ana} />
+            <Ionicons name="close" size={28} color={renk.yazi} />
           </Pressable>
-        )}
+          <Yazi tur="kartBasligi" style={stiller.esnek} numberOfLines={1}>
+            {baslik}
+          </Yazi>
+          {!bitti && toplam > 0 && <Yazi tur="ikincil">{`${Math.min(sira + 1, toplam)} / ${toplam}`}</Yazi>}
+          {!!unite?.kural && (
+            <Pressable
+              onPress={() => setKuralAcik(true)}
+              accessibilityRole="button"
+              accessibilityLabel="Bilgi kartı"
+              hitSlop={8}
+              style={stiller.kapat}
+            >
+              <Ionicons name="book-outline" size={24} color={renk.ana} />
+            </Pressable>
+          )}
+        </View>
+
+        <ScrollView contentContainerStyle={stiller.icerik} keyboardShouldPersistTaps="handled">
+          {gorevler !== null && toplam === 0 && (
+            <View style={stiller.bitis}>
+              <Yazi tur="bolumBasligi">Alıştırma yok</Yazi>
+              <Yazi tur="ikincil" style={stiller.ortala}>
+                {dinleModu ? 'Dinlenecek örnek cümle bulunamadı.' : 'Bu ünitenin alıştırmaları henüz hazır değil.'}
+              </Yazi>
+              <Dugme tur="ana" etiket="Kapat" onPress={() => router.back()} />
+            </View>
+          )}
+
+          {bitti && (
+            <View style={stiller.bitis}>
+              <Ionicons name="checkmark-circle" size={56} color={renk.ana} />
+              <Yazi tur="bolumBasligi">{dinleModu ? 'Bitti' : ilkTur ? 'Ünite bitti' : 'Tekrar bitti'}</Yazi>
+              <Yazi style={stiller.ortala}>
+                {dinleModu ? `${toplam} cümle dinledin; ${dogru} tanesini anladın.` : `${dogru} / ${toplam} doğru`}
+              </Yazi>
+              {yanlislar.length > 0 && (
+                <Dugme
+                  tur="ikincil"
+                  etiket={
+                    dinleModu
+                      ? `Anlamadıklarını yeniden dinle (${yanlislar.length})`
+                      : `Yanlışları yeniden çalış (${yanlislar.length})`
+                  }
+                  onPress={yanlislariCalis}
+                />
+              )}
+              <Dugme tur="ana" etiket="Kapat" onPress={() => router.back()} />
+            </View>
+          )}
+
+          {simdiki && (
+            <View style={stiller.kart}>
+              <Yazi tur="kutuBasligi" renk={renk.vurguYazi} style={stiller.ortala}>
+                {ALISTIRMA_ADI[simdiki.tur]}
+              </Yazi>
+              {simdiki.tur === 'bosluk' && (
+                <BoslukKarti key={`${ilkTur}-${sira}`} a={simdiki} onSonuc={sonucYaz} onDevam={ilerle} />
+              )}
+              {simdiki.tur === 'sec' && (
+                <SecKarti key={`${ilkTur}-${sira}`} a={simdiki} onSonuc={sonucYaz} onDevam={ilerle} />
+              )}
+              {simdiki.tur === 'kur' && (
+                <KurKarti key={`${ilkTur}-${sira}`} a={simdiki} onSonuc={sonucYaz} onDevam={ilerle} />
+              )}
+              {simdiki.tur === 'dinle' && (
+                <DinleKarti key={`${ilkTur}-${sira}`} a={simdiki} onSonuc={sonucYaz} onDevam={ilerle} />
+              )}
+            </View>
+          )}
+        </ScrollView>
+
+        <AltSayfa
+          gorunur={kuralAcik}
+          onKapat={() => setKuralAcik(false)}
+          baslik={unite?.baslik ?? 'Bilgi kartı'}
+          sagKapat="Kapat"
+        >
+          <View style={stiller.kuralSayfa}>{!!unite?.kural && <KuralGorunumu kural={unite.kural} dil={DIL} />}</View>
+        </AltSayfa>
       </View>
-
-      <ScrollView contentContainerStyle={stiller.icerik} keyboardShouldPersistTaps="handled">
-        {gorevler !== null && toplam === 0 && (
-          <View style={stiller.bitis}>
-            <Yazi tur="bolumBasligi">Alıştırma yok</Yazi>
-            <Yazi tur="ikincil" style={stiller.ortala}>
-              {dinleModu ? 'Dinlenecek örnek cümle bulunamadı.' : 'Bu ünitenin alıştırmaları henüz hazır değil.'}
-            </Yazi>
-            <Dugme tur="ana" etiket="Kapat" onPress={() => router.back()} />
-          </View>
-        )}
-
-        {bitti && (
-          <View style={stiller.bitis}>
-            <Ionicons name="checkmark-circle" size={56} color={renk.ana} />
-            <Yazi tur="bolumBasligi">{dinleModu ? 'Bitti' : ilkTur ? 'Ünite bitti' : 'Tekrar bitti'}</Yazi>
-            <Yazi style={stiller.ortala}>
-              {dinleModu ? `${toplam} cümle dinledin; ${dogru} tanesini anladın.` : `${dogru} / ${toplam} doğru`}
-            </Yazi>
-            {yanlislar.length > 0 && (
-              <Dugme
-                tur="ikincil"
-                etiket={
-                  dinleModu
-                    ? `Anlamadıklarını yeniden dinle (${yanlislar.length})`
-                    : `Yanlışları yeniden çalış (${yanlislar.length})`
-                }
-                onPress={yanlislariCalis}
-              />
-            )}
-            <Dugme tur="ana" etiket="Kapat" onPress={() => router.back()} />
-          </View>
-        )}
-
-        {simdiki && (
-          <View style={stiller.kart}>
-            <Yazi tur="kutuBasligi" renk={renk.vurguYazi} style={stiller.ortala}>
-              {ALISTIRMA_ADI[simdiki.tur]}
-            </Yazi>
-            {simdiki.tur === 'bosluk' && (
-              <BoslukKarti key={`${ilkTur}-${sira}`} a={simdiki} onSonuc={sonucYaz} onDevam={ilerle} />
-            )}
-            {simdiki.tur === 'sec' && (
-              <SecKarti key={`${ilkTur}-${sira}`} a={simdiki} onSonuc={sonucYaz} onDevam={ilerle} />
-            )}
-            {simdiki.tur === 'kur' && (
-              <KurKarti key={`${ilkTur}-${sira}`} a={simdiki} onSonuc={sonucYaz} onDevam={ilerle} />
-            )}
-            {simdiki.tur === 'dinle' && (
-              <DinleKarti key={`${ilkTur}-${sira}`} a={simdiki} onSonuc={sonucYaz} onDevam={ilerle} />
-            )}
-          </View>
-        )}
-      </ScrollView>
-
-      <AltSayfa
-        gorunur={kuralAcik}
-        onKapat={() => setKuralAcik(false)}
-        baslik={unite?.baslik ?? 'Bilgi kartı'}
-        sagKapat="Kapat"
-      >
-        <View style={stiller.kuralSayfa}>{!!unite?.kural && <KuralGorunumu kural={unite.kural} dil={DIL} />}</View>
-      </AltSayfa>
-    </View>
+    </DilBaglami.Provider>
   );
 }
 
@@ -214,9 +223,10 @@ interface KartOzellikleri {
 
 /** Boşluklu cümle; boşluk kalın çizgi ya da (cevaplanınca) renkli cevap. */
 function BosluluCumle({ a, dolu, renkli }: { a: Gorev; dolu: boolean; renkli?: string }) {
+  const DIL = useContext(DilBaglami);
   const [on, arka = ''] = a.cumle.split(BOSLUK);
   return (
-    <RusYazi boyut={24} style={stiller.ortala} accessibilityLanguage="ru">
+    <RusYazi boyut={24} style={stiller.ortala} accessibilityLanguage={DIL}>
       {on}
       <RusYazi boyut={24} kalin renk={renkli ?? renk.ana}>
         {dolu ? a.cevap : ' ____ '}
@@ -227,6 +237,7 @@ function BosluluCumle({ a, dolu, renkli }: { a: Gorev; dolu: boolean; renkli?: s
 }
 
 function DinleDugmesi({ metin, etiket = 'Dinle' }: { metin: string; etiket?: string }) {
+  const DIL = useContext(DilBaglami);
   return (
     <Pressable
       onPress={() => seslendir(metin, DIL)}
@@ -255,6 +266,7 @@ function SonucSatiri({ dogru }: { dogru: boolean }) {
 }
 
 function BoslukKarti({ a, onSonuc, onDevam }: KartOzellikleri) {
+  const DIL = useContext(DilBaglami);
   const [yazilan, setYazilan] = useState('');
   const [sonuc, setSonuc] = useState<boolean | null>(null);
   const [gosterildi, setGosterildi] = useState(false);
@@ -271,7 +283,7 @@ function BoslukKarti({ a, onSonuc, onDevam }: KartOzellikleri) {
     <View style={stiller.govde}>
       <BosluluCumle a={a} dolu={cevaplandi} renkli={sonuc === false ? renk.hata : undefined} />
       {!!a.ipucu && !cevaplandi && (
-        <RusYazi boyut={20} renk={renk.ikincil} style={stiller.ortala} accessibilityLanguage="ru">
+        <RusYazi boyut={20} renk={renk.ikincil} style={stiller.ortala} accessibilityLanguage={DIL}>
           {`(${a.ipucu})`}
         </RusYazi>
       )}
@@ -293,7 +305,7 @@ function BoslukKarti({ a, onSonuc, onDevam }: KartOzellikleri) {
             accessibilityLabel="Boşluğa gelen kelimeyi yaz"
             style={stiller.giris}
           />
-          <Yazi tur="etiket">Klavyeyi 🌐 ile Rusçaya çevir. Vurgu işareti gerekmez.</Yazi>
+          <Yazi tur="etiket">{KLAVYE_IPUCU[DIL]}</Yazi>
           <View style={stiller.ikili}>
             <Dugme tur="ikincil" etiket="Göster" onPress={() => bitir(null)} style={stiller.esnek} />
             <Dugme
@@ -310,7 +322,7 @@ function BoslukKarti({ a, onSonuc, onDevam }: KartOzellikleri) {
           {sonuc !== null && <SonucSatiri dogru={sonuc} />}
           {sonuc === false && <YanlisYazi yazilan={yazilan} kelime={a.cevap} />}
           {!!a.ipucu && (
-            <RusYazi boyut={18} style={stiller.ortala} accessibilityLanguage="ru">
+            <RusYazi boyut={18} style={stiller.ortala} accessibilityLanguage={DIL}>
               {`${a.ipucu} → ${a.cevap}`}
             </RusYazi>
           )}
@@ -323,6 +335,7 @@ function BoslukKarti({ a, onSonuc, onDevam }: KartOzellikleri) {
 }
 
 function SecKarti({ a, onSonuc, onDevam }: KartOzellikleri) {
+  const DIL = useContext(DilBaglami);
   const [secenekler] = useState(() => secenekleriKur(a));
   const [secilen, setSecilen] = useState<string | null>(null);
 
@@ -367,7 +380,7 @@ function SecKarti({ a, onSonuc, onDevam }: KartOzellikleri) {
                 boyut={22}
                 kalin
                 renk={goster ? (dogruMu ? renk.anaKoyu : renk.hata) : renk.yazi}
-                accessibilityLanguage="ru"
+                accessibilityLanguage={DIL}
               >
                 {s}
               </RusYazi>
@@ -387,6 +400,7 @@ function SecKarti({ a, onSonuc, onDevam }: KartOzellikleri) {
 }
 
 function KurKarti({ a, onSonuc, onDevam }: KartOzellikleri) {
+  const DIL = useContext(DilBaglami);
   const [parcalar] = useState(() => kurKaristir(a.cumle));
   // Dizilen: parçaların sırası (aynı sözcük iki kez geçebilir, o yüzden sıra numarası).
   const [dizilen, setDizilen] = useState<number[]>([]);
@@ -419,7 +433,7 @@ function KurKarti({ a, onSonuc, onDevam }: KartOzellikleri) {
             accessibilityLabel={`${parcalar[i]}, geri al`}
             style={stiller.cip}
           >
-            <RusYazi boyut={20} accessibilityLanguage="ru">
+            <RusYazi boyut={20} accessibilityLanguage={DIL}>
               {parcalar[i]}
             </RusYazi>
           </Pressable>
@@ -435,7 +449,7 @@ function KurKarti({ a, onSonuc, onDevam }: KartOzellikleri) {
               accessibilityLabel={parcalar[i]}
               style={({ pressed }) => [stiller.cip, stiller.cipBos, pressed && { opacity: 0.7 }]}
             >
-              <RusYazi boyut={20} accessibilityLanguage="ru">
+              <RusYazi boyut={20} accessibilityLanguage={DIL}>
                 {parcalar[i]}
               </RusYazi>
             </Pressable>
@@ -457,7 +471,7 @@ function KurKarti({ a, onSonuc, onDevam }: KartOzellikleri) {
         <>
           <SonucSatiri dogru={sonuc} />
           {!sonuc && (
-            <RusYazi boyut={22} kalin style={stiller.ortala} accessibilityLanguage="ru">
+            <RusYazi boyut={22} kalin style={stiller.ortala} accessibilityLanguage={DIL}>
               {a.cumle}
             </RusYazi>
           )}
@@ -470,10 +484,11 @@ function KurKarti({ a, onSonuc, onDevam }: KartOzellikleri) {
 }
 
 function DinleKarti({ a, onSonuc, onDevam }: KartOzellikleri) {
+  const DIL = useContext(DilBaglami);
   const [acik, setAcik] = useState(false);
   useEffect(() => {
     seslendir(a.cumle, DIL, false, ACILIS_BEKLEMESI);
-  }, [a.cumle]);
+  }, [a.cumle, DIL]);
 
   const cevap = (anladim: boolean) => {
     onSonuc(anladim);
@@ -516,7 +531,7 @@ function DinleKarti({ a, onSonuc, onDevam }: KartOzellikleri) {
         </>
       ) : (
         <>
-          <RusYazi boyut={22} style={stiller.ortala} accessibilityLanguage="ru">
+          <RusYazi boyut={22} style={stiller.ortala} accessibilityLanguage={DIL}>
             {a.cumle}
           </RusYazi>
           <Yazi tur="bolumBasligi" style={stiller.ortala}>
@@ -539,11 +554,12 @@ function DinleKarti({ a, onSonuc, onDevam }: KartOzellikleri) {
 
 /** Yanlış yazılanı harf harf: yanlış harfler kırmızı, eksik harf sayısı. */
 function YanlisYazi({ yazilan, kelime }: { yazilan: string; kelime: string }) {
+  const DIL = useContext(DilBaglami);
   const { harfler, eksik } = harfKarsilastir(yazilan, kelime);
   return (
     <View style={[stiller.sonuc, { backgroundColor: renk.zemin }]}>
       <Yazi renk={renk.ikincil}>Sen yazdın: </Yazi>
-      <RusYazi boyut={20} kalin accessibilityLanguage="ru">
+      <RusYazi boyut={20} kalin accessibilityLanguage={DIL}>
         {harfler.map((h, i) => (
           <RusYazi key={i} boyut={20} kalin renk={h.dogru ? renk.yazi : renk.hata}>
             {h.h}

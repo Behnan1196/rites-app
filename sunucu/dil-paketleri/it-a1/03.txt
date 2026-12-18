@@ -1,0 +1,37 @@
+# Küçük sözcükler
+e | ve | bağlaç | | Io e te. | Ben ve sen. | sesliden önce: ed
+o | veya | bağlaç | | Tè o caffè? | Çay mı kahve mi?
+ma | ama | bağlaç | | È caro, ma è buono. | Pahalı ama güzel.
+anche | de, da; ayrıca | zarf | | Anch'io parlo inglese. | Ben de İngilizce konuşuyorum.
+se | eğer | bağlaç | | Se piove, resto a casa. | Yağmur yağarsa evde kalırım.
+non | değil, -me | zarf | | Non capisco. | Anlamıyorum.
+molto | çok | zarf | | Grazie molto. | Çok teşekkürler.
+poco | az | zarf | | Parlo poco italiano. | Az İtalyanca konuşuyorum.
+troppo | fazla, aşırı | zarf | | È troppo caro. | Çok pahalı.
+già | zaten, artık | zarf | | Ho già mangiato. | Zaten yedim.
+ancora | hâlâ; daha | zarf | | Sei ancora qui? | Hâlâ burada mısın?
+sempre | her zaman | zarf | | Bevo sempre il caffè. | Her zaman kahve içerim.
+mai | asla, hiç | zarf | | Non bevo mai vino. | Hiç şarap içmem.
+spesso | sık sık | zarf | | Vado spesso al mare. | Sık sık denize giderim.
+qui | burada | zarf | | Abito qui. | Burada oturuyorum. | eşi: qua
+lì | orada | zarf | | Il libro è lì. | Kitap orada. | eşi: là
+così | böyle, öyle | zarf | | Si fa così. | Böyle yapılır.
+solo | sadece | zarf | | Solo un minuto. | Sadece bir dakika.
+insieme | birlikte | zarf | | Mangiamo insieme. | Birlikte yiyelim.
+forse | belki | zarf | | Forse domani. | Belki yarın.
+di | -in; -den | edat | | Il libro di Marco. | Marco'nun kitabı.
+a | -e; -de | edat | | Vado a Roma. | Roma'ya gidiyorum.
+da | -den; -in yanına | edat | | Vengo da Istanbul. | İstanbul'dan geliyorum.
+in | içinde; -e | edat | | Sono in Italia. | İtalya'dayım.
+con | ile | edat | | Vengo con te. | Seninle geliyorum.
+su | üzerinde | edat | | Il libro è sul tavolo. | Kitap masanın üzerinde.
+per | için | edat | | Questo è per te. | Bu senin için.
+tra | arasında; içinde (süre) | edat | | Arrivo tra dieci minuti. | On dakikaya geliyorum. | eşi: fra
+senza | -siz | edat | | Caffè senza zucchero. | Şekersiz kahve.
+dopo | sonra | edat | | Dopo cena guardo la TV. | Akşam yemeğinden sonra TV izlerim.
+prima | önce | zarf | | Prima mangio, poi esco. | Önce yerim, sonra çıkarım. | prima di: -den önce
+poi | sonra | zarf | | E poi? | Ya sonra?
+vicino | yakın | zarf | | Abito vicino alla stazione. | İstasyona yakın oturuyorum.
+lontano | uzak | zarf | | Roma è lontano? | Roma uzak mı?
+c'è | var (tekil) | ifade | | C'è un bar qui vicino? | Yakında bir bar var mı? | çoğul: ci sono
+ecco | işte | ifade | | Ecco il caffè! | İşte kahve!

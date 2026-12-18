@@ -1,0 +1,26 @@
+# Hava ve doğa
+che tempo fa? | hava nasıl? | ifade | | Che tempo fa oggi a Roma? | Bugün Roma'da hava nasıl?
+sole | güneş | isim | e | Oggi c'è il sole. | Bugün güneşli.
+pioggia | yağmur | isim | d | Sotto la pioggia. | Yağmur altında.
+neve | kar | isim | d | La neve è bianca. | Kar beyaz.
+vento | rüzgâr | isim | e | Tira vento. | Rüzgâr esiyor.
+nuvola | bulut | isim | d | Ci sono molte nuvole. | Çok bulut var.
+caldo | sıcak | sıfat | | Fa caldo. | Hava sıcak. | ho caldo: sıcakladım
+freddo | soğuk | sıfat | | Fa freddo oggi. | Bugün hava soğuk. | ho freddo: üşüyorum
+piovere | yağmur yağmak | fiil | | Piove. | Yağmur yağıyor.
+nevicare | kar yağmak | fiil | | Nevica in montagna. | Dağda kar yağıyor.
+grado | derece | isim | e | Ci sono trenta gradi. | Otuz derece.
+mare | deniz | isim | e | Andiamo al mare. | Denize gidelim.
+spiaggia | plaj | isim | d | La spiaggia è bellissima. | Plaj çok güzel.
+montagna | dağ | isim | d | D'inverno vado in montagna. | Kışın dağa giderim.
+lago | göl | isim | e | Il lago di Como. | Como Gölü.
+fiume | nehir | isim | e | Il Tevere è un fiume. | Tiber bir nehir.
+albero | ağaç | isim | e | Un albero alto. | Yüksek bir ağaç.
+fiore | çiçek | isim | e | Fiori per la mamma. | Anneme çiçek.
+cielo | gök | isim | e | Il cielo è azzurro. | Gökyüzü masmavi.
+terra | toprak; yer | isim | d | È caduto a terra. | Yere düştü.
+campagna | kır | isim | d | Abitiamo in campagna. | Kırsalda oturuyoruz.
+parco | park | isim | e | Cammino nel parco. | Parkta yürüyorum.
+animale | hayvan | isim | e | Ami gli animali? | Hayvanları sever misin?
+uccello | kuş | isim | e | Un uccello canta. | Bir kuş ötüyor.
+stagione | mevsim | isim | d | La mia stagione preferita è l'estate. | En sevdiğim mevsim yaz.

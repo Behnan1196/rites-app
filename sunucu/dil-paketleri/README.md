@@ -22,3 +22,10 @@ Eski paketler (`ru-deneme`, `ru-temel-1…3`, `ru-hal-1`) sunucuda kapalı (`akt
 - **Üniteler:** `a1-uniteler.txt`, 14 ünite, 231 alıştırma (biçim dosyanın başında). Denetim ve SQL: `python3 a1_uniteler_sql.py > /tmp/uniteler.sql` (vurgu, Latin harf, boşluk, seçenek denetler; sorun varsa SQL üretmez). `--json` uygulamanın beklediği biçimde çıktı verir (web denemesi için).
 - İçerik değişince sunucuya yazılan ünite / paketin `guncelleme`si yenilenir, telefon Rusça ekranı açılınca kendiliğinden indirir.
 
+
+## İtalyanca A1 (P-150)
+
+- **Sözlük:** `it-a1/NN.txt`, aynı 20 konu, 613 kelime (cins yalnız `e` / `d`). Sunucuda `it-a1-NN` paketleri (`dil = 'it'`).
+- **Üniteler:** `it-a1-uniteler.txt`, 13 ünite, 208 alıştırma; biçim Rusçayla aynı.
+- **Denetim:** `python3 it_a1_sql.py kelime` ve `python3 it_a1_sql.py unite` (biçim, tür, cins, tekrar, Kiril harf, boşluk, seçenek; sorun varsa çıkış 1). Bu komutlar tam SQL de üretir.
+- **Yükleme (kısa sorgu):** `python3 it_a1_yukle_sql.py 01 10`, `… 11 20`, `python3 it_a1_unite_yukle_sql.py`: dosyalar `$t$…$t$` içinde gider, satırlar sunucuda ayrılır.

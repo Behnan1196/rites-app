@@ -1,0 +1,33 @@
+# Okul, iş, öğrenme
+scuola | okul | isim | d | I bambini vanno a scuola. | Çocuklar okula gidiyor.
+università | üniversite | isim | d | Studio all'università. | Üniversitede okuyorum. | değişmez
+lezione | ders | isim | d | La lezione comincia alle nove. | Ders dokuzda başlıyor.
+corso | kurs | isim | e | Un corso di italiano. | Bir İtalyanca kursu.
+classe | sınıf | isim | d | Siamo in classe. | Sınıftayız.
+libro | kitap | isim | e | Leggo un libro. | Kitap okuyorum.
+quaderno | defter | isim | e | Scrivo sul quaderno. | Deftere yazıyorum.
+penna | kalem (tükenmez) | isim | d | Hai una penna? | Kalemin var mı?
+matita | kurşunkalem | isim | d | Scrivo con la matita. | Kurşunkalemle yazıyorum.
+parola | kelime, söz | isim | d | Una parola nuova. | Yeni bir kelime.
+frase | cümle | isim | d | Leggi questa frase. | Bu cümleyi oku.
+lingua | dil | isim | d | Parlo tre lingue. | Üç dil konuşuyorum.
+italiano | İtalyanca; İtalyan | isim | e | Studio l'italiano. | İtalyanca çalışıyorum.
+inglese | İngilizce; İngiliz | isim | e | Parli inglese? | İngilizce konuşuyor musun?
+turco | Türkçe; Türk | isim | e | Sono turco. | Türküm.
+russo | Rusça; Rus | isim | e | Studio anche il russo. | Rusça da çalışıyorum.
+domanda | soru | isim | d | Posso fare una domanda? | Bir soru sorabilir miyim?
+risposta | cevap | isim | d | La risposta è giusta. | Cevap doğru.
+esercizio | alıştırma | isim | e | Faccio gli esercizi. | Alıştırmaları yapıyorum.
+esempio | örnek | isim | e | Per esempio. | Örneğin.
+errore | hata | isim | e | Faccio molti errori. | Çok hata yapıyorum.
+esame | sınav | isim | e | Domani ho un esame. | Yarın sınavım var.
+giusto | doğru | sıfat | | È giusto. | Doğru.
+sbagliato | yanlış | sıfat | | La risposta è sbagliata. | Cevap yanlış.
+facile | kolay | sıfat | | L'italiano è facile. | İtalyanca kolay.
+difficile | zor | sıfat | | Il russo è difficile. | Rusça zor.
+studiare | çalışmak (ders) | fiil | | Studio ogni giorno. | Her gün çalışıyorum.
+imparare | öğrenmek | fiil | | Imparo l'italiano. | İtalyanca öğreniyorum.
+insegnare | öğretmek | fiil | | Insegna matematica. | Matematik öğretiyor.
+leggere | okumak | fiil | | Leggo il giornale. | Gazete okuyorum.
+scrivere | yazmak | fiil | | Scrivo una lettera. | Bir mektup yazıyorum.
+lavorare | çalışmak (iş) | fiil | | Lavoro da casa. | Evden çalışıyorum.

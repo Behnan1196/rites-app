@@ -1,0 +1,31 @@
+# Alışveriş ve para
+negozio | dükkân | isim | e | Il negozio apre alle nove. | Dükkân dokuzda açılır.
+supermercato | süpermarket | isim | e | Vado al supermercato. | Süpermarkete gidiyorum.
+mercato | pazar | isim | e | Compro la frutta al mercato. | Meyveyi pazardan alırım.
+farmacia | eczane | isim | d | C'è una farmacia qui vicino? | Yakında eczane var mı?
+panetteria | fırın | isim | d | Il pane della panetteria. | Fırının ekmeği.
+soldi | para | isim | e | Non ho soldi. | Param yok. | çoğul kullanılır
+euro | avro | isim | e | Costa dieci euro. | On avro. | değişmez
+prezzo | fiyat | isim | e | Qual è il prezzo? | Fiyatı ne?
+carta di credito | kredi kartı | isim | d | Posso pagare con la carta? | Kartla ödeyebilir miyim?
+contanti | nakit | isim | e | Pago in contanti. | Nakit ödüyorum. | çoğul
+scontrino | fiş | isim | e | Lo scontrino, per favore. | Fiş lütfen.
+borsa | çanta | isim | d | La borsa è pesante. | Çanta ağır.
+chilo | kilo | isim | e | Un chilo di pomodori. | Bir kilo domates.
+etto | yüz gram | isim | e | Due etti di prosciutto. | İki yüz gram jambon.
+bottiglia | şişe | isim | d | Una bottiglia d'acqua. | Bir şişe su.
+vestito | elbise; giysi | isim | e | Un vestito nuovo. | Yeni bir elbise.
+scarpe | ayakkabı | isim | d | Queste scarpe sono comode. | Bu ayakkabılar rahat. | tekil: scarpa
+camicia | gömlek | isim | d | Una camicia bianca. | Beyaz bir gömlek.
+pantaloni | pantolon | isim | e | Pantaloni lunghi. | Uzun pantolon. | çoğul
+giacca | ceket | isim | d | Prendi la giacca, fa freddo. | Ceketini al, hava soğuk.
+taglia | beden | isim | d | Che taglia porta? | Kaç beden giyiyorsunuz?
+caro | pahalı; sevgili | sıfat | | È troppo caro. | Çok pahalı.
+economico | ucuz | sıfat | | Questo è più economico. | Bu daha ucuz.
+aperto | açık | sıfat | | Il negozio è aperto. | Dükkân açık.
+chiuso | kapalı | sıfat | | La domenica è chiuso. | Pazar günü kapalı.
+comprare | satın almak | fiil | | Compro il pane. | Ekmek alıyorum.
+pagare | ödemek | fiil | | Pago io! | Ben ödüyorum!
+costare | tutmak (fiyat) | fiil | | Quanto costa? | Ne kadar?
+vendere | satmak | fiil | | Vendono frutta fresca. | Taze meyve satıyorlar.
+provare | denemek | fiil | | Posso provare questa giacca? | Bu ceketi deneyebilir miyim?

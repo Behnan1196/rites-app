@@ -1,0 +1,33 @@
+# Sayılar
+zero | sıfır | sayı | | Zero gradi. | Sıfır derece.
+uno | bir | sayı | | Un caffè e una pizza. | Bir kahve ve bir pizza. | un / una
+due | iki | sayı | | Due biglietti, per favore. | İki bilet lütfen.
+tre | üç | sayı | | Ho tre figli. | Üç çocuğum var.
+quattro | dört | sayı | | Siamo in quattro. | Dört kişiyiz.
+cinque | beş | sayı | | Sono le cinque. | Saat beş.
+sei | altı | sayı | | Sei euro. | Altı avro.
+sette | yedi | sayı | | Sette giorni. | Yedi gün.
+otto | sekiz | sayı | | Alle otto. | Saat sekizde.
+nove | dokuz | sayı | | Nove persone. | Dokuz kişi.
+dieci | on | sayı | | Dieci minuti. | On dakika.
+undici | on bir | sayı | | Alle undici. | Saat on birde.
+dodici | on iki | sayı | | Dodici mesi. | On iki ay.
+tredici | on üç | sayı | | Tredici anni. | On üç yaş.
+quindici | on beş | sayı | | Un quarto d'ora sono quindici minuti. | Çeyrek saat on beş dakikadır.
+venti | yirmi | sayı | | Venti euro. | Yirmi avro.
+ventuno | yirmi bir | sayı | | Ventuno anni. | Yirmi bir yaş. | venti + uno: son sesli düşer
+trenta | otuz | sayı | | Trenta giorni. | Otuz gün.
+quaranta | kırk | sayı | | Quaranta gradi! | Kırk derece!
+cinquanta | elli | sayı | | Cinquanta euro. | Elli avro.
+sessanta | altmış | sayı | | Ho sessantatré anni. | Altmış üç yaşındayım.
+settanta | yetmiş | sayı | | Settanta chilometri. | Yetmiş kilometre.
+ottanta | seksen | sayı | | Mio padre ha ottant'anni. | Babam seksen yaşında.
+novanta | doksan | sayı | | Novanta minuti. | Doksan dakika.
+cento | yüz | sayı | | Cento grammi. | Yüz gram.
+mille | bin | sayı | | Mille grazie! | Binlerce teşekkür! | çoğul: duemila
+milione | milyon | sayı | | Un milione di persone. | Bir milyon kişi.
+primo | birinci | sayı | | Il primo giorno. | İlk gün.
+secondo | ikinci | sayı | | Il secondo piano. | İkinci kat.
+terzo | üçüncü | sayı | | La terza strada a destra. | Sağdan üçüncü sokak.
+mezzo | yarım | sayı | | Mezzo chilo. | Yarım kilo.
+numero | numara, sayı | isim | e | Qual è il tuo numero? | Numaran kaç?

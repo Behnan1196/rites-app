@@ -1,0 +1,44 @@
+# Yiyecek ve içecek
+cibo | yiyecek | isim | e | Il cibo italiano è buono. | İtalyan yemekleri güzel.
+acqua | su | isim | d | Un bicchiere d'acqua, per favore. | Bir bardak su lütfen.
+caffè | kahve | isim | e | Prendo un caffè. | Bir kahve alıyorum. | değişmez
+tè | çay | isim | e | Bevo il tè con il limone. | Çayı limonla içerim.
+latte | süt | isim | e | Caffè con latte. | Sütlü kahve.
+vino | şarap | isim | e | Un bicchiere di vino rosso. | Bir kadeh kırmızı şarap.
+birra | bira | isim | d | Una birra fredda. | Soğuk bir bira.
+succo | meyve suyu | isim | e | Succo d'arancia. | Portakal suyu.
+pane | ekmek | isim | e | Compro il pane. | Ekmek alıyorum.
+pasta | makarna; pasta | isim | d | Mangiamo la pasta. | Makarna yiyoruz.
+pizza | pizza | isim | d | Una pizza margherita. | Bir margarita pizza.
+riso | pirinç | isim | e | Risotto si fa con il riso. | Risotto pirinçle yapılır.
+carne | et | isim | d | Non mangio carne. | Et yemem.
+pollo | tavuk | isim | e | Pollo arrosto. | Fırın tavuk.
+pesce | balık | isim | e | Il pesce è fresco. | Balık taze.
+uovo | yumurta | isim | e | Un uovo sodo. | Bir haşlanmış yumurta. | çoğul: le uova
+formaggio | peynir | isim | e | Pane e formaggio. | Ekmek ve peynir.
+burro | tereyağı | isim | e | Pane e burro. | Ekmek ve tereyağı.
+olio | yağ | isim | e | Olio d'oliva. | Zeytinyağı.
+sale | tuz | isim | e | Passami il sale. | Tuzu uzatır mısın.
+zucchero | şeker | isim | e | Senza zucchero. | Şekersiz.
+frutta | meyve | isim | d | Mangio molta frutta. | Çok meyve yerim. | topluluk adı
+mela | elma | isim | d | Una mela al giorno. | Günde bir elma.
+arancia | portakal | isim | d | Un chilo di arance. | Bir kilo portakal.
+banana | muz | isim | d | Una banana matura. | Olgun bir muz.
+verdura | sebze | isim | d | La verdura fa bene. | Sebze iyi gelir.
+pomodoro | domates | isim | e | Salsa di pomodoro. | Domates sosu.
+patata | patates | isim | d | Patate al forno. | Fırında patates.
+insalata | salata | isim | d | Un'insalata mista. | Karışık salata.
+zuppa | çorba | isim | d | Una zuppa calda. | Sıcak bir çorba.
+dolce | tatlı | isim | e | Per dolce, tiramisù. | Tatlı olarak tiramisu.
+gelato | dondurma | isim | e | Un gelato al cioccolato. | Çikolatalı dondurma.
+colazione | kahvaltı | isim | d | Faccio colazione alle otto. | Sekizde kahvaltı yaparım.
+pranzo | öğle yemeği | isim | e | Il pranzo è pronto. | Öğle yemeği hazır.
+cena | akşam yemeği | isim | d | Cosa c'è per cena? | Akşam yemeğinde ne var?
+ristorante | lokanta | isim | e | Andiamo al ristorante. | Lokantaya gidelim.
+menù | menü | isim | e | Il menù, per favore. | Menü lütfen.
+conto | hesap | isim | e | Il conto, per favore. | Hesap lütfen.
+fame | açlık | isim | d | Ho fame. | Acıktım. | avere fame: aç olmak
+sete | susuzluk | isim | d | Ho sete. | Susadım. | avere sete: susamak
+mangiare | yemek | fiil | | Mangio alle sette. | Yedide yemek yerim.
+bere | içmek | fiil | | Cosa bevi? | Ne içiyorsun? | bevo, bevi, beve…
+cucinare | yemek pişirmek | fiil | | Mi piace cucinare. | Yemek yapmayı severim.

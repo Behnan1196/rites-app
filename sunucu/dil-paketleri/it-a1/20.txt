@@ -1,0 +1,30 @@
+# Konuşma, düşünce, duygu
+parlare | konuşmak | fiil | | Parlo un po' di italiano. | Biraz İtalyanca konuşuyorum.
+capire | anlamak | fiil | | Capisco tutto. | Her şeyi anlıyorum. | -isc-: capisco, capisci…
+pensare | düşünmek | fiil | | Penso di sì. | Sanırım evet.
+credere | inanmak, sanmak | fiil | | Credo che sia vero. | Bence doğru.
+ricordare | hatırlamak | fiil | | Non ricordo il nome. | Adını hatırlamıyorum.
+dimenticare | unutmak | fiil | | Ho dimenticato le chiavi. | Anahtarları unuttum.
+chiedere | sormak; istemek | fiil | | Chiedo informazioni. | Bilgi soruyorum.
+rispondere | cevap vermek | fiil | | Rispondi al telefono! | Telefonu aç!
+raccontare | anlatmak | fiil | | Raccontami tutto. | Bana her şeyi anlat.
+spiegare | açıklamak | fiil | | Puoi spiegare di nuovo? | Tekrar açıklayabilir misin?
+ripetere | tekrarlamak | fiil | | Ripeto la parola. | Kelimeyi tekrarlıyorum.
+amare | sevmek (aşkla) | fiil | | Ti amo. | Seni seviyorum.
+voler bene | sevmek (aile, dost) | fiil | | Ti voglio bene, papà. | Seni seviyorum baba.
+preferire | tercih etmek | fiil | | Preferisco il tè. | Çayı tercih ederim. | -isc-: preferisco
+sperare | umut etmek | fiil | | Spero di sì. | Umarım öyledir.
+idea | fikir | isim | d | Che bella idea! | Ne güzel fikir!
+problema | sorun | isim | e | Nessun problema. | Sorun değil. | -a ile biter ama eril
+verità | gerçek | isim | d | Dimmi la verità. | Bana gerçeği söyle. | değişmez
+amore | aşk, sevgi | isim | e | Amore mio! | Aşkım!
+paura | korku | isim | d | Ho paura dei cani. | Köpeklerden korkarım. | avere paura: korkmak
+ragione | haklılık; akıl | isim | d | Hai ragione. | Haklısın. | avere ragione: haklı olmak
+torto | haksızlık | isim | e | Hai torto. | Haksızsın. | avere torto: haksız olmak
+voglia | istek | isim | d | Ho voglia di un gelato. | Canım dondurma çekti. | avere voglia di: canı istemek
+bisogno | ihtiyaç | isim | e | Ho bisogno di aiuto. | Yardıma ihtiyacım var. | avere bisogno di
+secondo me | bence | ifade | | Secondo me è giusto. | Bence doğru.
+purtroppo | maalesef | zarf | | Purtroppo non posso. | Maalesef yapamam.
+per fortuna | neyse ki | ifade | | Per fortuna è finito. | Neyse ki bitti.
+davvero | gerçekten | zarf | | Davvero? | Gerçekten mi?
+che peccato! | ne yazık! | ifade | | Non vieni? Che peccato! | Gelmiyor musun? Ne yazık!

@@ -1,0 +1,31 @@
+# Soru sözcükleri ve zamirler
+io | ben | zamir | | Io sono turco. | Ben Türküm.
+tu | sen | zamir | | Tu sei italiano? | Sen İtalyan mısın?
+lui | o (erkek) | zamir | | Lui è mio figlio. | O benim oğlum.
+lei | o (kadın); siz (resmî) | zamir | | Lei è medico. | O doktor. | Lei büyük harfle: siz
+noi | biz | zamir | | Noi abitiamo qui. | Biz burada oturuyoruz.
+voi | siz | zamir | | Voi siete stanchi? | Siz yorgun musunuz?
+loro | onlar | zamir | | Loro sono amici. | Onlar arkadaş.
+mio | benim | zamir | e | Il mio libro è qui. | Kitabım burada. | dişil: mia; çoğul: miei, mie
+tuo | senin | zamir | e | Dov'è la tua macchina? | Araban nerede? | dişil: tua
+suo | onun; sizin | zamir | e | Il suo nome è Anna. | Onun adı Anna.
+nostro | bizim | zamir | e | La nostra casa è grande. | Evimiz büyük.
+vostro | sizin | zamir | e | Il vostro cane è bello. | Köpeğiniz güzel.
+il loro | onların | zamir | | La loro figlia studia. | Kızları okuyor. | değişmez
+questo | bu | zamir | e | Questo è mio fratello. | Bu benim kardeşim. | dişil: questa
+quello | şu, o | zamir | e | Quello è il mio ufficio. | Şu benim ofisim. | dişil: quella
+chi | kim | zamir | | Chi è? | Kim o?
+che cosa | ne | zamir | | Che cosa fai? | Ne yapıyorsun? | kısaca: cosa, che
+dove | nerede, nereye | zarf | | Dove abiti? | Nerede oturuyorsun?
+quando | ne zaman | zarf | | Quando parti? | Ne zaman gidiyorsun?
+come | nasıl | zarf | | Come ti chiami? | Adın ne?
+perché | neden; çünkü | zarf | | Perché studi l'italiano? | Neden İtalyanca çalışıyorsun?
+quanto | ne kadar; kaç | zarf | | Quanto costa? | Ne kadar?
+quale | hangi | zamir | | Quale preferisci? | Hangisini tercih edersin? | çoğul: quali
+di dove | nereli | ifade | | Di dove sei? | Nerelisin?
+da dove | nereden | ifade | | Da dove vieni? | Nereden geliyorsun?
+qualcuno | biri | zamir | | C'è qualcuno? | Kimse var mı?
+qualcosa | bir şey | zamir | | Vuoi qualcosa da bere? | İçecek bir şey ister misin?
+niente | hiçbir şey | zamir | | Non voglio niente. | Hiçbir şey istemiyorum.
+nessuno | hiç kimse | zamir | | Non c'è nessuno. | Kimse yok.
+tutto | her şey; bütün | zamir | | Tutto bene? | Her şey yolunda mı?

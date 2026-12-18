@@ -1,0 +1,32 @@
+# Şehir ve yolculuk
+città | şehir | isim | d | Roma è una bella città. | Roma güzel bir şehir. | değişmez
+paese | ülke; köy | isim | e | L'Italia è un bel paese. | İtalya güzel bir ülke.
+strada | yol, sokak | isim | d | Attraversa la strada. | Yolun karşısına geç.
+via | cadde, sokak (adreste) | isim | d | Abito in via Roma. | Roma Caddesi'nde oturuyorum.
+piazza | meydan | isim | d | Ci vediamo in piazza. | Meydanda buluşalım.
+centro | merkez | isim | e | Vado in centro. | Merkeze gidiyorum.
+stazione | istasyon | isim | d | Dov'è la stazione? | İstasyon nerede?
+aeroporto | havalimanı | isim | e | Andiamo all'aeroporto. | Havalimanına gidiyoruz.
+albergo | otel | isim | e | L'albergo è vicino al mare. | Otel denize yakın. | eşi: hotel
+banca | banka | isim | d | La banca è chiusa. | Banka kapalı.
+ospedale | hastane | isim | e | L'ospedale è lontano. | Hastane uzak.
+chiesa | kilise | isim | d | Una chiesa antica. | Eski bir kilise.
+museo | müze | isim | e | Visitiamo il museo. | Müzeyi geziyoruz.
+ponte | köprü | isim | e | Il ponte di Rialto. | Rialto Köprüsü.
+treno | tren | isim | e | Prendo il treno per Firenze. | Floransa'ya trenle gidiyorum.
+autobus | otobüs | isim | e | L'autobus è in ritardo. | Otobüs gecikmeli. | değişmez
+macchina | araba | isim | d | Vado in macchina. | Arabayla gidiyorum.
+aereo | uçak | isim | e | L'aereo parte alle dieci. | Uçak onda kalkıyor.
+metropolitana | metro | isim | d | Prendiamo la metropolitana. | Metroya binelim. | kısaca: metro
+taxi | taksi | isim | e | Chiamo un taxi. | Bir taksi çağırıyorum. | değişmez
+bicicletta | bisiklet | isim | d | Vado in bicicletta. | Bisikletle gidiyorum. | kısaca: bici
+biglietto | bilet | isim | e | Un biglietto per Roma. | Roma'ya bir bilet.
+valigia | valiz | isim | d | La valigia è pronta. | Valiz hazır.
+viaggio | yolculuk | isim | e | Buon viaggio! | İyi yolculuklar!
+vacanza | tatil | isim | d | Sono in vacanza. | Tatildeyim.
+mappa | harita | isim | d | Hai una mappa? | Haritan var mı?
+destra | sağ | isim | d | Giri a destra. | Sağa dönün. | a destra: sağda / sağa
+sinistra | sol | isim | d | La banca è a sinistra. | Banka solda.
+dritto | dümdüz | zarf | | Vada sempre dritto. | Hep düz gidin.
+indirizzo | adres | isim | e | Qual è il tuo indirizzo? | Adresin ne?
+passaporto | pasaport | isim | e | Ecco il mio passaporto. | İşte pasaportum.

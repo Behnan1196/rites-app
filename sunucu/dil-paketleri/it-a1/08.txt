@@ -1,0 +1,33 @@
+# Ev ve eşyalar
+casa | ev | isim | d | Sono a casa. | Evdeyim.
+appartamento | daire | isim | e | Abito in un appartamento. | Bir dairede oturuyorum.
+stanza | oda | isim | d | La casa ha quattro stanze. | Evin dört odası var.
+camera da letto | yatak odası | isim | d | La camera da letto è piccola. | Yatak odası küçük.
+cucina | mutfak; yemek pişirme | isim | d | Siamo in cucina. | Mutfaktayız.
+bagno | banyo; tuvalet | isim | e | Dov'è il bagno? | Tuvalet nerede?
+soggiorno | oturma odası | isim | e | Guardiamo la TV in soggiorno. | Oturma odasında TV izliyoruz.
+porta | kapı | isim | d | Chiudi la porta! | Kapıyı kapat!
+finestra | pencere | isim | d | Apro la finestra. | Pencereyi açıyorum.
+tavolo | masa | isim | e | Il libro è sul tavolo. | Kitap masada.
+sedia | sandalye | isim | d | Prendi una sedia. | Bir sandalye al.
+letto | yatak | isim | e | Vado a letto. | Yatmaya gidiyorum.
+divano | kanepe | isim | e | Il gatto dorme sul divano. | Kedi kanepede uyuyor.
+armadio | dolap, gardırop | isim | e | I vestiti sono nell'armadio. | Giysiler dolapta.
+frigorifero | buzdolabı | isim | e | Il latte è nel frigorifero. | Süt buzdolabında. | kısaca: frigo
+lampada | lamba | isim | d | Accendi la lampada. | Lambayı yak.
+chiave | anahtar | isim | d | Dove sono le chiavi? | Anahtarlar nerede?
+telefono | telefon | isim | e | Il mio telefono è scarico. | Telefonumun şarjı bitti.
+computer | bilgisayar | isim | e | Lavoro al computer. | Bilgisayarda çalışıyorum. | değişmez
+televisione | televizyon | isim | d | Guardo la televisione. | Televizyon izliyorum. | kısaca: TV (tivù)
+piano | kat | isim | e | Abito al terzo piano. | Üçüncü katta oturuyorum.
+giardino | bahçe | isim | e | Il cane è in giardino. | Köpek bahçede.
+balcone | balkon | isim | e | Bevo il caffè sul balcone. | Kahvemi balkonda içerim.
+scala | merdiven | isim | d | Prendo le scale. | Merdivenleri kullanıyorum. | çoğulu yaygın: scale
+ascensore | asansör | isim | e | L'ascensore non funziona. | Asansör çalışmıyor.
+muro | duvar | isim | e | Il quadro è sul muro. | Tablo duvarda.
+bicchiere | bardak | isim | e | Un bicchiere d'acqua. | Bir bardak su.
+tazza | fincan | isim | d | Una tazza di tè. | Bir fincan çay.
+piatto | tabak; yemek | isim | e | Il piatto è pulito. | Tabak temiz.
+forchetta | çatal | isim | d | Mi serve una forchetta. | Bir çatala ihtiyacım var.
+coltello | bıçak | isim | e | Il coltello è affilato. | Bıçak keskin.
+cucchiaio | kaşık | isim | e | Un cucchiaio di zucchero. | Bir kaşık şeker.

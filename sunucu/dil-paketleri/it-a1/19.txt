@@ -1,0 +1,18 @@
+# Hareket fiilleri
+tornare | dönmek | fiil | | Torno a casa alle sei. | Altıda eve dönüyorum. | passato: sono tornato
+partire | yola çıkmak, hareket etmek | fiil | | Il treno parte alle otto. | Tren sekizde kalkıyor.
+arrivare | varmak | fiil | | Arrivo domani. | Yarın varıyorum. | passato: sono arrivato
+uscire | çıkmak | fiil | | Esco con gli amici. | Arkadaşlarla çıkıyorum. | esco, esci, esce, usciamo, uscite, escono
+entrare | girmek | fiil | | Entra pure! | Gir, lütfen!
+salire | çıkmak, binmek | fiil | | Salgo sull'autobus. | Otobüse biniyorum. | salgo, sali, sale…
+scendere | inmek | fiil | | Scendo alla prossima fermata. | Sonraki durakta iniyorum.
+passare | geçmek; uğramak | fiil | | Passo da te stasera. | Bu akşam sana uğrarım.
+restare | kalmak | fiil | | Resto a casa. | Evde kalıyorum.
+correre | koşmak | fiil | | Corro nel parco. | Parkta koşuyorum.
+guidare | araba kullanmak | fiil | | Guido con attenzione. | Dikkatli kullanırım.
+girare | dönmek; gezmek | fiil | | Giri a destra. | Sağa dönün.
+attraversare | karşıya geçmek | fiil | | Attraversiamo la strada. | Yolun karşısına geçelim.
+fermata | durak | isim | d | Dov'è la fermata dell'autobus? | Otobüs durağı nerede?
+a piedi | yürüyerek | zarf | | Vado a piedi. | Yürüyerek gidiyorum.
+in treno | trenle | zarf | | Viaggio in treno. | Trenle seyahat ediyorum. | in macchina, in aereo
+fino a | -e kadar | edat | | Vada fino alla piazza. | Meydana kadar gidin.

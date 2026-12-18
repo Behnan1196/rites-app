@@ -31,7 +31,7 @@ export const ACILIS_BEKLEMESI = 450;
 const DURDURMA_BEKLEMESI = 150;
 
 /** Ses çıkışını uyandıran, duyulmayan okuma (P-141). */
-const ISINMA = 'а, а';
+const ISINMA: Record<DilKodu, string> = { ru: 'а, а', it: 'a, a' };
 
 let sonIstek = 0;
 const bekle = (ms: number) => new Promise<void>((tamam) => setTimeout(tamam, ms));
@@ -54,7 +54,7 @@ export function seslendir(metin: string, dil: DilKodu, yavas = false, gecikme = 
     }
     // P-141: telefonun ses çıkışı uykudan uyanırken ilk sesin başı kesiliyor; önce duyulmayan kısa
     // bir okuma çıkışı uyandırır, asıl metin ardından (sıraya girer) tam duyulur.
-    s.speak(ISINMA, { language: SES_DILI[dil], volume: 0, rate: 1 });
+    s.speak(ISINMA[dil], { language: SES_DILI[dil], volume: 0, rate: 1 });
     s.speak(vurgusuz(metin), { language: SES_DILI[dil], rate: yavas ? 0.6 : 0.85 });
   })();
   return true;

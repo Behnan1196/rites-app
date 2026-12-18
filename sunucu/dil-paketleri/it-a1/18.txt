@@ -1,0 +1,25 @@
+# Günlük işler
+svegliarsi | uyanmak | fiil | | Mi sveglio alle sette. | Yedide uyanırım. | dönüşlü
+alzarsi | kalkmak | fiil | | Mi alzo presto. | Erken kalkarım. | dönüşlü
+lavarsi | yıkanmak | fiil | | Mi lavo le mani. | Ellerimi yıkıyorum. | dönüşlü
+vestirsi | giyinmek | fiil | | Mi vesto in fretta. | Aceleyle giyiniyorum. | dönüşlü
+chiamarsi | adı … olmak | fiil | | Come ti chiami? | Adın ne? | dönüşlü
+fare colazione | kahvaltı yapmak | fiil | | Faccio colazione in cucina. | Mutfakta kahvaltı yaparım.
+fare la doccia | duş almak | fiil | | Faccio la doccia la mattina. | Sabah duş alırım.
+fare la spesa | alışveriş yapmak (market) | fiil | | Faccio la spesa il sabato. | Cumartesi market alışverişi yaparım.
+pulire | temizlemek | fiil | | Pulisco la casa. | Evi temizliyorum. | -isc-: pulisco
+lavare | yıkamak | fiil | | Lavo i piatti. | Bulaşıkları yıkıyorum.
+preparare | hazırlamak | fiil | | Preparo la cena. | Akşam yemeğini hazırlıyorum.
+dormire | uyumak | fiil | | Dormo otto ore. | Sekiz saat uyurum.
+andare a letto | yatmak | fiil | | Vado a letto alle undici. | On birde yatarım.
+riposarsi | dinlenmek | fiil | | La domenica mi riposo. | Pazar günü dinlenirim. | dönüşlü
+telefonare | telefon etmek | fiil | | Telefono a mio figlio. | Oğluma telefon ediyorum.
+chiamare | çağırmak; aramak | fiil | | Ti chiamo stasera. | Bu akşam seni ararım.
+accendere | yakmak, açmak (cihaz) | fiil | | Accendo la luce. | Işığı açıyorum.
+spegnere | söndürmek, kapatmak | fiil | | Spegni la TV! | TV'yi kapat!
+portare fuori il cane | köpeği gezdirmek | fiil | | Porto fuori il cane. | Köpeği gezdiriyorum.
+di solito | genellikle | zarf | | Di solito mi alzo alle sette. | Genellikle yedide kalkarım.
+di mattina | sabahları | zarf | | Di mattina cammino. | Sabahları yürürüm.
+a volte | bazen | zarf | | A volte cucino io. | Bazen yemeği ben yaparım.
+ogni giorno | her gün | zarf | | Studio ogni giorno. | Her gün çalışırım.
+in fretta | aceleyle | zarf | | Mangio in fretta. | Aceleyle yiyorum.

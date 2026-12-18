@@ -2,6 +2,7 @@ import { BOS_TEKRAR, type Kelime } from '../dil';
 import {
   dinlemeOgeleri,
   doluAlistirma,
+  harfSirasiAdi,
   kuralBloklari,
   kurDogruMu,
   kurKaristir,
@@ -127,5 +128,14 @@ describe('Kurs (P-147)', () => {
       k('да', 'evet'),
     ];
     expect(dinlemeOgeleri(l)).toEqual([{ ru: 'Э́то дом.', tr: 'Bu bir ev.', kelime: 'дом', anlam: 'ev' }]);
+  });
+});
+
+describe('İtalyanca (P-150)', () => {
+  it('kesme işaretli cevap boşluğa bitişik dolar, sıra adı dile göre', () => {
+    expect(doluAlistirma({ cumle: 'Lei è ___amica.', cevap: "un'" })).toBe("Lei è un'amica.");
+    expect(kurDogruMu(['Parliamo', 'un', "po'", 'di', 'italiano.'], "Parliamo un po' di italiano.")).toBe(true);
+    expect(harfSirasiAdi('ru')).toBe('А–Я');
+    expect(harfSirasiAdi('it')).toBe('A–Z');
   });
 });

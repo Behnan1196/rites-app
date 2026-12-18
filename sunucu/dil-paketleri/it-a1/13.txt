@@ -1,0 +1,26 @@
+# Vücut ve sağlık
+corpo | vücut | isim | e | Il corpo umano. | İnsan vücudu.
+testa | baş | isim | d | Ho mal di testa. | Başım ağrıyor.
+occhio | göz | isim | e | Ha gli occhi azzurri. | Gözleri mavi. | çoğul: occhi
+orecchio | kulak | isim | e | Mi fa male l'orecchio. | Kulağım ağrıyor. | çoğul: le orecchie
+naso | burun | isim | e | Ho il naso chiuso. | Burnum tıkalı.
+bocca | ağız | isim | d | Apri la bocca. | Ağzını aç.
+dente | diş | isim | e | Mi fa male un dente. | Bir dişim ağrıyor.
+capelli | saç | isim | e | Ha i capelli grigi. | Saçları kır. | çoğul
+mano | el | isim | d | Lavati le mani. | Ellerini yıka. | çoğul: le mani
+braccio | kol | isim | e | Mi fa male il braccio. | Kolum ağrıyor. | çoğul: le braccia
+gamba | bacak | isim | d | Ho le gambe stanche. | Bacaklarım yorgun.
+piede | ayak | isim | e | Vado a piedi. | Yürüyerek gidiyorum.
+schiena | sırt | isim | d | Ho mal di schiena. | Sırtım ağrıyor.
+cuore | kalp | isim | e | Con tutto il cuore. | Bütün kalbimle.
+pancia | karın | isim | d | Ho mal di pancia. | Karnım ağrıyor.
+salute | sağlık | isim | d | La salute è importante. | Sağlık önemlidir.
+malato | hasta | sıfat | | Oggi sono malato. | Bugün hastayım.
+stanco | yorgun | sıfat | | Sono stanco. | Yorgunum. | kadın: stanca
+mal di… | … ağrısı | ifade | | Ho mal di denti. | Dişim ağrıyor.
+fare male | acıtmak, ağrımak | fiil | | Mi fa male la gamba. | Bacağım ağrıyor.
+febbre | ateş | isim | d | Ho la febbre. | Ateşim var.
+raffreddore | nezle | isim | e | Ho il raffreddore. | Nezleyim.
+medicina | ilaç | isim | d | Prendo la medicina. | İlacımı alıyorum.
+ricetta | reçete; tarif | isim | d | Ecco la ricetta. | İşte reçete.
+riposare | dinlenmek | fiil | | Devi riposare. | Dinlenmen lazım.

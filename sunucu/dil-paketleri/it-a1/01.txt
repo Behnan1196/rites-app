@@ -1,0 +1,32 @@
+# Selamlaşma ve kalıplar
+sì | evet | ifade | | Sì, certo. | Evet, tabii.
+no | hayır | ifade | | No, grazie. | Hayır, teşekkürler.
+grazie | teşekkürler | ifade | | Grazie mille! | Çok teşekkürler!
+prego | rica ederim; buyurun | ifade | | — Grazie! — Prego! | — Teşekkürler! — Rica ederim!
+per favore | lütfen | ifade | | Un caffè, per favore. | Bir kahve, lütfen.
+ciao | selam; hoşça kal (samimi) | ifade | | Ciao, come stai? | Selam, nasılsın?
+buongiorno | günaydın; iyi günler | ifade | | Buongiorno, signora! | Günaydın hanımefendi!
+buonasera | iyi akşamlar | ifade | | Buonasera a tutti! | Herkese iyi akşamlar!
+buonanotte | iyi geceler | ifade | | Buonanotte, figlio mio. | İyi geceler oğlum.
+arrivederci | hoşça kalın | ifade | | Arrivederci e grazie! | Hoşça kalın, teşekkürler!
+salve | merhaba (nötr) | ifade | | Salve, posso entrare? | Merhaba, girebilir miyim?
+a presto | yakında görüşürüz | ifade | | Ciao, a presto! | Hoşça kal, yakında görüşürüz!
+a domani | yarın görüşürüz | ifade | | A domani, Marco! | Yarın görüşürüz Marco!
+scusi | affedersiniz (resmî) | ifade | | Scusi, dov'è la stazione? | Affedersiniz, istasyon nerede? | samimi: scusa
+mi dispiace | üzgünüm | ifade | | Mi dispiace, non lo so. | Üzgünüm, bilmiyorum.
+certo | tabii | ifade | | Certo, va bene. | Tabii, olur.
+va bene | tamam, olur | ifade | | Va bene, andiamo. | Tamam, gidelim.
+d'accordo | anlaştık, katılıyorum | ifade | | Sono d'accordo con te. | Sana katılıyorum.
+come stai? | nasılsın? | ifade | | Ciao Anna, come stai? | Selam Anna, nasılsın? | resmî: come sta?
+bene | iyi | zarf | | Sto bene, grazie. | İyiyim, teşekkürler.
+così così | şöyle böyle | ifade | | — Come va? — Così così. | — Nasıl gidiyor? — Şöyle böyle.
+mi chiamo | adım … | ifade | | Mi chiamo Behnan. | Adım Behnan.
+piacere di conoscerla | tanıştığımıza memnun oldum | ifade | | Piacere di conoscerla, signora. | Tanıştığımıza memnun oldum hanımefendi. | kısaca: Piacere!
+benvenuto | hoş geldin | ifade | | Benvenuto in Italia! | İtalya'ya hoş geldin! | kadına: benvenuta
+di niente | bir şey değil | ifade | | — Grazie! — Di niente. | — Teşekkürler! — Bir şey değil.
+auguri | tebrikler, iyi dilekler | ifade | | Tanti auguri! | Nice yıllara!
+buon appetito | afiyet olsun | ifade | | Buon appetito a tutti! | Herkese afiyet olsun!
+permesso | izninizle | ifade | | Permesso, posso passare? | İzninizle, geçebilir miyim?
+come si dice…? | … nasıl denir? | ifade | | Come si dice "kitap" in italiano? | İtalyancada "kitap" nasıl denir?
+non capisco | anlamıyorum | ifade | | Scusi, non capisco. | Affedersiniz, anlamıyorum.
+può ripetere? | tekrar eder misiniz? | ifade | | Può ripetere, per favore? | Tekrar eder misiniz, lütfen?

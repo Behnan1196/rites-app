@@ -21,8 +21,8 @@ import { useVeri } from '@/veri/VeriSaglayici';
 
 /** İlerleme değişince sunucuya yazmadan önce bekleme. */
 const ESITLEME_BEKLEMESI = 4000;
-/** Son gönderilen dağarcığın imzası (ekran yeniden açılınca aynısı gitmesin). */
-let sonImza = '';
+/** Dil başına son gönderilen dağarcığın imzası (ekran yeniden açılınca aynısı gitmesin). */
+const sonImza: Partial<Record<DilKodu, string>> = {};
 
 function imza(kelimeler: readonly Kelime[]): string {
   return kelimeler.map((k) => `${k.id}:${k.yildiz ? 1 : 0}`).join('|');
@@ -34,11 +34,11 @@ export function useIlerlemeEsitleme(dil: DilKodu, kelimelerListesi: readonly Kel
   const acik = oturum.durum === 'var';
   const simdiki = kelimelerListesi ? imza(kelimelerListesi) : null;
   useEffect(() => {
-    if (!acik || simdiki === null || simdiki === sonImza || !kelimelerListesi) return;
+    if (!acik || simdiki === null || simdiki === sonImza[dil] || !kelimelerListesi) return;
     const zaman = setTimeout(() => {
       ilerlemeYaz(dil, kelimelerListesi).then(
         () => {
-          sonImza = simdiki;
+          sonImza[dil] = simdiki;
         },
         (e: unknown) => console.warn('Dil ilerlemesi yazılamadı', e),
       );
@@ -46,7 +46,7 @@ export function useIlerlemeEsitleme(dil: DilKodu, kelimelerListesi: readonly Kel
     return () => clearTimeout(zaman);
     // imza değişince yeniden kurulur.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [acik, simdiki]);
+  }, [acik, simdiki, dil]);
 }
 
 /**
