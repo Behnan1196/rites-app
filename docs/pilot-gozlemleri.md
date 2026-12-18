@@ -757,3 +757,8 @@ Ne dedi: "Youtube da yavaş rusça podcastler dinlerken, benzer italyanca içeri
 Nerede: Rusça (genel; ikinci dil)
 Sonuç: Görüş verildi (iki dil birlikte yürür; Rusça ana dil, İtalyanca dinleyerek; karışma "yabancı dil" etkisi). Uygulamada değişiklik yok; İtalyanca kursu istenirse aynı düzenle (`dil` sütunu) eklenebilir.
 
+### P-149 · 18 Aralık 2026 · Behnan
+Ne dedi: "Peki Rusça da seviye olarak değerlendirdiğimiz A1-A2-B1 gibi tanımlar, italyanca da da aynen geçerli mi, kelime sayısı ve gramer açısından"
+Nerede: Rusça / İtalyanca (genel)
+Sonuç: Görüş verildi: seviyeler (CEFR) ortak ve "neler yapabilir" diye tanımlı; kelime listesi ve gramer her dilin kendi sınav kurumunda (Rusça ТРКИ resmî listeler; İtalyancada CILS, CELI, PLIDA ve "Profilo della lingua italiana"). Uygulamada değişiklik yok.
+
