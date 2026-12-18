@@ -752,3 +752,8 @@ Ne dedi: "Güzel, daha yalın hale geldi. Ancak benim için yavaşlatıcı bir y
 Nerede: Rusça (bütün modül)
 Sonuç: Görüş: kart kart aralıklı tekrar bilinmeyeni ezberletmek için; tanıdığı kelimeleri tek tek onaylatmak yavaşlatıyor; İtalyanca deneyimi sınırı belli müfredatın işe yaradığını gösteriyor. → kararlar.md (Dil: kurs düzeni, A1 → A2).
 
+### P-148 · 18 Aralık 2026 · Behnan
+Ne dedi: "Youtube da yavaş rusça podcastler dinlerken, benzer italyanca içeriklere rastladım ve yıllar önce çalışmış olmama rağmen bana çok kolay ve anlaşılır geldi. Daha sonra düşünüyordum zaten italyancaya devam etmeye. Şimdi sorum şu, anadilim dışında ingilizce biliyorum, acaba rusça ile birlikte italyanca da çalışmak kafa karıştırıcı mı olur, yoksa birbirini destekleyebilir mi. Bazen Rusça bir cümle kuracakken italyancası aklıma geliyor, sanki beynimin aynı bölgesini paylaşıyorlar gibi."
+Nerede: Rusça (genel; ikinci dil)
+Sonuç: Görüş verildi (iki dil birlikte yürür; Rusça ana dil, İtalyanca dinleyerek; karışma "yabancı dil" etkisi). Uygulamada değişiklik yok; İtalyanca kursu istenirse aynı düzenle (`dil` sütunu) eklenebilir.
+
