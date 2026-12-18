@@ -21,6 +21,7 @@ import { BOSLUK, dilKodu, harfKarsilastir, yaziDogruMu, type DilKodu } from '@/m
 import {
   ALISTIRMA_ADI,
   doluAlistirma,
+  konusmaMi,
   kurDogruMu,
   kurKaristir,
   secenekler as secenekleriKur,
@@ -81,12 +82,14 @@ export default function Alistirmalar() {
       setBaslik(d.baslik ? `Dinle ve anla · ${d.baslik}` : 'Dinle ve anla');
     } else if (!liste.yukleniyor) {
       setGorevler(unite?.alistirmalar ?? []);
-      setBaslik(unite ? `${unite.sira}. ${unite.baslik}` : 'Alıştırmalar');
+      setBaslik(unite ? (konusmaMi(unite) ? unite.baslik : `${unite.sira}. ${unite.baslik}`) : 'Alıştırmalar');
     }
   }
 
   useEffect(() => () => sesiDurdur(), []);
 
+  // P-151: konuşma konusunun diyaloğu dinleme listesi gibi biter.
+  const dinlemeGibi = dinleModu || (!!unite && konusmaMi(unite));
   const toplam = gorevler?.length ?? 0;
   const bitti = gorevler !== null && sira >= toplam && toplam > 0;
   const simdiki = gorevler && sira < toplam ? gorevler[sira] : undefined;
@@ -162,15 +165,15 @@ export default function Alistirmalar() {
           {bitti && (
             <View style={stiller.bitis}>
               <Ionicons name="checkmark-circle" size={56} color={renk.ana} />
-              <Yazi tur="bolumBasligi">{dinleModu ? 'Bitti' : ilkTur ? 'Ünite bitti' : 'Tekrar bitti'}</Yazi>
+              <Yazi tur="bolumBasligi">{dinlemeGibi ? 'Bitti' : ilkTur ? 'Ünite bitti' : 'Tekrar bitti'}</Yazi>
               <Yazi style={stiller.ortala}>
-                {dinleModu ? `${toplam} cümle dinledin; ${dogru} tanesini anladın.` : `${dogru} / ${toplam} doğru`}
+                {dinlemeGibi ? `${toplam} cümle dinledin; ${dogru} tanesini anladın.` : `${dogru} / ${toplam} doğru`}
               </Yazi>
               {yanlislar.length > 0 && (
                 <Dugme
                   tur="ikincil"
                   etiket={
-                    dinleModu
+                    dinlemeGibi
                       ? `Anlamadıklarını yeniden dinle (${yanlislar.length})`
                       : `Yanlışları yeniden çalış (${yanlislar.length})`
                   }

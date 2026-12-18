@@ -3,6 +3,8 @@ import {
   dinlemeOgeleri,
   doluAlistirma,
   harfSirasiAdi,
+  kursUniteleri,
+  oburDildeki,
   kuralBloklari,
   kurDogruMu,
   kurKaristir,
@@ -137,5 +139,31 @@ describe('İtalyanca (P-150)', () => {
     expect(kurDogruMu(['Parliamo', 'un', "po'", 'di', 'italiano.'], "Parliamo un po' di italiano.")).toBe(true);
     expect(harfSirasiAdi('ru')).toBe('А–Я');
     expect(harfSirasiAdi('it')).toBe('A–Z');
+  });
+});
+
+describe('Konuşma konuları (P-151)', () => {
+  it('gramer ilerlemesine sayılmaz; aynı konu öbür dilde', () => {
+    const k = (id: string, seviye: string, sira: number): Unite =>
+      ({
+        id,
+        dil: 'it',
+        seviye,
+        sira,
+        baslik: id,
+        ozet: '',
+        kural: '',
+        guncelleme: '',
+        alistirmalar: [],
+        tamam: null,
+        dogru: 0,
+        toplam: 0,
+      }) as Unite;
+    const l = [k('it-k01', 'K', 1), k('it-a1-u01', 'A1', 1)];
+    expect(kursUniteleri(l).map((u) => u.id)).toEqual(['it-a1-u01']);
+    expect(siradakiUnite([k('it-k01', 'K', 1)])).toBeNull();
+    expect(oburDildeki('it-k05', 'it')).toEqual({ dil: 'ru', id: 'ru-k05' });
+    expect(oburDildeki('ru-k11', 'ru')).toEqual({ dil: 'it', id: 'it-k11' });
+    expect(oburDildeki('it-a1-u01', 'it')).toBeNull();
   });
 });

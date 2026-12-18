@@ -29,3 +29,8 @@ Eski paketler (`ru-deneme`, `ru-temel-1…3`, `ru-hal-1`) sunucuda kapalı (`akt
 - **Üniteler:** `it-a1-uniteler.txt`, 13 ünite, 208 alıştırma; biçim Rusçayla aynı.
 - **Denetim:** `python3 it_a1_sql.py kelime` ve `python3 it_a1_sql.py unite` (biçim, tür, cins, tekrar, Kiril harf, boşluk, seçenek; sorun varsa çıkış 1). Bu komutlar tam SQL de üretir.
 - **Yükleme (kısa sorgu):** `python3 it_a1_yukle_sql.py 01 10`, `… 11 20`, `python3 it_a1_unite_yukle_sql.py`: dosyalar `$t$…$t$` içinde gider, satırlar sunucuda ayrılır.
+
+## Konuşma konuları (P-151)
+
+- `konusma.txt`: her satır `Türkçe | Rusça | İtalyanca`; konu başına kalıplar, `---`, diyalog. 11 konu, iki dilde 22 ünite (`ru-kNN`, `it-kNN`, seviye `K`).
+- `python3 konusma_sql.py`: denetim (Rusça vurgu, Latin / Kiril karışması) ve sunucuda ayrıştıran tek SQL; `--json` uygulama biçimi.

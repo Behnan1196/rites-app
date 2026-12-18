@@ -1,7 +1,7 @@
 // P-147: Rusça kurs düzeni (`docs/dil-ogrenimi.md` §11). Seviye → ünite (bilgi kartı) → alıştırmalar;
 // Sözlük (arama, dizme, yıldız). Saf mantık: arayüzden ve veritabanından bağımsız.
 
-import { BOSLUK, cumleMi, sade, TUR_GRUPLARI, type DilKodu, type Kelime } from './dil';
+import { BOSLUK, cumleMi, DILLER, sade, TUR_GRUPLARI, type DilKodu, type Kelime } from './dil';
 import type { Gun } from './tarih';
 
 export type AlistirmaTuru = 'bosluk' | 'sec' | 'dinle' | 'kur';
@@ -49,11 +49,39 @@ export type SunucuUnitesi = Omit<Unite, 'tamam' | 'dogru' | 'toplam'>;
 export const SEVIYE_ADI: Record<string, string> = {
   A1: 'A1 · Temel düzey',
   A2: 'A2 · Temel düzey 2',
+  K: 'Konuşma',
 };
 
-/** Seviyedeki ilk bitmemiş ünite (sıradaki); hepsi bittiyse null. */
+/**
+ * P-151: konuşma konuları (yol tarifi, günlük rutin…). Gramer üniteleri gibi saklanır ama seviyesi
+ * 'K'; her dilde aynı konu aynı numarayla (`ru-k05` ↔ `it-k05`). Kalıplar bilgi kartında, diyalog
+ * "dinle" alıştırmaları olarak.
+ */
+export const KONUSMA = 'K';
+
+export function konusmaMi(u: Pick<Unite, 'seviye'>): boolean {
+  return u.seviye === KONUSMA;
+}
+
+/** Kursun gramer üniteleri (konuşma konuları hariç). */
+export function kursUniteleri<T extends Pick<Unite, 'seviye'>>(uniteler: readonly T[]): T[] {
+  return uniteler.filter((u) => !konusmaMi(u));
+}
+
+/** Konuşma konusunun öbür dildeki kimliği: `it-k05` → `ru-k05`. Konuşma değilse null. */
+export function oburDildeki(id: string, dil: DilKodu): { dil: DilKodu; id: string } | null {
+  const m = /^[a-z]+-(k\d+)$/.exec(id);
+  const obur = DILLER.find((d) => d !== dil);
+  return m && obur ? { dil: obur, id: `${obur}-${m[1]}` } : null;
+}
+
+/** Seviyedeki ilk bitmemiş ünite (sıradaki); hepsi bittiyse null. Konuşma konuları sayılmaz. */
 export function siradakiUnite(uniteler: readonly Unite[]): Unite | null {
-  return [...uniteler].sort((a, b) => a.sira - b.sira).find((u) => u.tamam === null) ?? null;
+  return (
+    kursUniteleri(uniteler)
+      .sort((a, b) => a.sira - b.sira)
+      .find((u) => u.tamam === null) ?? null
+  );
 }
 
 export function seviyeOzeti(uniteler: readonly Unite[]): { tamam: number; toplam: number } {

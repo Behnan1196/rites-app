@@ -14,7 +14,7 @@ import { ProgramSatiri } from '@/bilesen/yasam/parcalar';
 import { useProgramFormu } from '@/bilesen/yasam/ProgramFormu';
 import { useProgramlar } from '@/bilesen/yasam/useProgramlar';
 import { DIL_ADI, DILLER, type DilKodu } from '@/mantik/dil';
-import { SEVIYE_ADI, seviyeOzeti, siradakiUnite } from '@/mantik/dilKurs';
+import { kursUniteleri, SEVIYE_ADI, seviyeOzeti, siradakiUnite } from '@/mantik/dilKurs';
 import { kutuphaneSayiMetni } from '@/mantik/kutuphane';
 import { yildizMetni } from '@/mantik/program';
 import { uniteler } from '@/veri/dilKurs';
@@ -139,7 +139,7 @@ export default function Programlar() {
 
 /** Programlar'da bir dil kursunun satırı: sıradaki ünite ya da tamamlanan sayısı. */
 function DilSatiri({ dil }: { dil: DilKodu }) {
-  const hepsi = useSorgu(['dil'], (o) => uniteler(o, dil), [dil]).veri ?? [];
+  const hepsi = kursUniteleri(useSorgu(['dil'], (o) => uniteler(o, dil), [dil]).veri ?? []);
   const siradaki = siradakiUnite(hepsi);
   const ozet = seviyeOzeti(hepsi);
   const metin =

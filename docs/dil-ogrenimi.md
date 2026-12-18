@@ -127,7 +127,17 @@ Rusçayla aynı düzen, ayrı dil (`dil = 'it'`): Programlar → İtalyanca → 
 
 - **İçerik:** 13 ünite (208 alıştırma), 613 kelime, aynı 20 konu. Ünite sırası "Profilo della lingua italiana" A1 dilbilgisine göre (kararlar.md, P-150).
 - **Farklar:** cins yalnız eril / dişil; sıralama A–Z; telefonun İtalyanca sesi (it-IT); klavye ipucu "à, è gibi imler gerekmez"; yazımda imler sayılmaz.
+- **Konuşma konuları (P-151):** iki dilde ortak; bkz. §13.
 - **Ölçü:** Rusçayla yan yana ilerleme (ünite sayısı, yıldızlar) kendini değerlendirmek için; Claude dil başına okur.
+
+## 13. Paralel konuşma konuları (P-151)
+
+Gramer her dilde kendi sırasıyla; günlük durumlar iki dilde aynı. Aynı Türkçe cümleyi iki dilde duymak hem karşılaştırma hem akılda kalma için.
+
+- **Konular:** tanışma, günlük rutin, aile, hava ve saat, yol tarifi, ulaşım ve bilet, otel, kafe ve lokanta, pazar ve market, eczane ve doktor, telefon.
+- **İçerik:** kalıp cümleler (8–9) ve kısa diyalog (8 replik). Diyalog önce yazısız dinlenir; Göster ile metin ve Türkçesi.
+- **Geçiş:** konunun sayfasında "Aynı konu Rusçada / İtalyancada".
+- **Kaynak:** tek dosya, üç sütun (Türkçe | Rusça | İtalyanca); her yeni konu iki dile birden eklenir.
 
 ## Açık sorular
 

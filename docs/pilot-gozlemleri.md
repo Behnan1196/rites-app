@@ -767,3 +767,8 @@ Sonuç: Görüş verildi: seviyeler (CEFR) ortak ve "neler yapabilir" diye tanı
 Ne dedi: "Aslında A1 seviyesi italyancayı aynı şekilde Rites da kurarsak, kendimi değerlendirmem ve motivasyon açısından hoş olacak gibi"
 Nerede: Programlar → İtalyanca (yeni)
 Sonuç: Yapıldı. Programlar'da Rusça'nın altında İtalyanca; aynı kurs düzeni: A1, 13 ünite (208 alıştırma), Sözlük 613 kelime (aynı 20 konu). Ekranlar dili adresten alır (`?dil=it`). → kararlar.md (Dil: İtalyanca A1).
+
+### P-151 · 18 Aralık 2026 · Behnan
+Ne dedi: "Güzel, italyancayı hatırlamak ve ilerlemek gayet rahat olacak, ancak burada beklediğim destekleme şu şekilde, Örneğin yol tarifi veya günlük rutinim konusunda paralel çalışabilirim. Gramer konusu çok farklı tabi, ya da italyancada andare venire ile hızlı geçtiğim bit konu rusçada bir kabus olabilir. O yüzden grameri farklı çalışmalıyım, ama pratik konuşma konuları sanki paralel olarak daha destekleyici ve hatta akılda kalıcı olabilir"
+Nerede: Rusça / İtalyanca
+Sonuç: Yapıldı. Her dilde "Konuşma" bölümü: aynı 11 konu (tanışma … telefonda), aynı Türkçe replikler; kalıplar ve yazısız dinlenen diyalog; konunun içinde "Aynı konu Rusçada / İtalyancada". Gramer üniteleri dile göre ayrı kalır. → kararlar.md (Dil: paralel konuşma konuları).

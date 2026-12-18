@@ -1,4 +1,4 @@
-// Dil kursu (P-138; `docs/dil-ogrenimi.md`): Programlar → Rusça / İtalyanca (P-150, `?dil=it`). P-147: kurs düzeni. Seviye (A1 · tamamlanan
+// Dil kursu (P-138; `docs/dil-ogrenimi.md`): Programlar → Rusça / İtalyanca (P-150, `?dil=it`). P-147: kurs düzeni; P-151: Konuşma konuları. Seviye (A1 · tamamlanan
 // üniteler), üniteler (bilgi kartı ve alıştırmalar), Sözlük, Dinle ve anla. Kelime paketleri ve üniteler
 // sunucudan kendiliğinden iner (P-146); oturum açıksa yıldızlar ve ünite sonuçları kişinin kendi
 // sunucu satırlarına yazılır.
@@ -18,6 +18,8 @@ import { DIL_ADI, dilKodu, type DilKodu } from '@/mantik/dil';
 import {
   dinlemeOgeleri,
   karistir,
+  konusmaMi,
+  kursUniteleri,
   SEVIYE_ADI,
   seviyeOzeti,
   siradakiUnite,
@@ -42,7 +44,9 @@ export default function DilEkrani() {
   const sozluk = sozlukKelimeleri(liste.veri ?? []);
   const yildizli = sozluk.filter((k) => k.yildiz).length;
   const hepsi = uniteListesi.veri ?? [];
-  const seviyeler = [...new Set(hepsi.map((u) => u.seviye))];
+  const kurs = kursUniteleri(hepsi);
+  const konusmalar = hepsi.filter(konusmaMi);
+  const seviyeler = [...new Set(kurs.map((u) => u.seviye))];
   const siradaki = siradakiUnite(hepsi);
   const bos = !liste.yukleniyor && !uniteListesi.yukleniyor && sozluk.length === 0 && hepsi.length === 0;
 
@@ -67,7 +71,7 @@ export default function DilEkrani() {
       )}
 
       {seviyeler.map((seviye) => {
-        const seviyeUniteleri = hepsi.filter((u) => u.seviye === seviye);
+        const seviyeUniteleri = kurs.filter((u) => u.seviye === seviye);
         const ozet = seviyeOzeti(seviyeUniteleri);
         return (
           <View key={seviye} style={stiller.seviye}>
@@ -92,6 +96,22 @@ export default function DilEkrani() {
         );
       })}
 
+      {konusmalar.length > 0 && (
+        <View style={stiller.seviye}>
+          <View style={stiller.seviyeBasi}>
+            <Yazi tur="bolumBasligi" accessibilityRole="header">
+              Konuşma
+            </Yazi>
+            <Yazi tur="ikincil">
+              {`Günlük durumlar, öbür dille aynı konular · ${seviyeOzeti(konusmalar).tamam} / ${konusmalar.length} dinlendi`}
+            </Yazi>
+          </View>
+          {konusmalar.map((u) => (
+            <UniteSatiri key={u.id} u={u} siradaki={false} bugun={bugun} dil={DIL} />
+          ))}
+        </View>
+      )}
+
       {sozluk.length > 0 && (
         <View style={stiller.seviye}>
           <Satir
@@ -114,8 +134,11 @@ export default function DilEkrani() {
 
 function UniteSatiri({ u, siradaki, bugun, dil }: { u: Unite; siradaki: boolean; bugun: Gun; dil: DilKodu }) {
   const bitti = u.tamam !== null;
+  const konusma = konusmaMi(u);
   const durum = bitti
-    ? `Tamamlandı · ${u.dogru}/${u.toplam} · ${goreliTarih(u.tamam ?? bugun, bugun)}`
+    ? konusma
+      ? `Dinlendi · ${goreliTarih(u.tamam ?? bugun, bugun)}`
+      : `Tamamlandı · ${u.dogru}/${u.toplam} · ${goreliTarih(u.tamam ?? bugun, bugun)}`
     : siradaki
       ? 'Sıradaki'
       : '';
@@ -123,7 +146,7 @@ function UniteSatiri({ u, siradaki, bugun, dil }: { u: Unite; siradaki: boolean;
     <Pressable
       onPress={() => router.push(`/yasam/dil/unite/${u.id}?dil=${dil}`)}
       accessibilityRole="button"
-      accessibilityLabel={`Ünite ${u.sira}: ${u.baslik}. ${durum}`}
+      accessibilityLabel={`${konusma ? 'Konuşma' : 'Ünite'} ${u.sira}: ${u.baslik}. ${durum}`}
       style={({ pressed }) => [stiller.unite, siradaki && stiller.uniteSiradaki, pressed && { opacity: 0.75 }]}
     >
       <View style={[stiller.numara, bitti && stiller.numaraBitti]}>

@@ -971,3 +971,10 @@ Kart modelinin bir sonraki adımı. Çeşitler alan alan tasarlanır; pilotta il
 - **A1 üniteleri ("Profilo della lingua italiana" sırasına göre):** 1 Essere ve zamirler · 2 Cinsiyet, çoğul, un/una · 3 Belirli artikel · 4 Avere, c'è / ci sono · 5 -are fiilleri · 6 -ere / -ire (-isc-) · 7 Düzensizler ve modal fiiller · 8 Sıfat uyumu, iyelik · 9 Edatlar ve birleşik edatlar · 10 Dönüşlü fiiller · 11 Saat, tarih, sayılar · 12 Mi piace · 13 Passato prossimo giriş. Her ünitede 15–17 alıştırma, dört tür. — Öneri (P-150)
 - **A1 sözlüğü ≈ 600 kelime** (613), Rusçadaki 20 konu adıyla; İtalyancada cins yalnız eril / dişil. Rusçadan az: İtalyanca A1 listeleri daha kısa ve kelimelerin çoğu İngilizceden tanıdık. — Öneri (P-150)
 - **Yazım denetimi:** à, è, é gibi imler ve büyük harf sayılmaz (Rusçada vurgu işareti gibi); kesme işaretli cevaplar (l', dall') imsiz yazılabilir. — Öneri (P-150)
+
+## Dil: paralel konuşma konuları (18 Aralık, P-151)
+
+- **Gramer dile göre ayrı, konuşma konuları ortak:** iki dilde aynı konular, aynı sıra, aynı Türkçe replikler; biri öbürünü destekler. — Ürün sahibi (P-151)
+- **Yer:** her dil ekranında ünitelerin altında "Konuşma" bölümü; konunun içinde "Aynı konu Rusçada / İtalyancada" düğmesi. Gramer ilerlemesine ve "Sıradaki"ye sayılmaz. — Ürün sahibi (P-151: önerilen)
+- **Konunun içi:** önce diyalog yazısız dinlenir (her replikte Göster, Anladım / Anlamadım), sonra kalıp cümleler ve diyaloğun metni, dokununca dinlenir. — Ürün sahibi (P-151: diyalog ve kalıplar)
+- **İlk 11 konu:** Tanışma · Günlük rutin · Aile · Hava ve saat · Yol tarifi · Ulaşım ve bilet · Otelde · Kafede, lokantada · Pazarda, markette · Eczanede, doktorda · Telefonda. Her birinde 8–9 kalıp, 8 replik, A1 düzeyinde. — Ürün sahibi (P-151: dört grup); konular ve replikler: Öneri

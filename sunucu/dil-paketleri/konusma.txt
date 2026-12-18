@@ -1,0 +1,217 @@
+# Konuşma konuları (P-151): iki dilde aynı konu, aynı replikler. Biçim:
+#   === kNN | sıra | başlık | özet
+#   kalıp satırları: Türkçe | Rusça (vurgulu) | İtalyanca
+#   ---
+#   diyalog replikleri: Türkçe | Rusça | İtalyanca
+# Her dilde ayrı ünite olur (ru-kNN, it-kNN; seviye 'K'): kalıplar ve diyaloğun metni bilgi kartında,
+# replikler "dinle" alıştırması. Denetim ve SQL: python3 konusma_sql.py
+
+=== k01 | 1 | Tanışma | Adın ne? Nerelisin? Ne iş yapıyorsun?
+Adın ne? | Как тебя́ зову́т? | Come ti chiami?
+Adınız ne? | Как вас зову́т? | Come si chiama?
+Benim adım Behnan. | Меня́ зову́т Бехна́н. | Mi chiamo Behnan.
+Nerelisiniz? | Отку́да вы? | Di dov'è?
+Türküm, İstanbulluyum. | Я ту́рок, из Стамбу́ла. | Sono turco, di Istanbul.
+Memnun oldum. | О́чень прия́тно. | Piacere.
+Ne iş yapıyorsunuz? | Кем вы рабо́таете? | Che lavoro fa?
+Emekliyim, eskiden mühendistim. | Я на пе́нсии, ра́ньше я был инжене́ром. | Sono in pensione, prima ero ingegnere.
+Biraz konuşabiliyorum; daha yavaş konuşur musunuz? | Я немно́го говорю́. Говори́те, пожа́луйста, ме́дленнее. | Parlo un po'. Può parlare più piano, per favore?
+---
+— Selam! Benim adım Anna. Ya senin? | — Приве́т! Меня́ зову́т А́нна. А тебя́? | — Ciao! Mi chiamo Anna. E tu?
+— Benim adım Behnan. Memnun oldum. | — Меня́ зову́т Бехна́н. О́чень прия́тно. | — Mi chiamo Behnan. Piacere.
+— Nerelisin? | — Отку́да ты? | — Di dove sei?
+— Türküm, İstanbul'da yaşıyorum. | — Я ту́рок, живу́ в Стамбу́ле. | — Sono turco, abito a Istanbul.
+— Ne iş yapıyorsun? | — Кем ты рабо́таешь? | — Che lavoro fai?
+— Emekliyim. Şimdi dil öğreniyorum. | — Я на пе́нсии. Сейча́с я учу́ языки́. | — Sono in pensione. Adesso studio le lingue.
+— Harika! Ben öğretmenim. | — Здо́рово! А я учи́тельница. | — Che bello! Io sono insegnante.
+— Görüşmek üzere! | — До встре́чи! | — A presto!
+
+=== k02 | 2 | Günlük rutin | Kaçta kalkarsın? Gün nasıl geçer?
+Saat yedide kalkarım. | Я встаю́ в семь часо́в. | Mi alzo alle sette.
+Önce duş alırım, sonra kahvaltı yaparım. | Снача́ла я принима́ю душ, пото́м за́втракаю. | Prima faccio la doccia, poi faccio colazione.
+Sabahları köpeği gezdiririm. | У́тром я гуля́ю с соба́кой. | La mattina porto fuori il cane.
+Öğleden sonra bilgisayarda çalışırım. | Днём я рабо́таю за компью́тером. | Il pomeriggio lavoro al computer.
+Akşam yemeğini eşimle yerim. | Я у́жинаю с жено́й. | Ceno con mia moglie.
+Akşamları kitap okurum ya da film izlerim. | Ве́чером я чита́ю и́ли смотрю́ фильм. | La sera leggo o guardo un film.
+On bir gibi yatarım. | Я ложу́сь спать о́коло оди́ннадцати. | Vado a letto verso le undici.
+Genellikle erken kalkarım, bazen geç. | Обы́чно я встаю́ ра́но, иногда́ по́здно. | Di solito mi alzo presto, a volte tardi.
+---
+— Sabahları kaçta kalkıyorsun? | — Во ско́лько ты встаёшь у́тром? | — A che ora ti alzi la mattina?
+— Genellikle yedide. Ya sen? | — Обы́чно в семь. А ты? | — Di solito alle sette. E tu?
+— Ben daha geç, sekizde. Sonra ne yapıyorsun? | — Я по́зже, в во́семь. А что ты де́лаешь пото́м? | — Io più tardi, alle otto. E poi cosa fai?
+— Köpeği gezdiriyorum, sonra kahvaltı yapıyorum. | — Гуля́ю с соба́кой, пото́м за́втракаю. | — Porto fuori il cane, poi faccio colazione.
+— Öğleden sonra ne yapıyorsun? | — А что ты де́лаешь днём? | — E il pomeriggio cosa fai?
+— Bilgisayarda çalışıyorum ve dil çalışıyorum. | — Рабо́таю за компью́тером и учу́ языки́. | — Lavoro al computer e studio le lingue.
+— Ya akşamları? | — А ве́чером? | — E la sera?
+— Akşamları eşimle yemek yiyoruz ve bir film izliyoruz. | — Ве́чером мы с жено́й у́жинаем и смо́трим фильм. | — La sera io e mia moglie ceniamo e guardiamo un film.
+
+=== k03 | 3 | Aile | Evli misin? Çocuğun var mı?
+Evli misiniz? | Вы жена́ты? | È sposato?
+Evet, evliyim. | Да, я жена́т. | Sì, sono sposato.
+Çocuğunuz var mı? | У вас есть де́ти? | Ha figli?
+Bir oğlum var. | У меня́ есть сын. | Ho un figlio.
+Oğlum yurt dışında yaşıyor. | Мой сын живёт за грани́цей. | Mio figlio vive all'estero.
+Eşim diyetisyen. | Моя́ жена́ — дието́лог. | Mia moglie è dietista.
+Kardeşin var mı? | У тебя́ есть брат и́ли сестра́? | Hai fratelli o sorelle?
+Bir köpeğimiz var. | У нас есть соба́ка. | Abbiamo un cane.
+---
+— Bu fotoğraftaki kim? | — Кто э́то на фо́то? | — Chi è nella foto?
+— Bu benim eşim, bu da oğlum. | — Э́то моя́ жена́, а э́то мой сын. | — Questa è mia moglie e questo è mio figlio.
+— Oğlun kaç yaşında? | — Ско́лько лет твоему́ сы́ну? | — Quanti anni ha tuo figlio?
+— Otuz yaşında. Yurt dışında yaşıyor. | — Ему́ три́дцать лет. Он живёт за грани́цей. | — Ha trent'anni. Vive all'estero.
+— Sık konuşuyor musunuz? | — Вы ча́сто разгова́риваете? | — Vi sentite spesso?
+— Evet, her hafta telefonda konuşuyoruz. | — Да, ка́ждую неде́лю говори́м по телефо́ну. | — Sì, ci sentiamo ogni settimana al telefono.
+— Ya bu köpek? | — А э́та соба́ка? | — E questo cane?
+— O da ailemizden! | — Она́ то́же член семьи́! | — Anche lui fa parte della famiglia!
+
+=== k04 | 4 | Hava ve saat | Saat kaç? Hava nasıl?
+Saat kaç? | Кото́рый час? | Che ore sono?
+Saat üç buçuk. | Сейча́с три три́дцать. | Sono le tre e mezza.
+Kaçta buluşalım? | Во ско́лько встре́тимся? | A che ora ci vediamo?
+Saat altıda. | В шесть часо́в. | Alle sei.
+Bugün hava nasıl? | Кака́я сего́дня пого́да? | Che tempo fa oggi?
+Hava sıcak ve güneşli. | Жа́рко и со́лнечно. | Fa caldo e c'è il sole.
+Yağmur yağıyor, şemsiyeni al. | Идёт дождь, возьми́ зонт. | Piove, prendi l'ombrello.
+Yarın kar yağacak. | За́втра бу́дет снег. | Domani nevica.
+---
+— Affedersiniz, saat kaç? | — Извини́те, кото́рый час? | — Scusi, che ore sono?
+— Dörde çeyrek var. | — Без че́тверти четы́ре. | — Sono le quattro meno un quarto.
+— Teşekkürler. Bugün çok soğuk, değil mi? | — Спаси́бо. Сего́дня о́чень хо́лодно, пра́вда? | — Grazie. Oggi fa molto freddo, vero?
+— Evet, sıfır derece. | — Да, ноль гра́дусов. | — Sì, zero gradi.
+— Yarın hava nasıl olacak? | — А кака́я пого́да бу́дет за́втра? | — E domani che tempo farà?
+— Yarın kar yağacakmış. | — Говоря́т, за́втра бу́дет снег. | — Dicono che domani nevica.
+— O zaman evde kalırım. | — Тогда́ я оста́нусь до́ма. | — Allora resto a casa.
+— Ben de! | — Я то́же! | — Anch'io!
+
+=== k05 | 5 | Yol tarifi | Nerede? Sağa, sola, dümdüz.
+Affedersiniz, istasyon nerede? | Извини́те, где вокза́л? | Scusi, dov'è la stazione?
+Buraya uzak mı? | Э́то далеко́ отсю́да? | È lontano da qui?
+Dümdüz gidin. | Иди́те пря́мо. | Vada sempre dritto.
+Sağa dönün. | Поверни́те напра́во. | Giri a destra.
+Sola dönün. | Поверни́те нале́во. | Giri a sinistra.
+İkinci sokaktan sağa. | На второ́й у́лице напра́во. | Alla seconda strada a destra.
+Yürüyerek on dakika. | Де́сять мину́т пешко́м. | Dieci minuti a piedi.
+Haritada gösterebilir misiniz? | Вы мо́жете показа́ть на ка́рте? | Può mostrarmi sulla mappa?
+---
+— Affedersiniz, müze nerede? | — Извини́те, где музе́й? | — Scusi, dov'è il museo?
+— Müze mi? Buraya yakın. | — Музе́й? Э́то недалеко́. | — Il museo? È qui vicino.
+— Yürüyerek gidebilir miyim? | — Мо́жно дойти́ пешко́м? | — Posso andare a piedi?
+— Evet, yürüyerek on dakika. | — Да, де́сять мину́т пешко́м. | — Sì, dieci minuti a piedi.
+— Meydana kadar dümdüz gidin, sonra sola dönün. | — Иди́те пря́мо до пло́щади, пото́м поверни́те нале́во. | — Vada dritto fino alla piazza, poi giri a sinistra.
+— Müze sağda, kilisenin yanında. | — Музе́й спра́ва, ря́дом с це́рковью. | — Il museo è a destra, vicino alla chiesa.
+— Çok teşekkür ederim! | — Большо́е спаси́бо! | — Grazie mille!
+— Rica ederim, iyi geziler! | — Не́ за что, хоро́шей прогу́лки! | — Prego, buona visita!
+
+=== k06 | 6 | Ulaşım ve bilet | Bilet, tren, otobüs
+Bir bilet, lütfen. | Оди́н биле́т, пожа́луйста. | Un biglietto, per favore.
+Gidiş-dönüş. | Туда́ и обра́тно. | Andata e ritorno.
+Tren kaçta kalkıyor? | Во ско́лько отхо́дит по́езд? | A che ora parte il treno?
+Hangi perondan? | С како́й платфо́рмы? | Da quale binario?
+Bu otobüs merkeze gidiyor mu? | Э́тот авто́бус идёт в центр? | Questo autobus va in centro?
+Nerede inmeliyim? | Где мне вы́йти? | Dove devo scendere?
+Bilet ne kadar? | Ско́лько сто́ит биле́т? | Quanto costa il biglietto?
+Tren gecikiyor. | По́езд опа́здывает. | Il treno è in ritardo.
+---
+— Havalimanına bir bilet, lütfen. | — Оди́н биле́т до аэропо́рта, пожа́луйста. | — Un biglietto per l'aeroporto, per favore.
+— Tek yön mü, gidiş-dönüş mü? | — В оди́н коне́ц и́ли туда́ и обра́тно? | — Solo andata o andata e ritorno?
+— Tek yön. Ne kadar? | — В оди́н коне́ц. Ско́лько сто́ит? | — Solo andata. Quanto costa?
+— Yirmi. Kartla da ödeyebilirsiniz. | — Два́дцать. Мо́жно плати́ть ка́ртой. | — Venti. Può pagare anche con la carta.
+— Tren kaçta kalkıyor? | — Во ско́лько отхо́дит по́езд? | — A che ora parte il treno?
+— On dakika sonra, üçüncü perondan. | — Че́рез де́сять мину́т, с тре́тьей платфо́рмы. | — Tra dieci minuti, dal binario tre.
+— Havalimanına ne kadar sürüyor? | — Ско́лько е́хать до аэропо́рта? | — Quanto ci vuole per l'aeroporto?
+— Yarım saat. İyi yolculuklar! | — Полчаса́. Счастли́вого пути́! | — Mezz'ora. Buon viaggio!
+
+=== k07 | 7 | Otelde | Rezervasyon, oda, kahvaltı
+Rezervasyonum var. | У меня́ заброни́рован но́мер. | Ho una prenotazione.
+İki kişilik bir oda istiyorum. | Мне ну́жен двухме́стный но́мер. | Vorrei una camera doppia.
+Kaç gece? | На ско́лько ноче́й? | Per quante notti?
+Üç gece. | На три но́чи. | Per tre notti.
+Kahvaltı dahil mi? | За́втрак включён? | La colazione è inclusa?
+Kahvaltı kaçta? | Во ско́лько за́втрак? | A che ora è la colazione?
+Wi-Fi şifresi ne? | Како́й паро́ль от вай-фа́я? | Qual è la password del wi-fi?
+Odada klima çalışmıyor. | В но́мере не рабо́тает кондиционе́р. | Nella camera l'aria condizionata non funziona.
+---
+— İyi akşamlar, rezervasyonum var. | — До́брый ве́чер, у меня́ заброни́рован но́мер. | — Buonasera, ho una prenotazione.
+— Soyadınız lütfen? | — Ва́ша фами́лия, пожа́луйста? | — Il suo cognome, per favore?
+— İşte pasaportum. | — Вот мой па́спорт. | — Ecco il mio passaporto.
+— Teşekkürler. Üç gece, iki kişilik oda. | — Спаси́бо. Три но́чи, двухме́стный но́мер. | — Grazie. Tre notti, camera doppia.
+— Kahvaltı dahil mi? | — За́втрак включён? | — La colazione è inclusa?
+— Evet, kahvaltı yediden ona kadar. | — Да, за́втрак с семи́ до десяти́. | — Sì, la colazione è dalle sette alle dieci.
+— Oda kaçıncı katta? | — На како́м этаже́ но́мер? | — A che piano è la camera?
+— Dördüncü katta. Asansör sağda. İşte anahtarınız. | — На четвёртом этаже́. Лифт спра́ва. Вот ваш ключ. | — Al quarto piano. L'ascensore è a destra. Ecco la chiave.
+
+=== k08 | 8 | Kafede, lokantada | Menü, sipariş, hesap
+Menü, lütfen. | Меню́, пожа́луйста. | Il menù, per favore.
+Ne önerirsiniz? | Что вы посове́туете? | Cosa mi consiglia?
+Bir kahve ve bir su istiyorum. | Мне ко́фе и во́ду, пожа́луйста. | Vorrei un caffè e un'acqua.
+Et yemiyorum. | Я не ем мя́со. | Non mangio carne.
+Çok lezzetliydi! | Бы́ло о́чень вку́сно! | Era buonissimo!
+Hesap, lütfen. | Счёт, пожа́луйста. | Il conto, per favore.
+Kartla ödeyebilir miyim? | Мо́жно ка́ртой? | Posso pagare con la carta?
+Bu masa boş mu? | Э́тот сто́лик свобо́ден? | È libero questo tavolo?
+---
+— İyi akşamlar! İki kişilik masa var mı? | — До́брый ве́чер! Есть сто́лик на двои́х? | — Buonasera! Avete un tavolo per due?
+— Evet, buyurun. İşte menü. | — Да, пожа́луйста. Вот меню́. | — Sì, prego. Ecco il menù.
+— Ne önerirsiniz? | — Что вы посове́туете? | — Cosa ci consiglia?
+— Balık bugün çok taze. | — Ры́ба сего́дня о́чень све́жая. | — Il pesce oggi è freschissimo.
+— Tamam, iki kişilik balık ve bir salata. | — Хорошо́, ры́бу на двои́х и сала́т. | — Va bene, pesce per due e un'insalata.
+— İçecek olarak? | — Что бу́дете пить? | — Da bere?
+— Bir şişe su. | — Буты́лку воды́. | — Una bottiglia d'acqua.
+— Hesap lütfen. Kartla ödeyebilir miyiz? | — Счёт, пожа́луйста. Мо́жно ка́ртой? | — Il conto, per favore. Possiamo pagare con la carta?
+
+=== k09 | 9 | Pazarda, markette | Ne kadar? Bir kilo… Başka?
+Bu ne kadar? | Ско́лько э́то сто́ит? | Quanto costa questo?
+Bir kilo domates, lütfen. | Килогра́мм помидо́ров, пожа́луйста. | Un chilo di pomodori, per favore.
+Yarım kilo peynir. | Полкило́ сы́ра. | Mezzo chilo di formaggio.
+Başka bir şey? — Hayır, bu kadar. | Ещё что́-то? — Нет, э́то всё. | Altro? — No, è tutto.
+Poşet ister misiniz? | Вам ну́жен паке́т? | Le serve una busta?
+Taze mi? | Э́то све́жее? | È fresco?
+Ekmek nerede? | Где хлеб? | Dov'è il pane?
+Çok pahalı. Daha ucuzu var mı? | Сли́шком до́рого. Есть подеше́вле? | È troppo caro. C'è qualcosa di più economico?
+---
+— Günaydın! Domatesler ne kadar? | — До́брое у́тро! Ско́лько сто́ят помидо́ры? | — Buongiorno! Quanto costano i pomodori?
+— Kilosu üç. | — Три за кило́. | — Tre al chilo.
+— Bir kilo lütfen. Taze mi? | — Килогра́мм, пожа́луйста. Они́ све́жие? | — Un chilo, per favore. Sono freschi?
+— Evet, bu sabah geldi. Başka bir şey? | — Да, привезли́ сего́дня у́тром. Ещё что́-то? | — Sì, arrivati stamattina. Altro?
+— Bir de yarım kilo peynir. | — И полкило́ сы́ра. | — E mezzo chilo di formaggio.
+— Tamam. Hepsi sekiz. | — Хорошо́. Всего́ во́семь. | — Ecco. In tutto otto.
+— Buyurun. Poşete gerek yok, çantam var. | — Вот, пожа́луйста. Паке́т не ну́жен, у меня́ есть су́мка. | — Ecco. Non serve la busta, ho la borsa.
+— Teşekkürler, iyi günler! | — Спаси́бо, всего́ до́брого! | — Grazie, buona giornata!
+
+=== k10 | 10 | Eczanede, doktorda | Başım ağrıyor, ateşim var
+Başım ağrıyor. | У меня́ боли́т голова́. | Ho mal di testa.
+Ateşim var. | У меня́ температу́ра. | Ho la febbre.
+Öksürüyorum. | Я ка́шляю. | Ho la tosse.
+Baş ağrısı için bir şey var mı? | У вас есть что́-то от головно́й бо́ли? | Ha qualcosa per il mal di testa?
+Reçete gerekiyor mu? | Ну́жен реце́пт? | Serve la ricetta?
+Günde kaç kez? | Ско́лько раз в день? | Quante volte al giorno?
+Doktordan randevu almak istiyorum. | Я хочу́ записа́ться к врачу́. | Vorrei prendere un appuntamento dal medico.
+Kendimi iyi hissetmiyorum. | Я пло́хо себя́ чу́вствую. | Non mi sento bene.
+---
+— Merhaba, kendimi iyi hissetmiyorum. | — Здра́вствуйте, я пло́хо себя́ чу́вствую. | — Buongiorno, non mi sento bene.
+— Ne oldu? | — Что случи́лось? | — Cosa succede?
+— Başım ağrıyor ve biraz ateşim var. | — У меня́ боли́т голова́ и небольша́я температу́ра. | — Ho mal di testa e un po' di febbre.
+— Ne zamandan beri? | — Как давно́? | — Da quando?
+— Dünden beri. | — Со вчера́шнего дня. | — Da ieri.
+— Bu ilacı alın, günde üç kez. | — Принима́йте э́то лека́рство три ра́за в день. | — Prenda questa medicina tre volte al giorno.
+— Reçete gerekiyor mu? | — Ну́жен реце́пт? | — Serve la ricetta?
+— Hayır. Üç gün içinde geçmezse doktora gidin. | — Нет. Е́сли че́рез три дня не пройдёт, иди́те к врачу́. | — No. Se tra tre giorni non passa, vada dal medico.
+
+=== k11 | 11 | Telefonda | Alo? Kim arıyor? Sonra ararım.
+Alo? | Алло́? | Pronto?
+Kim arıyor? | Кто говори́т? | Chi parla?
+Ben Behnan. | Э́то Бехна́н. | Sono Behnan.
+Anna ile konuşabilir miyim? | Мо́жно А́нну? | Posso parlare con Anna?
+Şu an yok, sonra arayın. | Её сейча́с нет, перезвони́те по́зже. | Adesso non c'è, richiami più tardi.
+Sizi duyamıyorum. | Я вас не слы́шу. | Non la sento.
+Tekrar eder misiniz? | Повтори́те, пожа́луйста. | Può ripetere, per favore?
+Seni sonra ararım. | Я тебе́ перезвоню́. | Ti richiamo dopo.
+---
+— Alo? | — Алло́? | — Pronto?
+— Merhaba, ben Behnan. Anna ile konuşabilir miyim? | — Здра́вствуйте, э́то Бехна́н. Мо́жно А́нну? | — Buongiorno, sono Behnan. Posso parlare con Anna?
+— Maalesef şu an yok. | — К сожале́нию, её сейча́с нет. | — Purtroppo adesso non c'è.
+— Ne zaman döner? | — Когда́ она́ вернётся? | — Quando torna?
+— Akşam yedide. Bir şey söyleyeyim mi? | — В семь часо́в ве́чера. Что́-то переда́ть? | — Alle sette di sera. Vuole lasciare un messaggio?
+— Evet, lütfen yarın beni arasın. | — Да, пусть она́ позвони́т мне за́втра. | — Sì, le dica di richiamarmi domani.
+— Tamam, söylerim. | — Хорошо́, я переда́м. | — Va bene, glielo dico.
+— Teşekkürler, hoşça kalın! | — Спаси́бо, до свида́ния! | — Grazie, arrivederci!
