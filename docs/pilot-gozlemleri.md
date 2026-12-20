@@ -782,3 +782,8 @@ Sonuç: Yapıldı. İtalyanca A2: 12 ünite (193 alıştırma), Sözlük'e 761 y
 Ne dedi: "Güzel, özellikde sözlükte A1 A2 ayrımı olması iyi oldu. Aynı şekilde Rusça da da A2 yi hazırlayalım"
 Nerede: Rusça → Sözlük, üniteler
 Sonuç: Yapıldı. Rusça A2: 12 ünite (192 alıştırma), Sözlük'e 572 yeni kelime (toplam 1350, TRKI-1 düzeyi). İtalyanca A2 ile aynı düzen: hemen açık, Tümü · A1 · A2 süzgeci. Uygulama değişmedi; içerik sunucudan geldi. → kararlar.md (Dil: Rusça A2).
+
+### P-154 · 20 Aralık 2026 · Behnan
+Ne dedi: "Güzel, kelime sayısı yaklaşık aynı oldu. Bu benim, bazı metinleri hem rusça hem italyanca aynı anda çalışmam sırasında, her iki dilde de gerekli kelimeleri uygulamada bulabileceğim anlamına geliyor mu, yoksa bunun için B1-B2 gibi seviyelere mi çıkmak gerekir"
+Nerede: Rusça / İtalyanca → Sözlük
+Sonuç: Cevaplandı. İki sözlüğün yaklaşık %80'i Türkçe anlamıyla birbirini karşılıyor (Rusça 1350'nin ~1095'i, İtalyanca 1374'ün ~1056'sı; anlam metniyle kaba eşleştirme). A2 düzeyi (~1350 kelime) gündelik metindeki kelimelerin aşağı yukarı dörtte üçünü karşılar; bir metni sözlüğe bakmadan okumak için %95 ve üstü gerekir, bu da B1 (~2500–3000) ile B2 (~5000+) arası. Öneri: B1'den önce, çalışılan ortak metinlerdeki eksik kelimelerin iki dile birden eklenmesi.
