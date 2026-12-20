@@ -985,3 +985,9 @@ Kart modelinin bir sonraki adımı. Çeşitler alan alan tasarlanır; pilotta il
 - **A2 üniteleri, tam set (12):** 1 Passato prossimo: bütün fiiller · 2 Imperfetto · 3 Passato prossimo mu, imperfetto mu? · 4 Futuro semplice · 5 Condizionale presente · 6 Doğrudan nesne zamirleri · 7 Dolaylı nesne zamirleri · 8 Ci ve ne · 9 Emir kipi · 10 Stare + gerundio · 11 Karşılaştırma ve üstünlük · 12 Si ve zaman ifadeleri (da, fa, tra, per). — Ürün sahibi (P-152: önerilen); sıra ve içerik: Öneri
 - **A2 hemen açık:** A1'in altında ikinci seviye; istenen üniteden başlanır. — Ürün sahibi (P-152: önerilen)
 - **Sözlük tek; Tümü · A1 · A2 süzgeci,** A2 kelimelerinde küçük "A2" etiketi. Süzgeç birden çok seviye varsa görünür (Rusçada şimdilik yok). — Ürün sahibi (P-152: önerilen)
+
+## Dil: Rusça A2 (20 Aralık, P-153)
+
+- **İtalyanca A2 ile aynı düzen:** A2 hemen açık; Sözlük'te Tümü · A1 · A2 süzgeci; aynı 20 konu ve üç yeni konu. — Ürün sahibi (P-153: "aynı şekilde")
+- **Sözlük 572 yeni kelime** (toplam 1350, TRKI-1'in ~1300 kelimesine denk). A1'de geçen 154 kelime A2'den çıkarıldı. — Öneri (P-153)
+- **A2 üniteleri (12, A1'de olmayan gramer):** 1 -ın hâli (tekil) · 2 Çoğul -ın hâli ve sayılar · 3 Yönelme hâli · 4 Araç hâli · 5 Bulunma hâli · 6 Fiil görünüşü · 7 Ön ekli hareket fiilleri · 8 -ся fiilleri · 9 кото́рый · 10 е́сли, бы, что́бы · 11 Karşılaştırma ve üstünlük · 12 Zaman ifadeleri. — Öneri (P-153)

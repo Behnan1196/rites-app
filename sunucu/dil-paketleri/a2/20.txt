@@ -1,0 +1,25 @@
+# Konuşma, düşünce, duygu
+обсужда́ть | tartışmak, görüşmek | fiil | | Дава́й обсу́дим план. | Planı konuşalım.
+спо́рить | tartışmak | fiil | | Не спо́рь со мной! | Benimle tartışma!
+ссо́риться | kavga etmek | fiil | | Они́ ча́сто ссо́рятся. | Sık sık kavga ediyorlar.
+сове́т | tavsiye | isim | e | Да́й мне сове́т. | Bana bir tavsiye ver.
+соглаша́ться | razı olmak | fiil | | Я соглаша́юсь с тобо́й. | Sana katılıyorum. | tam: согласи́ться
+отка́зываться | reddetmek | fiil | | Он отказа́лся от предложе́ния. | Teklifi reddetti.
+приглаша́ть | davet etmek | fiil | | Я приглаша́ю тебя́ на у́жин. | Seni yemeğe davet ediyorum. | tam: пригласи́ть
+приглаше́ние | davet | isim | n | Спаси́бо за приглаше́ние. | Davet için teşekkürler.
+жа́ловаться | şikâyet etmek | fiil | | Он всё вре́мя жа́луется. | Hep şikâyet ediyor.
+шути́ть | şaka yapmak | fiil | | Ты шу́тишь? | Şaka mı yapıyorsun?
+крича́ть | bağırmak | fiil | | Не кричи́! | Bağırma!
+сомне́ние | şüphe | isim | n | У меня́ есть сомне́ние. | İçimde bir şüphe var.
+обяза́тельно | mutlaka | zarf | | Я обяза́тельно приду́. | Mutlaka geleceğim.
+вероя́тно | muhtemelen | zarf | | Вероя́тно, за́втра бу́дет дождь. | Muhtemelen yarın yağmur yağacak.
+мечта́ | hayal | isim | d | Моя́ мечта́ — путеше́ствовать. | Hayalim seyahat etmek.
+сон | uyku; rüya | isim | e | Мне присни́лся стра́нный сон. | Garip bir rüya gördüm.
+представля́ть | hayal etmek, düşünmek | fiil | | Предста́вь дом у мо́ря. | Deniz kenarında bir ev düşün.
+замеча́ть | fark etmek | fiil | | Ты заме́тил что́-то? | Bir şey fark ettin mi?
+беспоко́иться | endişelenmek | fiil | | Не беспоко́йся! | Endişelenme!
+серди́ться | kızmak | fiil | | Не серди́сь! | Kızma!
+чу́вство | duygu | isim | n | Стра́нное чу́вство. | Garip bir duygu.
+сюрпри́з | sürpriz | isim | e | Како́й прия́тный сюрпри́з! | Ne hoş bir sürpriz!
+по-мо́ему | bence | zarf | | По-мо́ему, э́то пра́вда. | Bence bu doğru.
+сказа́ть пра́вду | doğruyu söylemek | ifade | | Скажи́ пра́вду! | Doğruyu söyle!

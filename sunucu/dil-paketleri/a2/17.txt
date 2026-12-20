@@ -1,0 +1,26 @@
+# Temel fiiller
+реша́ть | karar vermek; çözmek | fiil | | Реша́й сам. | Kendin karar ver. | tam: реши́ть
+выбира́ть | seçmek | fiil | | Выбира́й рестора́н. | Lokantayı sen seç. | tam: вы́брать
+случа́ться | olmak, meydana gelmek | fiil | | Что случи́лось? | Ne oldu? | tam: случи́ться
+каза́ться | görünmek | fiil | | Мне ка́жется, он прав. | Bana öyle geliyor ki o haklı.
+станови́ться | olmak (dönüşmek) | fiil | | Стано́вится хо́лодно. | Hava soğuyor. | tam: стать
+оставля́ть | bırakmak | fiil | | Оста́вь су́мку здесь. | Çantayı burada bırak. | tam: оста́вить
+держа́ть | tutmak | fiil | | Держи́ меня́ за ру́ку. | Elimi tut.
+посыла́ть | göndermek | fiil | | Я посыла́ю тебе́ фо́то. | Sana fotoğraf gönderiyorum. | tam: посла́ть
+хвата́ть | yetmek | fiil | | Мне не хвата́ет вре́мени. | Zamanım yetmiyor.
+удава́ться | başarmak (becermek) | fiil | | Мне не удаётся откры́ть дверь. | Kapıyı açamıyorum.
+пыта́ться | denemek | fiil | | Я пыта́юсь поня́ть. | Anlamaya çalışıyorum.
+продолжа́ть | devam etmek | fiil | | Продолжа́й учи́ться! | Öğrenmeye devam et!
+броса́ть | bırakmak; atmak | fiil | | Я бро́сил кури́ть. | Sigarayı bıraktım. | tam: бро́сить
+остана́вливаться | durmak | fiil | | По́езд остана́вливается здесь. | Tren burada duruyor.
+поднима́ть | kaldırmak | fiil | | Подними́те ру́ку. | Elinizi kaldırın. | tam: подня́ть
+тяну́ть | çekmek | fiil | | Тяни́ дверь. | Kapıyı çek.
+толка́ть | itmek | fiil | | Не толка́йся! | İtme!
+тро́гать | dokunmak | fiil | | Не тро́гай! | Dokunma!
+пря́тать | saklamak | fiil | | Куда́ ты спря́тал ключи́? | Anahtarları nereye sakladın?
+предлага́ть | önermek; ikram etmek | fiil | | Предлага́ю пойти́ в кафе́. | Kafeye gitmeyi öneriyorum.
+разреша́ть | izin vermek | fiil | | Здесь не разреша́ют кури́ть. | Burada sigara içmeye izin verilmiyor.
+обеща́ть | söz vermek | fiil | | Я обеща́ю. | Söz veriyorum.
+встреча́ть | karşılamak, rastlamak | fiil | | Я встре́тил дру́га в метро́. | Metroda bir arkadaşa rastladım. | tam: встре́тить
+забыва́ть | unutmak | fiil | | Не забыва́й ключи́! | Anahtarları unutma! | tam: забы́ть
+ока́зываться | çıkmak (anlaşılmak) | fiil | | Оказа́лось, что он прав. | Haklı olduğu ortaya çıktı.

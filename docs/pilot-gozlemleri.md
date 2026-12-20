@@ -777,3 +777,8 @@ Sonuç: Yapıldı. Her dilde "Konuşma" bölümü: aynı 11 konu (tanışma … 
 Ne dedi: "Güzel, yalnız kelimelerin en az %80 ini biliyorum, sanırım genişletmekte yarar var. Belki İtalyanca için A2 düzeyini de hazırlarsak sözlük gelişebilir"
 Nerede: İtalyanca → Sözlük, üniteler
 Sonuç: Yapıldı. İtalyanca A2: 12 ünite (193 alıştırma), Sözlük'e 761 yeni kelime (toplam 1374; aynı 20 konu ve 3 yeni konu). A2 hemen açık; Sözlük'te Tümü · A1 · A2 süzgeci, A2 kelimelerinde küçük etiket. → kararlar.md (Dil: İtalyanca A2).
+
+### P-153 · 20 Aralık 2026 · Behnan
+Ne dedi: "Güzel, özellikde sözlükte A1 A2 ayrımı olması iyi oldu. Aynı şekilde Rusça da da A2 yi hazırlayalım"
+Nerede: Rusça → Sözlük, üniteler
+Sonuç: Yapıldı. Rusça A2: 12 ünite (192 alıştırma), Sözlük'e 572 yeni kelime (toplam 1350, TRKI-1 düzeyi). İtalyanca A2 ile aynı düzen: hemen açık, Tümü · A1 · A2 süzgeci. Uygulama değişmedi; içerik sunucudan geldi. → kararlar.md (Dil: Rusça A2).

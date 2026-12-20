@@ -1,0 +1,32 @@
+# Vücut ve sağlık
+ше́я | boyun | isim | d | У меня́ боли́т ше́я. | Boynum ağrıyor.
+плечо́ | omuz | isim | n | Боли́т плечо́. | Omzum ağrıyor.
+па́лец | parmak | isim | e | Я поре́зал па́лец. | Parmağımı kestim.
+коле́но | diz | isim | n | У меня́ боли́т коле́но. | Dizim ağrıyor.
+желу́док | mide | isim | e | Боли́т желу́док. | Midem ağrıyor.
+ко́жа | deri, cilt | isim | d | Суха́я ко́жа. | Kuru cilt.
+кровь | kan | isim | d | Ана́лиз кро́ви. | Kan tahlili.
+кость | kemik | isim | d | Сло́мана кость. | Kemik kırık.
+го́рло | boğaz | isim | n | У меня́ боли́т го́рло. | Boğazım ağrıyor.
+ка́шель | öksürük | isim | e | У меня́ ка́шель. | Öksürüğüm var.
+на́сморк | nezle | isim | e | У меня́ на́сморк. | Burnum akıyor.
+грипп | grip | isim | e | Я заболе́л гри́ппом. | Grip oldum.
+боль | ağrı | isim | d | Си́льная боль. | Şiddetli ağrı.
+ра́на | yara | isim | d | Ма́ленькая ра́на. | Küçük bir yara.
+аллерги́я | alerji | isim | d | У меня́ аллерги́я на ко́шек. | Kedilere alerjim var.
+давле́ние | tansiyon | isim | n | Я изме́рил давле́ние. | Tansiyonumu ölçtüm.
+поликли́ника | poliklinik | isim | d | Я иду́ в поликли́нику. | Polikliniğe gidiyorum.
+ско́рая по́мощь | ambulans | isim | d | Вы́зовите ско́рую по́мощь! | Ambulans çağırın!
+табле́тка | tablet, hap | isim | d | Прими́ табле́тку. | Bir hap al.
+пла́стырь | yara bandı | isim | e | Мне ну́жен пла́стырь. | Yara bandına ihtiyacım var.
+выздора́вливать | iyileşmek | fiil | | Выздора́вливай! | Geçmiş olsun, iyileş!
+лечи́ть | tedavi etmek | fiil | | Врач ле́чит больны́х. | Doktor hastaları tedavi eder.
+пацие́нт | hasta (kişi) | isim | e | Пацие́нт ждёт. | Hasta bekliyor.
+то́лстый | şişman | sıfat | | То́лстый кот. | Şişman bir kedi.
+худо́й | zayıf | sıfat | | Он о́чень худо́й. | Çok zayıf.
+вес | ağırlık, kilo | isim | e | Я сбро́сил вес. | Kilo verdim.
+дие́та | diyet | isim | d | Я на дие́те. | Diyetteyim.
+ка́шлять | öksürmek | fiil | | Ребёнок ка́шляет. | Çocuk öksürüyor.
+чу́вствовать себя́ | kendini hissetmek | fiil | | Я чу́вствую себя́ лу́чше. | Kendimi daha iyi hissediyorum.
+заболе́ть | hastalanmak | fiil | | Я заболе́л. | Hastalandım.
+слома́ть | kırmak | fiil | | Он слома́л но́гу. | Bacağını kırdı.

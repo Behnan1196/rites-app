@@ -1,0 +1,30 @@
+# Toplum ve gündem
+о́бщество | toplum | isim | n | Совреме́нное о́бщество. | Modern toplum.
+прави́тельство | hükümet | isim | n | Прави́тельство Росси́и. | Rusya hükümeti.
+госуда́рство | devlet | isim | n | Госуда́рственная шко́ла. | Devlet okulu.
+зако́н | yasa | isim | e | Э́то про́тив зако́на. | Bu yasaya aykırı.
+вы́боры | seçim | isim | e | Вы́боры в ию́не. | Seçimler haziranda. | çoğul
+голосова́ть | oy vermek | fiil | | В воскресе́нье мы голосу́ем. | Pazar oy veriyoruz.
+граждани́н | vatandaş | isim | e | Права́ гра́ждан. | Vatandaşların hakları.
+пра́во | hak | isim | n | Э́то моё пра́во. | Bu benim hakkım.
+обя́занность | görev | isim | d | Э́то моя́ обя́занность. | Bu benim görevim.
+населе́ние | nüfus | isim | n | Населе́ние Москвы́. | Moskova'nın nüfusu.
+жи́тель | sakin | isim | e | Жи́тели го́рода. | Şehrin sakinleri.
+мэр | belediye başkanı | isim | e | Мэр Москвы́. | Moskova belediye başkanı.
+поли́ция | polis (teşkilat) | isim | d | Я звоню́ в поли́цию. | Polisi arıyorum.
+забасто́вка | grev | isim | d | Забасто́вка води́телей. | Şoförlerin grevi.
+кри́зис | kriz | isim | e | Экономи́ческий кри́зис. | Ekonomik kriz.
+эконо́мика | ekonomi | isim | d | Эконо́мика растёт. | Ekonomi büyüyor.
+це́ны | fiyatlar | isim | d | Це́ны расту́т. | Fiyatlar artıyor. | çoğul
+расти́ | büyümek, artmak | fiil | | Населе́ние растёт. | Nüfus artıyor.
+снижа́ться | azalmak, düşmek | fiil | | Температу́ра снижа́ется. | Sıcaklık düşüyor.
+нало́г | vergi | isim | e | Плати́ть нало́ги. | Vergi ödemek.
+мир | barış; dünya | isim | e | Мы хоти́м ми́ра. | Barış istiyoruz.
+война́ | savaş | isim | d | Фильм о войне́. | Savaş hakkında bir film.
+культу́ра | kültür | isim | d | Ру́сская культу́ра. | Rus kültürü.
+рели́гия | din | isim | d | Я уважа́ю все рели́гии. | Bütün dinlere saygı duyarım.
+но́вости | haberler | isim | d | Я смотрю́ но́вости в во́семь. | Sekizde haberleri izliyorum. | çoğul
+статья́ | makale | isim | d | Интере́сная статья́. | İlginç bir makale.
+ава́рия | kaza | isim | d | Ава́рия на доро́ге. | Yolda kaza.
+волонтёр | gönüllü | isim | e | Я рабо́таю волонтёром. | Gönüllü çalışıyorum.
+президе́нт | cumhurbaşkanı | isim | e | Президе́нт вы́ступил по телеви́зору. | Cumhurbaşkanı televizyonda konuştu.

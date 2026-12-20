@@ -1,0 +1,24 @@
+# Meslekler
+слу́жащий | memur, çalışan | isim | e | Он слу́жащий в ба́нке. | Bankada çalışan biri.
+рабо́чий | işçi | isim | e | Рабо́чие стро́ят дом. | İşçiler ev inşa ediyor.
+заво́д | fabrika | isim | e | Он рабо́тает на заво́де. | Fabrikada çalışıyor.
+архите́ктор | mimar | isim | e | Архите́ктор нарисова́л прое́кт до́ма. | Mimar evin projesini çizdi.
+стомато́лог | diş hekimi | isim | e | Я иду́ к стомато́логу. | Diş hekimine gidiyorum.
+ветерина́р | veteriner | isim | e | Соба́ка у ветерина́ра. | Köpek veterinerde.
+санте́хник | tesisatçı | isim | e | Ну́жно вы́звать санте́хника. | Tesisatçı çağırmak gerek.
+меха́ник | tamirci | isim | e | Маши́на у меха́ника. | Araba tamircide.
+парикма́хер | kuaför | isim | e | Я иду́ к парикма́херу. | Kuaföre gidiyorum.
+фе́рмер | çiftçi | isim | e | Фе́рмер продаёт молоко́. | Çiftçi süt satıyor.
+писа́тель | yazar | isim | e | Толсто́й — вели́кий писа́тель. | Tolstoy büyük bir yazar.
+худо́жник | ressam | isim | e | Худо́жник рису́ет портре́т. | Ressam portre çiziyor.
+перево́дчик | çevirmen | isim | e | Она́ рабо́тает перево́дчиком. | Çevirmen olarak çalışıyor.
+секрета́рь | sekreter | isim | e | Секрета́рь отвеча́ет на звонки́. | Sekreter telefonlara bakıyor.
+нача́льник | şef, amir | isim | e | Мой нача́льник стро́гий. | Amirim sert.
+сотру́дник | çalışan | isim | e | В фи́рме сто сотру́дников. | Firmada yüz çalışan var.
+собесе́дование | iş görüşmesi | isim | n | За́втра у меня́ собесе́дование. | Yarın iş görüşmem var.
+о́пыт | deneyim | isim | e | У меня́ большо́й о́пыт. | Büyük bir deneyimim var.
+безрабо́тный | işsiz | sıfat | | Он сейча́с безрабо́тный. | O şu an işsiz.
+совеща́ние | toplantı | isim | n | Совеща́ние в де́сять. | Toplantı saat onda.
+фи́рма | firma | isim | d | Он рабо́тает в большо́й фи́рме. | Büyük bir firmada çalışıyor.
+зараба́тывать | kazanmak (para) | fiil | | Он хорошо́ зараба́тывает. | İyi kazanıyor.
+командиро́вка | iş seyahati | isim | d | Он в командиро́вке. | İş seyahatinde.

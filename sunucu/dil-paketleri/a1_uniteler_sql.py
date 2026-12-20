@@ -1,9 +1,10 @@
-# A1 üniteleri (P-147): a1-uniteler.txt → denetim ve Supabase SQL.
+# Rusça üniteler (P-147 A1, P-153 A2): aN-uniteler.txt → denetim ve Supabase SQL. Seviye argümanı: a1 (varsayılan) ya da a2.
 # Kullanım (bu klasörden): python3 a1_uniteler_sql.py > /tmp/uniteler.sql  (sorun varsa stderr'e yazar, çıkış 1)
 import re, sys, os
 V = 'аеёиоуыэюяАЕЁИОУЫЭЮЯ'
 q = lambda s: "'" + s.replace("'", "''") + "'"
 ISTISNA = {'мои', 'его', 'ее'}
+SV = next((x for x in sys.argv[1:] if re.fullmatch(r'a\d', x)), 'a1')
 sorun = 0
 def vurgu(n, metin):
     global sorun
@@ -18,7 +19,7 @@ def vurgu(n, metin):
                     print(n, 'vurgu?', w, file=sys.stderr); sorun += 1
     if re.search('[A-Za-z]', metin): print(n, 'latin', metin, file=sys.stderr); sorun += 1
 uniteler = []
-for n, l in enumerate(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'a1-uniteler.txt'), encoding='utf-8'), 1):
+for n, l in enumerate(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f'{SV}-uniteler.txt'), encoding='utf-8'), 1):
     l = l.rstrip('\n')
     if l.startswith('# ') and not uniteler: continue
     if l.startswith('=== '):
@@ -46,15 +47,15 @@ for n, l in enumerate(open(os.path.join(os.path.dirname(os.path.abspath(__file__
 if sorun: print(sorun, 'sorun', file=sys.stderr); sys.exit(1)
 if '--json' in sys.argv:
     import json
-    print(json.dumps([{'id': u['id'], 'dil': 'ru', 'seviye': 'A1', 'sira': u['sira'], 'baslik': u['baslik'], 'ozet': u['ozet'],
+    print(json.dumps([{'id': u['id'], 'dil': 'ru', 'seviye': SV.upper(), 'sira': u['sira'], 'baslik': u['baslik'], 'ozet': u['ozet'],
                        'kural': '\n'.join(u['kural']).strip(), 'guncelleme': 't1',
                        'dil_alistirma': [{'sira': i, 'tur': a['tur'], 'cumle': a['cumle'], 'cevap': a['cevap'], 'secenekler': a['sec'],
                                           'ipucu': a['ipucu'], 'anlam': a['anlam']} for i, a in enumerate(u['al'], 1)]} for u in uniteler], ensure_ascii=False))
     sys.exit(0)
-print("delete from public.dil_alistirma where unite like 'ru-a1-u%';")
+print(f"delete from public.dil_alistirma where unite like 'ru-{SV}-u%';")
 for u in uniteler:
     kural = '\n'.join(u['kural']).strip()
-    print(f"insert into public.dil_unite (id, dil, seviye, sira, baslik, ozet, kural, aktif) values ({q(u['id'])},'ru','A1',{u['sira']},{q(u['baslik'])},{q(u['ozet'])},{q(kural)},true) "
+    print(f"insert into public.dil_unite (id, dil, seviye, sira, baslik, ozet, kural, aktif) values ({q(u['id'])},'ru',{q(SV.upper())},{u['sira']},{q(u['baslik'])},{q(u['ozet'])},{q(kural)},true) "
           "on conflict (id) do update set seviye = excluded.seviye, sira = excluded.sira, baslik = excluded.baslik, ozet = excluded.ozet, kural = excluded.kural, aktif = true, guncelleme = now();")
     d = [f"({q(u['id'])},{i},{q(a['tur'])},{q(a['cumle'])},{q(a['cevap'])},array[{','.join(q(x) for x in a['sec'])}]::text[],{q(a['ipucu'])},{q(a['anlam'])})" for i, a in enumerate(u['al'], 1)]
     print("insert into public.dil_alistirma (unite, sira, tur, cumle, cevap, secenekler, ipucu, anlam) values\n" + ",\n".join(d) + ";")

@@ -1,0 +1,32 @@
+# Duygular ve kişilik
+хара́ктер | karakter | isim | e | У него́ хоро́ший хара́ктер. | İyi bir karakteri var.
+ли́чность | kişilik | isim | d | Си́льная ли́чность. | Güçlü bir kişilik.
+серьёзный | ciddi | sıfat | | Серьёзный разгово́р. | Ciddi bir konuşma.
+засте́нчивый | utangaç | sıfat | | В де́тстве я был засте́нчивым. | Çocukken utangaçtım.
+общи́тельный | girişken | sıfat | | А́нна о́чень общи́тельная. | Anna çok girişken.
+терпели́вый | sabırlı | sıfat | | Будь терпели́вым. | Sabırlı ol.
+ще́дрый | cömert | sıfat | | Ще́дрый челове́к. | Cömert bir insan.
+жа́дный | cimri | sıfat | | Не будь жа́дным. | Cimri olma.
+лени́вый | tembel | sıfat | | Сего́дня я лени́вый. | Bugün tembelim.
+любопы́тный | meraklı | sıfat | | Ко́шки любопы́тные. | Kediler meraklıdır.
+че́стный | dürüst | sıfat | | Че́стный челове́к. | Dürüst bir insan.
+не́рвный | gergin, sinirli | sıfat | | Не будь таки́м не́рвным. | Bu kadar gergin olma.
+серди́тый | kızgın | sıfat | | Почему́ ты серди́тый? | Neden kızgınsın?
+удивлён | şaşırmış | sıfat | | Я удивлён. | Şaşırdım. | удивлена́, удивлены́
+горди́ться | gurur duymak | fiil | | Я горжу́сь сы́ном. | Oğlumla gurur duyuyorum.
+ревни́вый | kıskanç | sıfat | | Ревни́вый муж. | Kıskanç bir koca.
+одино́кий | yalnız | sıfat | | Я чу́вствую себя́ одино́ким. | Kendimi yalnız hissediyorum.
+грусть | hüzün | isim | d | Ти́хая грусть. | Sessiz bir hüzün.
+злость | öfke | isim | d | Я пла́кал от зло́сти. | Öfkeden ağladım.
+ра́дость | sevinç | isim | d | С ра́достью! | Sevinçle!
+тоска́ | özlem; can sıkıntısı | isim | d | Тоска́ по ро́дине. | Memleket özlemi.
+стыд | utanç | isim | e | Како́й стыд! | Ne ayıp!
+дове́рие | güven | isim | n | Дове́рие ва́жно. | Güven önemlidir.
+уваже́ние | saygı | isim | n | С уваже́нием. | Saygılarımla.
+сме́лость | cesaret | isim | d | Ну́жна сме́лость. | Cesaret gerekir.
+терпе́ние | sabır | isim | n | Ну́жно терпе́ние. | Sabır gerekir.
+ненави́деть | nefret etmek | fiil | | Я ненави́жу ждать. | Beklemekten nefret ederim.
+доверя́ть | güvenmek | fiil | | Я тебе́ доверя́ю. | Sana güveniyorum.
+стыди́ться | utanmak | fiil | | Не стыди́сь! | Utanma!
+влюби́ться | âşık olmak | fiil | | Они́ влюби́лись в Петербу́рге. | Petersburg'da âşık oldular.
+скуча́ть по | özlemek | ifade | | Я скуча́ю по ма́ме. | Annemi özlüyorum.

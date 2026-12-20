@@ -1,0 +1,17 @@
+# Hareket fiilleri
+подходи́ть | yaklaşmak | fiil | | По́езд подхо́дит к платфо́рме. | Tren perona yaklaşıyor. | tam: подойти́
+отходи́ть | uzaklaşmak; kalkmak | fiil | | Отойди́ от две́ри. | Kapıdan uzaklaş.
+переходи́ть | karşıya geçmek | fiil | | Переходи́ у́лицу на зелёный. | Yeşilde karşıya geç. | tam: перейти́
+доходи́ть | varmak (yürüyerek) | fiil | | Дойди́те до пло́щади. | Meydana kadar yürüyün. | tam: дойти́
+проходи́ть | geçmek | fiil | | Проходи́те, сади́тесь. | Buyurun, oturun.
+заходи́ть | uğramak | fiil | | Заходи́ в го́сти! | Misafirliğe uğra! | tam: зайти́
+уезжа́ть | gitmek (araçla) | fiil | | Мы уезжа́ем в пя́тницу. | Cuma günü gidiyoruz. | tam: уе́хать
+па́дать | düşmek | fiil | | Сне́г па́дает. | Kar yağıyor. | tam: упа́сть
+опозда́ть на по́езд | treni kaçırmak | ifade | | Я опозда́л на по́езд! | Treni kaçırdım!
+успе́ть | yetişmek | fiil | | Мы успе́ем? | Yetişir miyiz?
+расстоя́ние | mesafe | isim | n | Како́е расстоя́ние до Москвы́? | Moskova'ya mesafe ne kadar?
+направле́ние | yön | isim | n | В каку́ю сто́рону? В како́м направле́нии? | Hangi yöne?
+се́вер | kuzey | isim | e | На се́вере хо́лодно. | Kuzeyde hava soğuk.
+юг | güney | isim | e | Мы е́дем на юг. | Güneye gidiyoruz.
+восто́к | doğu | isim | e | Со́лнце встаёт на восто́ке. | Güneş doğudan doğar.
+за́пад | batı | isim | e | Ве́тер с за́пада. | Rüzgâr batıdan.

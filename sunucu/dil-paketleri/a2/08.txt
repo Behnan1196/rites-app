@@ -1,0 +1,28 @@
+# Ev ve eşyalar
+хозя́ин | ev sahibi | isim | e | Хозя́ин живёт ря́дом. | Ev sahibi yakında oturuyor.
+переезжа́ть | taşınmak | fiil | | Мы переезжа́ем в центр. | Merkeze taşınıyoruz. | tam: перее́хать
+ме́бель | mobilya | isim | d | Но́вая ме́бель. | Yeni mobilya.
+по́лка | raf | isim | d | Кни́ги на по́лке. | Kitaplar rafta.
+я́щик | çekmece; kutu | isim | e | Но́жницы в я́щике. | Makas çekmecede.
+зе́ркало | ayna | isim | n | Я смотрю́ в зе́ркало. | Aynaya bakıyorum.
+ковёр | halı | isim | e | Ту́рецкий ковёр. | Türk halısı.
+занаве́ска | perde | isim | d | Закро́й занаве́ски. | Perdeleri kapat.
+поду́шка | yastık | isim | d | Мя́гкая поду́шка. | Yumuşak bir yastık.
+одея́ло | battaniye, yorgan | isim | n | Тёплое одея́ло. | Sıcak bir yorgan.
+полоте́нце | havlu | isim | n | Чи́стое полоте́нце. | Temiz bir havlu.
+душ | duş | isim | e | Я принима́ю душ. | Duş alıyorum.
+ва́нна | küvet | isim | d | Ва́нна в ва́нной. | Küvet banyoda.
+ра́ковина | lavabo | isim | d | Ра́ковина на ку́хне. | Mutfaktaki lavabo.
+духо́вка | fırın | isim | d | Пиро́г в духо́вке. | Börek fırında.
+стира́льная маши́на | çamaşır makinesi | isim | d | Стира́льная маши́на слома́лась. | Çamaşır makinesi bozuldu.
+кастрю́ля | tencere | isim | d | Кастрю́ля с су́пом. | Çorbalı tencere.
+сковорода́ | tava | isim | d | Я жа́рю я́йца на сковороде́. | Yumurtaları tavada kızartıyorum.
+ча́йник | çaydanlık | isim | e | Поста́вь ча́йник. | Çaydanlığı koy.
+отопле́ние | ısıtma | isim | n | Отопле́ние не рабо́тает. | Isıtma çalışmıyor.
+свет | ışık | isim | e | Включи́ свет. | Işığı aç.
+кры́ша | çatı | isim | d | Ко́шка на кры́ше. | Kedi çatıda.
+пол | zemin | isim | e | Пол деревя́нный. | Zemin ahşap.
+потоло́к | tavan | isim | e | Высо́кий потоло́к. | Yüksek tavan.
+стена́ | duvar | isim | d | Карти́на на стене́. | Resim duvarda.
+сло́манный | bozuk, kırık | sıfat | | Сло́манный стул. | Kırık sandalye.
+ремонти́ровать | tamir etmek | fiil | | Ну́жно ремонти́ровать кран. | Musluğu tamir etmek gerek.

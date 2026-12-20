@@ -1,0 +1,22 @@
+# Soru sözcükleri ve zamirler
+кто́-то | biri | zamir | | Кто́-то стучи́т в дверь. | Biri kapıyı çalıyor.
+что́-то | bir şey | zamir | | Я что́-то слы́шу. | Bir şey duyuyorum.
+друг дру́га | birbirini | zamir | | Мы зна́ем друг дру́га давно́. | Birbirimizi uzun zamandır tanıyoruz.
+тот | o, şu | zamir | e | Тот дом ста́рый. | Şu ev eski. | та, то, те
+ему́ | ona (erkeğe) | zamir | | Скажи́ ему́ пра́вду. | Ona doğruyu söyle.
+ей | ona (kadına) | zamir | | Я ей позвони́л. | Onu aradım.
+им | onlara | zamir | | Я им написа́л письмо́. | Onlara mektup yazdım.
+нас | bizi | zamir | | Пригласи́ нас в го́сти! | Bizi misafirliğe çağır!
+вам | size | zamir | | Я вам позвоню́ за́втра. | Sizi yarın ararım.
+о нём | onun hakkında | zamir | | Мы говори́ли о нём. | Onun hakkında konuştuk.
+с ней | onunla (kadın) | zamir | | Я с ней рабо́таю. | Onunla çalışıyorum.
+како́й-то | bir, herhangi bir | zamir | e | Звони́л како́й-то челове́к. | Biri aradı.
+как до́лго | ne kadar süre | ifade | | Как до́лго ты учи́л ру́сский? | Ne kadar süre Rusça çalıştın?
+ско́лько раз | kaç kez | ifade | | Ско́лько раз ты был в Москве́? | Kaç kez Moskova'da bulundun?
+како́го числа́ | ayın kaçında | ifade | | Како́го числа́ твой день рожде́ния? | Doğum günün ayın kaçında?
+с кем | kiminle | ifade | | С кем ты говори́л? | Kiminle konuştun?
+о чём | ne hakkında | ifade | | О чём э́та кни́га? | Bu kitap ne hakkında?
+для чего́ | ne için | ifade | | Для чего́ э́та вещь? | Bu şey ne için?
+ничто́ | hiçbir şey | zamir | | Ничто́ не ве́чно. | Hiçbir şey sonsuz değildir.
+не́который | bazı | zamir | e | Не́которые лю́ди лю́бят зи́му. | Bazı insanlar kışı sever.
+любо́й | herhangi | zamir | e | Звони́ в любо́е вре́мя. | Herhangi bir saatte ara.

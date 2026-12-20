@@ -1,0 +1,20 @@
+# Zaman ve takvim
+пери́од | dönem | isim | e | Тру́дный пери́од. | Zor bir dönem.
+моме́нт | an | isim | e | Одну́ мину́ту, моме́нт! | Bir dakika, bir saniye!
+календа́рь | takvim | isim | e | Посмотри́ в календа́рь. | Takvime bak.
+расписа́ние | tarife, çizelge | isim | n | Расписа́ние поездо́в. | Tren tarifesi.
+встре́ча | buluşma, randevu | isim | d | У меня́ встре́ча в три. | Saat üçte buluşmam var.
+во́время | zamanında | zarf | | По́езд пришёл во́время. | Tren zamanında geldi.
+зара́нее | önceden | zarf | | Купи́ биле́ты зара́нее. | Biletleri önceden al.
+сего́дня у́тром | bu sabah | ifade | | Сего́дня у́тром я гуля́л. | Bu sabah yürüdüm.
+послеза́втра | öbür gün | zarf | | Я уезжа́ю послеза́втра. | Öbür gün gidiyorum.
+позавчера́ | evvelsi gün | zarf | | Позавчера́ я был в Москве́. | Evvelsi gün Moskova'daydım.
+давно́ | çoktandır, uzun zamandır | zarf | | Мы давно́ не ви́делись. | Uzun zamandır görüşmedik.
+ре́дко | nadiren | zarf | | Я ре́дко хожу́ в кино́. | Sinemaya nadiren giderim.
+бу́дущее | gelecek | isim | n | В бу́дущем. | Gelecekte.
+про́шлое | geçmiş | isim | n | Не ду́май о про́шлом. | Geçmişi düşünme.
+Рождество́ | Noel | isim | n | С Рождество́м! | Noeliniz kutlu olsun!
+кани́кулы | tatil (okul) | isim | d | Ле́тние кани́кулы. | Yaz tatili. | çoğul
+продолжа́ться | sürmek | fiil | | Фильм продолжа́ется два часа́. | Film iki saat sürüyor.
+начина́ться | başlamak | fiil | | Уро́к начина́ется в де́вять. | Ders dokuzda başlıyor.
+сро́чно | acil olarak | zarf | | Мне сро́чно ну́жен врач. | Acilen doktora ihtiyacım var.

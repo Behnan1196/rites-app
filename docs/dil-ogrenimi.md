@@ -137,6 +137,12 @@ Rusçayla aynı düzen, ayrı dil (`dil = 'it'`): Programlar → İtalyanca → 
 - **Sözlük:** tek liste; Tümü · A1 · A2 süzgeci, A2 kelimelerinde etiket.
 - **Kaynak:** `sunucu/dil-paketleri/it-a2/`, `it-a2-uniteler.txt`.
 
+## 15. Rusça A2 (P-153)
+
+- **İçerik:** 12 ünite (192 alıştırma), 572 yeni kelime (toplam 1350). Üniteler hallerin tamamı (tekil ve çoğul), fiil görünüşü, ön ekli hareket fiilleri, -ся fiilleri, кото́рый, koşul ve бы, karşılaştırma, zaman ifadeleri.
+- **Düzen:** İtalyanca A2 gibi; Sözlük'te A1 / A2 süzgeci.
+- **Kaynak:** `sunucu/dil-paketleri/a2/`, `a2-uniteler.txt`; denetim `ru_denetle.py a2`, `a1_uniteler_sql.py a2`.
+
 ## 13. Paralel konuşma konuları (P-151)
 
 Gramer her dilde kendi sırasıyla; günlük durumlar iki dilde aynı. Aynı Türkçe cümleyi iki dilde duymak hem karşılaştırma hem akılda kalma için.

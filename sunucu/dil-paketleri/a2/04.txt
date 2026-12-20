@@ -1,0 +1,25 @@
+# İnsanlar ve aile
+ро́дственник | akraba | isim | e | У меня́ мно́го ро́дственников. | Çok akrabam var.
+двою́родный брат | kuzen (erkek) | isim | e | Мой двою́родный брат живёт в Ки́еве. | Kuzenim Kiev'de yaşıyor. | kız: двою́родная сестра́
+племя́нник | yeğen (erkek) | isim | e | Мой племя́нник у́чится в шко́ле. | Yeğenim okula gidiyor.
+свекро́вь | kayınvalide (kocanın annesi) | isim | d | Свекро́вь живёт с на́ми. | Kayınvalide bizimle yaşıyor.
+тёща | kayınvalide (karının annesi) | isim | d | Моя́ тёща хорошо́ гото́вит. | Kayınvalidem iyi yemek yapar.
+жени́ться | evlenmek (erkek) | fiil | | Он жени́лся в про́шлом году́. | Geçen yıl evlendi. | на ком? — на А́нне
+вы́йти за́муж | evlenmek (kadın) | fiil | | Она́ вы́шла за́муж за врача́. | Bir doktorla evlendi.
+развести́сь | boşanmak | fiil | | Они́ развели́сь давно́. | Çoktan boşandılar.
+роди́ться | doğmak | fiil | | Я роди́лся в Стамбу́ле. | İstanbul'da doğdum.
+вы́расти | büyümek | fiil | | Я вы́рос в ма́леньком го́роде. | Küçük bir şehirde büyüdüm.
+умере́ть | ölmek | fiil | | Дед у́мер в про́шлом году́. | Dedem geçen yıl öldü.
+де́тство | çocukluk | isim | n | В де́тстве я жил у мо́ря. | Çocukluğumda deniz kenarında yaşardım.
+мо́лодость | gençlik | isim | d | В мо́лодости я мно́го путеше́ствовал. | Gençliğimde çok seyahat ettim.
+пожило́й | yaşlı | sıfat | | Пожило́й челове́к. | Yaşlı bir insan.
+взро́слый | yetişkin | sıfat | | Взро́слые и де́ти. | Yetişkinler ve çocuklar.
+сосе́дка | komşu (kadın) | isim | d | Сосе́дка принесла́ пиро́г. | Komşu kadın börek getirdi.
+гость | misafir | isim | e | У нас сего́дня го́сти. | Bugün misafirimiz var.
+знако́мый | tanıdık | isim | e | Он мой ста́рый знако́мый. | O eski bir tanıdığım.
+пара́ | çift | isim | d | Они́ краси́вая па́ра. | Güzel bir çiftler.
+похо́ж | benzer | sıfat | | Сын похо́ж на отца́. | Oğul babasına benziyor. | похо́жа, похо́жи
+забо́титься | ilgilenmek, bakmak | fiil | | Она́ забо́тится о де́тях. | Çocuklarla ilgileniyor.
+обнима́ть | sarılmak | fiil | | Ба́бушка обнима́ет вну́ка. | Nine torununa sarılıyor.
+познако́миться | tanışmak | fiil | | Мы познако́мились в Москве́. | Moskova'da tanıştık.
+поколе́ние | kuşak | isim | n | Ста́рое поколе́ние. | Eski kuşak.

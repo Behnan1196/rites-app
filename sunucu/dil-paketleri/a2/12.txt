@@ -1,0 +1,34 @@
+# Hava ve doğa
+вла́жный | nemli | sıfat | | Вла́жный во́здух. | Nemli hava.
+сухо́й | kuru | sıfat | | Сухо́й кли́мат. | Kuru bir iklim.
+тума́н | sis | isim | e | У́тром был тума́н. | Sabah sis vardı.
+гроза́ | gök gürültülü fırtına | isim | d | Идёт гроза́. | Fırtına geliyor.
+бу́ря | fırtına | isim | d | Си́льная бу́ря. | Şiddetli bir fırtına.
+мо́лния | şimşek | isim | d | Мо́лния и гром. | Şimşek ve gök gürültüsü.
+гром | gök gürültüsü | isim | e | Слы́шишь гром? | Gök gürültüsünü duyuyor musun?
+лёд | buz | isim | e | Вода́ со льдом. | Buzlu su.
+о́блачно | bulutlu | zarf | | Сего́дня о́блачно. | Bugün hava bulutlu.
+я́сно | açık (hava) | zarf | | На не́бе я́сно. | Gökyüzü açık.
+прогно́з пого́ды | hava tahmini | isim | e | Прогно́з пого́ды на за́втра. | Yarının hava tahmini.
+кли́мат | iklim | isim | e | Мя́гкий кли́мат. | Ilıman iklim.
+ро́ща | koru | isim | d | Берёзовая ро́ща. | Huş korusu.
+холм | tepe | isim | e | Дом на холме́. | Tepede bir ev.
+доли́на | vadi | isim | d | Зелёная доли́на. | Yeşil bir vadi.
+о́стров | ada | isim | e | Мы жи́ли на о́строве. | Adada yaşadık.
+бе́рег | kıyı | isim | e | На берегу́ мо́ря. | Deniz kıyısında.
+волна́ | dalga | isim | d | Высо́кие во́лны. | Yüksek dalgalar.
+песо́к | kum | isim | e | Горя́чий песо́к. | Sıcak kum.
+ка́мень | taş | isim | e | Дом из ка́мня. | Taş ev.
+трава́ | ot, çimen | isim | d | Зелёная трава́. | Yeşil çimen.
+лист | yaprak | isim | e | Ли́стья па́дают о́сенью. | Yapraklar sonbaharda düşer. | çoğul: ли́стья
+расте́ние | bitki | isim | n | Я полива́ю расте́ния. | Bitkileri suluyorum.
+луна́ | ay (gökte) | isim | d | По́лная луна́. | Dolunay.
+звезда́ | yıldız | isim | d | Мы смо́трим на звёзды. | Yıldızlara bakıyoruz.
+зака́т | gün batımı | isim | e | Краси́вый зака́т. | Güzel bir gün batımı.
+рассве́т | şafak | isim | e | Я встаю́ на рассве́те. | Şafakta kalkarım.
+эколо́гия | ekoloji | isim | d | Пробле́мы эколо́гии. | Ekoloji sorunları.
+коро́ва | inek | isim | d | Коро́ва даёт молоко́. | İnek süt verir.
+ло́шадь | at | isim | d | Ката́ться на ло́шади. | Ata binmek.
+овца́ | koyun | isim | d | Ста́до ове́ц. | Koyun sürüsü.
+медве́дь | ayı | isim | e | В лесу́ живёт медве́дь. | Ormanda ayı yaşar.
+волк | kurt | isim | e | Се́рый волк. | Gri kurt.

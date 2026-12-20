@@ -1,0 +1,34 @@
+# Yiyecek ve içecek
+заку́ска | meze | isim | d | Холо́дные заку́ски. | Soğuk mezeler.
+пе́рвое | çorba (ilk yemek) | isim | n | На пе́рвое борщ. | İlk yemek olarak borş.
+второ́е | ana yemek | isim | n | На второ́е ры́ба. | Ana yemek olarak balık.
+десе́рт | tatlı | isim | e | На десе́рт моро́женое. | Tatlı olarak dondurma.
+говя́дина | sığır eti | isim | d | Суп из говя́дины. | Sığır etli çorba.
+свини́на | domuz eti | isim | d | Я не ем свини́ну. | Domuz eti yemem.
+бара́нина | kuzu eti | isim | d | Шашлы́к из бара́нины. | Kuzu şiş.
+креве́тки | karides | isim | d | Сала́т с креве́тками. | Karidesli salata. | çoğul
+фасо́ль | fasulye | isim | d | Суп с фасо́лью. | Fasulyeli çorba.
+чечеви́ца | mercimek | isim | d | Суп из чечеви́цы. | Mercimek çorbası.
+чесно́к | sarımsak | isim | e | Зубо́к чеснока́. | Bir diş sarımsak.
+баклажа́н | patlıcan | isim | e | Икра́ из баклажа́нов. | Patlıcan ezmesi.
+кабачо́к | kabak | isim | e | Жа́реные кабачки́. | Kızarmış kabak.
+морко́вь | havuç | isim | d | Сала́т из морко́ви. | Havuç salatası.
+гриб | mantar | isim | e | Суп с гриба́ми. | Mantarlı çorba.
+клубни́ка | çilek | isim | d | Моро́женое с клубни́кой. | Çilekli dondurma.
+виногра́д | üzüm | isim | e | Ки́ло виногра́да. | Bir kilo üzüm.
+пе́рсик | şeftali | isim | e | Спе́лый пе́рсик. | Olgun bir şeftali.
+оре́х | ceviz, fındık | isim | e | Торт с оре́хами. | Cevizli pasta.
+мёд | bal | isim | e | Чай с мёдом. | Ballı çay.
+варе́нье | reçel | isim | n | Варе́нье из ви́шни. | Vişne reçeli.
+мука́ | un | isim | d | Килогра́мм муки́. | Bir kilo un.
+у́ксус | sirke | isim | e | Ма́сло и у́ксус. | Yağ ve sirke.
+бу́лочка | çörek | isim | d | Ко́фе и бу́лочка. | Kahve ve çörek.
+блины́ | krep | isim | e | Блины́ со смета́ной. | Ekşi kremalı krep. | çoğul
+смета́на | ekşi krema | isim | d | Борщ со смета́ной. | Ekşi kremalı borş.
+ва́рить | haşlamak, pişirmek | fiil | | Я варю́ суп. | Çorba pişiriyorum.
+жа́рить | kızartmak | fiil | | Ма́ма жа́рит карто́шку. | Annem patates kızartıyor.
+заказа́ть | sipariş vermek | fiil | | Мы уже́ заказа́ли. | Sipariş verdik bile.
+сыро́й | çiğ | sıfat | | Сыра́я ры́ба. | Çiğ balık.
+о́стрый | acı (baharatlı) | sıfat | | Я люблю́ о́струю еду́. | Acı yemeği severim.
+солёный | tuzlu | sıfat | | Солёные огурцы́. | Turşu salatalık.
+го́рький | acı (tat) | sıfat | | Го́рький шокола́д. | Bitter çikolata.

@@ -1,0 +1,25 @@
+# Alışveriş ve para
+ски́дка | indirim | isim | d | Ски́дка два́дцать проце́нтов. | Yüzde yirmi indirim.
+распрода́жа | indirim sezonu | isim | d | В январе́ распрода́жа. | Ocakta indirim var.
+ме́лочь | bozuk para | isim | d | У меня́ нет ме́лочи. | Bozuk param yok.
+банкома́т | bankamatik | isim | e | Где банкома́т? | Bankamatik nerede?
+чек | fiş | isim | e | Да́йте, пожа́луйста, чек. | Fişi verir misiniz?
+гара́нтия | garanti | isim | d | Гара́нтия два го́да. | İki yıl garanti.
+поменя́ть | değiştirmek; bozdurmak | fiil | | Мо́жно поменя́ть э́ту ку́ртку? | Bu montu değiştirebilir miyim?
+верну́ть | iade etmek | fiil | | Я хочу́ верну́ть ту́фли. | Ayakkabıları iade etmek istiyorum.
+тра́тить | harcamak | fiil | | Я тра́чу мно́го де́нег. | Çok para harcıyorum.
+копи́ть | biriktirmek | fiil | | Мы ко́пим на о́тпуск. | Tatil için para biriktiriyoruz.
+одолжи́ть | ödünç vermek | fiil | | Одолжи́ мне ру́чку. | Bana kalemini ödünç ver.
+беспла́тно | bedava | zarf | | Вход беспла́тно. | Giriş bedava.
+пальто́ | palto | isim | n | Наде́нь пальто́, хо́лодно. | Paltonu giy, hava soğuk. | değişmez
+ю́бка | etek | isim | d | Дли́нная ю́бка. | Uzun bir etek.
+сви́тер | kazak | isim | e | Шерстяно́й сви́тер. | Yün bir kazak.
+ша́пка | bere, şapka | isim | d | Зимо́й я ношу́ ша́пку. | Kışın bere takarım.
+носки́ | çorap | isim | e | Па́ра носко́в. | Bir çift çorap. | çoğul
+реме́нь | kemer | isim | e | Ко́жаный реме́нь. | Deri kemer.
+зонт | şemsiye | isim | e | Возьми́ зонт. | Şemsiyeni al.
+кошелёк | cüzdan | isim | e | Кошелёк в су́мке. | Cüzdan çantada.
+разме́р | beden | isim | e | Како́й у вас разме́р? | Bedeniniz ne?
+приме́рить | denemek (giysi) | fiil | | Мо́жно приме́рить? | Deneyebilir miyim?
+о́чередь | sıra, kuyruk | isim | d | Больша́я о́чередь. | Uzun bir kuyruk.
+вы́бор | seçenek | isim | e | Большо́й вы́бор. | Geniş seçenek.

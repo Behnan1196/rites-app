@@ -1,0 +1,26 @@
+# Nitelikler ve renkler
+мя́гкий | yumuşak | sıfat | | Мя́гкая крова́ть. | Yumuşak bir yatak.
+твёрдый | sert | sıfat | | Твёрдый хлеб. | Sert ekmek.
+бога́тый | zengin | sıfat | | Бога́тый челове́к. | Zengin bir adam.
+бе́дный | fakir; zavallı | sıfat | | Бе́дная ко́шка! | Zavallı kedi!
+дре́вний | eski, antik | sıfat | | Дре́вний го́род. | Antik bir şehir.
+совреме́нный | modern | sıfat | | Совреме́нное зда́ние. | Modern bir bina.
+споко́йный | sakin | sıfat | | Споко́йное ме́сто. | Sakin bir yer.
+шу́мный | gürültülü | sıfat | | Шу́мная у́лица. | Gürültülü bir sokak.
+опа́сный | tehlikeli | sıfat | | Опа́сная доро́га. | Tehlikeli bir yol.
+безопа́сный | güvenli | sıfat | | Безопа́сное ме́сто. | Güvenli bir yer.
+возмо́жный | mümkün | sıfat | | Э́то возмо́жно? | Bu mümkün mü?
+за́нятый | meşgul | sıfat | | Я сейча́с за́нят. | Şu an meşgulüm.
+ра́зный | farklı, çeşitli | sıfat | | Мы о́чень ра́зные. | Çok farklıyız.
+одина́ковый | aynı | sıfat | | Одина́ковые ту́фли. | Aynı ayakkabılar.
+настоя́щий | gerçek | sıfat | | Настоя́щий друг. | Gerçek bir dost.
+отли́чный | mükemmel | sıfat | | Отли́чная иде́я! | Harika fikir!
+ужа́сный | korkunç | sıfat | | Ужа́сная пого́да. | Berbat hava.
+лу́чший | en iyi | sıfat | | Лу́чший рестора́н. | En iyi lokanta.
+ху́дший | en kötü | sıfat | | Ху́дший день. | En kötü gün.
+све́тлый | açık (renk); aydınlık | sıfat | | Све́тлая ко́мната. | Aydınlık bir oda.
+тёмный | koyu; karanlık | sıfat | | Тёмная ночь. | Karanlık bir gece.
+фиоле́товый | mor | sıfat | | Фиоле́товый цвет. | Mor renk.
+ро́зовый | pembe | sıfat | | Ро́зовая руба́шка. | Pembe bir gömlek.
+кру́глый | yuvarlak | sıfat | | Кру́глый стол. | Yuvarlak masa.
+квадра́тный | kare | sıfat | | Квадра́тная ко́мната. | Kare bir oda.

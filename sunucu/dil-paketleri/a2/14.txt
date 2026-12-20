@@ -1,0 +1,26 @@
+# Okul, iş, öğrenme
+предме́т | ders (konu) | isim | e | Мой люби́мый предме́т — исто́рия. | En sevdiğim ders tarih.
+геогра́фия | coğrafya | isim | d | Уче́бник геогра́фии. | Coğrafya kitabı.
+матема́тика | matematik | isim | d | Матема́тика — тру́дный предме́т. | Matematik zor bir ders.
+оце́нка | not | isim | d | Я получи́л хоро́шую оце́нку. | İyi bir not aldım.
+дипло́м | diploma | isim | e | Дипло́м инжене́ра. | Mühendislik diploması.
+око́нчить | bitirmek (okul) | fiil | | Я око́нчил университе́т в 1985 году́. | Üniversiteyi 1985'te bitirdim.
+факульте́т | fakülte | isim | e | Факульте́т фи́зики. | Fizik fakültesi.
+библиоте́ка | kütüphane | isim | d | Я занима́юсь в библиоте́ке. | Kütüphanede çalışıyorum.
+грамма́тика | dilbilgisi | isim | d | Ру́сская грамма́тика тру́дная. | Rus dilbilgisi zor.
+произноше́ние | telaffuz | isim | n | У тебя́ хоро́шее произноше́ние. | Telaffuzun iyi.
+значе́ние | anlam | isim | n | Како́е значе́ние э́того сло́ва? | Bu kelimenin anlamı ne?
+перево́д | çeviri | isim | e | Перево́д на туре́цкий. | Türkçeye çeviri.
+дома́шнее зада́ние | ev ödevi | isim | n | Де́ти де́лают дома́шнее зада́ние. | Çocuklar ödev yapıyor.
+сдать экза́мен | sınavı geçmek | ifade | | Я сдал экза́мен! | Sınavı geçtim!
+записа́ться | kaydolmak | fiil | | Я записа́лся на курс. | Bir kursa kaydoldum.
+у́ровень | seviye | isim | e | Како́й у тебя́ у́ровень? | Seviyen ne?
+успе́х | başarı | isim | e | У тебя́ больши́е успе́хи. | Büyük ilerleme kaydediyorsun.
+па́мять | hafıza | isim | d | У меня́ хоро́шая па́мять. | Hafızam iyidir.
+наизу́сть | ezbere | zarf | | Я зна́ю стихи́ наизу́сть. | Şiiri ezbere biliyorum.
+внима́тельный | dikkatli | sıfat | | Будь внима́тельным. | Dikkatli ol.
+поня́тный | anlaşılır | sıfat | | Поня́тное объясне́ние. | Anlaşılır bir açıklama.
+прое́кт | proje | isim | e | Я рабо́таю над но́вым прое́ктом. | Yeni bir proje üzerinde çalışıyorum.
+объясня́ть | açıklamak | fiil | | Учи́тель объясня́ет пра́вило. | Öğretmen kuralı açıklıyor.
+ошиба́ться | yanılmak | fiil | | Я ча́сто ошиба́юсь. | Sık sık yanılırım.
+сочине́ние | kompozisyon | isim | n | Я пишу́ сочине́ние. | Kompozisyon yazıyorum.

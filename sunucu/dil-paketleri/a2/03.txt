@@ -1,0 +1,10 @@
+# Küçük sözcükler
+хотя́ | -e rağmen | bağlaç | | Хотя́ бы́ло хо́лодно, мы гуля́ли. | Soğuk olmasına rağmen yürüdük.
+сно́ва | yeniden | zarf | | Сно́ва идёт дождь. | Yine yağmur yağıyor.
+почти́ | neredeyse | zarf | | Я почти́ гото́в. | Neredeyse hazırım.
+недо́лго | kısa süre | zarf | | Я был там недо́лго. | Orada kısa süre kaldım.
+ми́мо | yanından (geçerek) | edat | | Я прошёл ми́мо магази́на. | Dükkânın yanından geçtim.
+вокру́г | çevresinde | edat | | Вокру́г до́ма сад. | Evin çevresinde bahçe var.
+напро́тив | karşısında | edat | | Банк напро́тив по́чты. | Banka postanenin karşısında.
+наза́д | önce | zarf | | Два го́да наза́д. | İki yıl önce.
+вдруг | birden | zarf | | Вдруг пошёл дождь. | Birden yağmur başladı.

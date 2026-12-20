@@ -1,0 +1,24 @@
+# Günlük işler
+накрыва́ть на стол | sofrayı kurmak | ifade | | Я накрыва́ю на стол. | Sofrayı kuruyorum.
+мыть посу́ду | bulaşık yıkamak | ifade | | Кто мо́ет посу́ду? | Bulaşığı kim yıkıyor?
+полива́ть | sulamak | fiil | | Я полива́ю цветы́. | Çiçekleri suluyorum.
+выбра́сывать | atmak | fiil | | Я выбра́сываю му́сор. | Çöpü atıyorum. | tam: вы́бросить
+му́сор | çöp | isim | e | Вы́неси му́сор. | Çöpü dışarı çıkar.
+бельё | çamaşır | isim | n | Чи́стое бельё. | Temiz çamaşır.
+пылесо́сить | elektrik süpürgesi çekmek | fiil | | Я пылесо́шу ковёр. | Halıya süpürge çekiyorum.
+пылесо́с | elektrikli süpürge | isim | e | Но́вый пылесо́с. | Yeni bir elektrik süpürgesi.
+бри́ться | tıraş olmak | fiil | | Я бре́юсь ка́ждое у́тро. | Her sabah tıraş olurum.
+причёсываться | taranmak | fiil | | Она́ причёсывается. | O taranıyor.
+чи́стить зу́бы | diş fırçalamak | ifade | | Я чи́щу зу́бы по́сле еды́. | Yemekten sonra dişlerimi fırçalarım.
+засыпа́ть | uykuya dalmak | fiil | | Я бы́стро засыпа́ю. | Çabuk uykuya dalarım.
+собира́ться | hazırlanmak; niyet etmek | fiil | | Я собира́юсь на рабо́ту. | İşe gitmek için hazırlanıyorum.
+торопи́ться | acele etmek | fiil | | Не торопи́сь! | Acele etme!
+привы́чка | alışkanlık | isim | d | Плоха́я привы́чка. | Kötü bir alışkanlık.
+дома́шние дела́ | ev işleri | isim | n | Мы де́лим дома́шние дела́. | Ev işlerini paylaşıyoruz. | çoğul
+буди́льник | çalar saat | isim | e | Буди́льник звони́т в шесть. | Çalar saat altıda çalıyor.
+пижа́ма | pijama | isim | d | Я надева́ю пижа́му. | Pijamamı giyiyorum.
+поку́пки | alışveriş | isim | d | Я сде́лал поку́пки. | Alışveriş yaptım. | çoğul
+спи́сок | liste | isim | e | Спи́сок поку́пок. | Alışveriş listesi.
+выгу́ливать соба́ку | köpeği gezdirmek | ifade | | Я выгу́ливаю соба́ку у́тром. | Sabahları köpeği gezdiririm.
+выходи́ть из до́ма | evden çıkmak | ifade | | Я выхожу́ из до́ма в во́семь. | Sekizde evden çıkarım.
+отдыха́ть по́сле обе́да | öğleden sonra dinlenmek | ifade | | По́сле обе́да я немно́го отдыха́ю. | Öğle yemeğinden sonra biraz dinlenirim.

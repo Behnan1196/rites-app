@@ -1,0 +1,31 @@
+# Şehir ve yolculuk
+райо́н | semt | isim | e | Ти́хий райо́н. | Sakin bir semt.
+окра́ина | kenar mahalle | isim | d | Они́ живу́т на окра́ине. | Şehrin kenarında oturuyorlar.
+перекрёсток | kavşak | isim | e | На перекрёстке поверни́те напра́во. | Kavşakta sağa dönün.
+тротуа́р | kaldırım | isim | e | Иди́ по тротуа́ру. | Kaldırımda yürü.
+у́гол | köşe | isim | e | Кафе́ на углу́. | Köşedeki kafe.
+про́бка | trafik sıkışıklığı | isim | d | В це́нтре про́бки. | Merkezde trafik var.
+парко́вка | otopark | isim | d | Где здесь парко́вка? | Burada otopark nerede?
+платфо́рма | peron | isim | d | По́езд на тре́тьей платфо́рме. | Tren üçüncü peronda.
+переса́дка | aktarma | isim | d | Переса́дка в Москве́. | Moskova'da aktarma.
+бронь | rezervasyon | isim | d | У меня́ бронь. | Rezervasyonum var.
+заброни́ровать | rezervasyon yapmak | fiil | | Я заброни́ровал гости́ницу. | Otel rezervasyonu yaptım.
+порт | liman | isim | e | Кора́бль в порту́. | Gemi limanda.
+кора́бль | gemi | isim | e | Большо́й кора́бль. | Büyük bir gemi.
+паро́м | feribot | isim | e | Мы е́дем на паро́ме. | Feribotla gidiyoruz.
+рейс | uçuş, sefer | isim | e | Рейс отмени́ли. | Uçuş iptal edildi.
+бага́ж | bagaj | isim | e | Ручно́й бага́ж. | El bagajı.
+тамо́жня | gümrük | isim | d | Мы прохо́дим тамо́жню. | Gümrükten geçiyoruz.
+иностра́нец | yabancı | isim | e | Здесь мно́го иностра́нцев. | Burada çok yabancı var.
+за грани́цей | yurt dışında | ifade | | Мой сын живёт за грани́цей. | Oğlum yurt dışında yaşıyor.
+тури́ст | turist | isim | e | Гид для тури́стов. | Turistler için rehber.
+экску́рсия | gezi, tur | isim | d | Экску́рсия по го́роду. | Şehir turu.
+гид | rehber | isim | e | Гид говори́т по-англи́йски. | Rehber İngilizce konuşuyor.
+достопримеча́тельность | görülecek yer | isim | d | Достопримеча́тельности Москвы́. | Moskova'nın görülecek yerleri.
+па́мятник | anıt | isim | e | Па́мятник Пу́шкину. | Puşkin anıtı.
+собо́р | katedral | isim | e | Собо́р Васи́лия Блаже́нного. | Aziz Vasil Katedrali.
+заблуди́ться | kaybolmak | fiil | | Я заблуди́лся в це́нтре. | Merkezde kayboldum.
+вы́ход | çıkış | isim | e | Где вы́ход? | Çıkış nerede?
+вход | giriş | isim | e | Вход сле́ва. | Giriş solda.
+маршру́т | güzergâh | isim | e | Како́й маршру́т? | Güzergâh hangisi?
+прое́зд | yolculuk ücreti | isim | e | Ско́лько сто́ит прое́зд? | Yolculuk kaç para?

@@ -1,0 +1,24 @@
+# Sayılar
+со́тня | yüz (adet) | isim | d | Со́тни люде́й. | Yüzlerce insan.
+миллиа́рд | milyar | sayı | | Миллиа́рд до́лларов. | Bir milyar dolar.
+че́тверть | çeyrek | isim | d | Че́тверть ча́са. | Çeyrek saat.
+треть | üçte bir | isim | d | Треть гру́ппы. | Grubun üçte biri.
+дю́жина | düzine | isim | d | Дю́жина яи́ц. | Bir düzine yumurta.
+шесто́й | altıncı | sayı | | Шесто́й день. | Altıncı gün.
+седьмо́й | yedinci | sayı | | Седьмо́е ме́сто. | Yedinci sıra.
+восьмо́й | sekizinci | sayı | | Восьмо́е ма́рта. | Sekiz Mart.
+девя́тый | dokuzuncu | sayı | | Девя́тый класс. | Dokuzuncu sınıf.
+деся́тый | onuncu | sayı | | Деся́тый раз. | Onuncu kez.
+двадца́тый | yirminci | sayı | | Двадца́тый век. | Yirminci yüzyıl.
+по́лтора | bir buçuk | sayı | | По́лтора часа́. | Bir buçuk saat.
+о́ба | ikisi de | sayı | | О́ба бра́та врачи́. | İki kardeş de doktor. | dişil: о́бе
+дво́е | iki kişi | sayı | | У них дво́е дете́й. | İki çocukları var.
+тро́е | üç kişi | sayı | | Нас бы́ло тро́е. | Üç kişiydik.
+проце́нт | yüzde | isim | e | Де́сять проце́нтов. | Yüzde on.
+счита́ть | saymak; saymak (sanmak) | fiil | | Счита́й до десяти́. | Ona kadar say.
+плюс | artı | zarf | | Два плюс два — четы́ре. | İki artı iki dört.
+ми́нус | eksi | zarf | | Ми́нус пять гра́дусов. | Eksi beş derece.
+ра́вно | eşittir | zarf | | Три плюс три ра́вно шести́. | Üç artı üç altıya eşittir.
+чётный | çift (sayı) | sıfat | | Чётное число́. | Çift sayı.
+не́сколько | birkaç | sayı | | Не́сколько дней. | Birkaç gün.
+мно́жество | çokluk, sürü | isim | n | Мно́жество тури́стов. | Bir sürü turist.

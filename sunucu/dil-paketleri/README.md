@@ -40,3 +40,8 @@ Eski paketler (`ru-deneme`, `ru-temel-1…3`, `ru-hal-1`) sunucuda kapalı (`akt
 
 - `konusma.txt`: her satır `Türkçe | Rusça | İtalyanca`; konu başına kalıplar, `---`, diyalog. 11 konu, iki dilde 22 ünite (`ru-kNN`, `it-kNN`, seviye `K`).
 - `python3 konusma_sql.py`: denetim (Rusça vurgu, Latin / Kiril karışması) ve sunucuda ayrıştıran tek SQL; `--json` uygulama biçimi.
+
+## Rusça A2 (P-153)
+
+- **Sözlük:** `a2/NN.txt`, 23 konu, 572 kelime; sunucuda `ru-a2-NN`. Denetim: `python3 ru_denetle.py a2` (vurgu, harf, tekrar A1'e karşı).
+- **Üniteler:** `a2-uniteler.txt`, 12 ünite, 192 alıştırma. Denetim ve SQL: `python3 a1_uniteler_sql.py a2` (`--json` web denemesi için).

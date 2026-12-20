@@ -1,0 +1,31 @@
+# İletişim ve teknoloji
+моби́льный телефо́н | cep telefonu | isim | e | Я забы́л моби́льный телефо́н. | Cep telefonumu unuttum.
+сообще́ние | mesaj | isim | n | Я отпра́вил тебе́ сообще́ние. | Sana mesaj gönderdim.
+звоно́к | arama, zil | isim | e | Пропу́щенный звоно́к. | Cevapsız arama.
+перезвони́ть | geri aramak | fiil | | Я перезвоню́ че́рез час. | Bir saat sonra geri ararım.
+но́мер телефо́на | telefon numarası | isim | e | Да́й мне свой но́мер телефо́на. | Bana telefon numaranı ver.
+электро́нная по́чта | e-posta | isim | d | Напиши́ мне по электро́нной по́чте. | Bana e-postayla yaz.
+ма́рка | pul | isim | d | Ма́рка для Ту́рции. | Türkiye için pul.
+конве́рт | zarf | isim | e | Положи́ письмо́ в конве́рт. | Mektubu zarfa koy.
+посы́лка | koli, paket | isim | d | Пришла́ посы́лка. | Bir paket geldi.
+сайт | site | isim | e | Сайт музе́я. | Müzenin sitesi.
+экра́н | ekran | isim | e | Экра́н разби́т. | Ekran kırık.
+клавиату́ра | klavye | isim | d | Ру́сская клавиату́ра. | Rusça klavye.
+паро́ль | şifre | isim | e | Я забы́л паро́ль. | Şifremi unuttum.
+приложе́ние | uygulama; ek | isim | n | Приложе́ние для изуче́ния языко́в. | Dil öğrenme uygulaması.
+скача́ть | indirmek | fiil | | Я скача́л приложе́ние. | Uygulamayı indirdim.
+заряжа́ть | şarj etmek | fiil | | Мне ну́жно заряди́ть телефо́н. | Telefonu şarj etmem lazım.
+заря́дка | şarj aleti; sabah sporu | isim | d | Где моя́ заря́дка? | Şarj aletim nerede?
+батаре́я | pil; kalorifer | isim | d | Батаре́я се́ла. | Şarj bitti.
+иска́ть в интерне́те | internette aramak | ifade | | Я ищу́ в интерне́те. | İnternette arıyorum.
+подключи́ться | bağlanmak | fiil | | Не могу́ подключи́ться. | Bağlanamıyorum.
+видеозвоно́к | görüntülü arama | isim | e | Дава́й сде́лаем видеозвоно́к. | Görüntülü konuşalım.
+при́нтер | yazıcı | isim | e | При́нтер не рабо́тает. | Yazıcı çalışmıyor.
+печа́тать | yazdırmak; yazmak (klavyeyle) | fiil | | Я печа́таю биле́т. | Bileti yazdırıyorum.
+обновля́ть | güncellemek | fiil | | Я обновля́ю приложе́ние. | Uygulamayı güncelliyorum.
+сохраня́ть | kaydetmek | fiil | | Сохрани́ докуме́нт! | Belgeyi kaydet!
+докуме́нт | belge | isim | e | Ва́жный докуме́нт. | Önemli bir belge.
+но́вость | haber | isim | d | У меня́ хоро́шая но́вость. | İyi bir haberim var.
+соцсе́ти | sosyal ağlar | isim | d | Я не по́льзуюсь соцсе́тями. | Sosyal ağları kullanmıyorum. | çoğul
+анке́та | form | isim | d | Запо́лните анке́ту. | Formu doldurun.
+заполня́ть | doldurmak (form) | fiil | | Я заполня́ю анке́ту. | Formu dolduruyorum.

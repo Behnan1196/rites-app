@@ -1,0 +1,27 @@
+# Boş zaman ve kültür
+фотогра́фия | fotoğraf; fotoğrafçılık | isim | d | Ста́рая фотогра́фия. | Eski bir fotoğraf.
+жи́вопись | resim (sanat) | isim | d | Ру́сская жи́вопись. | Rus resim sanatı.
+карти́на | tablo | isim | d | Карти́на Ши́шкина. | Şişkin'in tablosu.
+спекта́кль | oyun (tiyatro) | isim | e | Спекта́кль начина́ется в семь. | Oyun yedide başlıyor.
+о́пера | opera | isim | d | Мы идём в о́перу. | Operaya gidiyoruz.
+бале́т | bale | isim | e | Большо́й теа́тр и бале́т. | Bolşoy Tiyatrosu ve bale.
+рома́н | roman | isim | e | Я чита́ю рома́н Толсто́го. | Tolstoy'un bir romanını okuyorum.
+стихи́ | şiir | isim | e | Стихи́ Пу́шкина. | Puşkin'in şiirleri. | çoğul
+расска́з | öykü | isim | e | Коро́ткий расска́з. | Kısa bir öykü.
+а́втор | yazar | isim | e | Кто а́втор? | Yazarı kim?
+режиссёр | yönetmen | isim | e | Изве́стный режиссёр. | Ünlü bir yönetmen.
+кома́нда | takım | isim | d | На́ша кома́нда вы́играла. | Takımımız kazandı.
+вы́играть | kazanmak | fiil | | Кто вы́играл? | Kim kazandı?
+проигра́ть | kaybetmek | fiil | | Мы проигра́ли два — оди́н. | İkiye bir kaybettik.
+боле́льщик | taraftar | isim | e | Я боле́льщик «Спартака́». | Spartak taraftarıyım.
+трениро́вка | antrenman | isim | d | Трениро́вка три ра́за в неде́лю. | Haftada üç antrenman.
+бег | koşu | isim | e | У́тром я занима́юсь бе́гом. | Sabahları koşu yaparım.
+лы́жи | kayak | isim | d | Ката́ться на лы́жах. | Kayak yapmak. | çoğul
+рыба́лка | balık tutma | isim | d | Оте́ц лю́бит рыба́лку. | Babam balık tutmayı sever.
+ша́хматы | satranç | isim | e | Сыгра́ем в ша́хматы? | Satranç oynayalım mı? | çoğul
+ка́рты | iskambil | isim | d | Игра́ть в ка́рты. | Kâğıt oynamak. | çoğul
+развлека́ться | eğlenmek | fiil | | Мы хорошо́ развлекли́сь. | Çok eğlendik.
+скуча́ть | sıkılmak; özlemek | fiil | | Я никогда́ не скуча́ю. | Hiç sıkılmam.
+интересова́ться | ilgilenmek | fiil | | Я интересу́юсь исто́рией. | Tarihle ilgilenirim.
+ску́чный | sıkıcı | sıfat | | Ску́чная кни́га. | Sıkıcı bir kitap.
+тради́ция | gelenek | isim | d | Ру́сская тради́ция. | Bir Rus geleneği.
