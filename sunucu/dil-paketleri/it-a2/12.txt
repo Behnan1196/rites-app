@@ -1,0 +1,39 @@
+# Hava ve doğa
+temperatura | sıcaklık | isim | d | La temperatura scende. | Sıcaklık düşüyor.
+umido | nemli | sıfat | | D'estate è molto umido. | Yazın çok nemli.
+secco | kuru | sıfat | | Un clima secco. | Kuru bir iklim.
+nebbia | sis | isim | d | C'è nebbia stamattina. | Bu sabah sis var.
+temporale | fırtına (gök gürültülü) | isim | e | Arriva un temporale. | Gök gürültülü fırtına geliyor.
+tempesta | fırtına | isim | d | Una tempesta di neve. | Kar fırtınası.
+fulmine | yıldırım | isim | e | Un fulmine ha colpito l'albero. | Ağaca yıldırım düştü.
+tuono | gök gürültüsü | isim | e | Senti il tuono? | Gök gürültüsünü duyuyor musun?
+ghiaccio | buz | isim | e | Acqua con ghiaccio. | Buzlu su.
+nuvoloso | bulutlu | sıfat | | Oggi è nuvoloso. | Bugün hava bulutlu.
+sereno | açık (hava) | sıfat | | Il cielo è sereno. | Gökyüzü açık.
+soleggiato | güneşli | sıfat | | Una giornata soleggiata. | Güneşli bir gün.
+previsioni | hava tahmini | isim | d | Le previsioni del tempo. | Hava tahmini. | çoğul
+clima | iklim | isim | e | Il clima mediterraneo. | Akdeniz iklimi. | -a ile biter ama eril
+bosco | koru, orman | isim | e | Una passeggiata nel bosco. | Ormanda bir yürüyüş.
+foresta | orman | isim | d | Una foresta grande. | Büyük bir orman.
+collina | tepe | isim | d | Le colline toscane. | Toskana tepeleri.
+valle | vadi | isim | d | Una valle verde. | Yeşil bir vadi.
+isola | ada | isim | d | La Sicilia è un'isola. | Sicilya bir adadır.
+costa | kıyı | isim | d | La costa amalfitana. | Amalfi kıyısı.
+onda | dalga | isim | d | Le onde sono alte. | Dalgalar yüksek.
+sabbia | kum | isim | d | La sabbia è calda. | Kum sıcak.
+pietra | taş | isim | d | Una casa di pietra. | Taş bir ev.
+erba | ot, çimen | isim | d | Ci sediamo sull'erba. | Çimenlere oturuyoruz.
+foglia | yaprak | isim | d | Le foglie cadono in autunno. | Yapraklar sonbaharda düşer.
+pianta | bitki | isim | d | Annaffio le piante. | Bitkileri suluyorum.
+luna | ay (gökte) | isim | d | C'è la luna piena. | Dolunay var.
+stella | yıldız | isim | d | Guardiamo le stelle. | Yıldızlara bakalım.
+tramonto | gün batımı | isim | e | Un bel tramonto sul mare. | Denizde güzel bir gün batımı.
+alba | şafak | isim | d | Mi sveglio all'alba. | Şafakta uyanırım.
+ambiente | çevre | isim | e | Proteggere l'ambiente. | Çevreyi korumak.
+inquinamento | kirlilik | isim | e | L'inquinamento in città. | Şehirde kirlilik.
+mucca | inek | isim | d | Le mucche al pascolo. | Meradaki inekler.
+cavallo | at | isim | e | Andare a cavallo. | Ata binmek.
+pecora | koyun | isim | d | Un gregge di pecore. | Bir koyun sürüsü.
+gallina | tavuk (canlı) | isim | d | Le galline fanno le uova. | Tavuklar yumurtlar.
+coniglio | tavşan | isim | e | Un coniglio bianco. | Beyaz bir tavşan.
+insetto | böcek | isim | e | Ci sono molti insetti. | Çok böcek var.

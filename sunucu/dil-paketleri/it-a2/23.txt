@@ -1,0 +1,35 @@
+# Toplum ve gündem
+società | toplum | isim | d | La società moderna. | Modern toplum. | değişmez
+governo | hükümet | isim | e | Il governo italiano. | İtalyan hükümeti.
+stato | devlet | isim | e | Una scuola dello Stato. | Devlet okulu.
+legge | yasa | isim | d | È contro la legge. | Yasaya aykırı.
+elezioni | seçim | isim | d | Le elezioni sono a giugno. | Seçimler haziranda. | çoğul
+votare | oy vermek | fiil | | Domenica andiamo a votare. | Pazar oy vermeye gidiyoruz.
+cittadino | vatandaş | isim | e | I diritti dei cittadini. | Vatandaşların hakları.
+diritto | hak; hukuk | isim | e | È un mio diritto. | Bu benim hakkım.
+popolazione | nüfus | isim | d | La popolazione di Roma. | Roma'nın nüfusu.
+abitante | sakin, oturan | isim | e | Un paese di mille abitanti. | Bin nüfuslu bir kasaba.
+comune | belediye | isim | e | Vado in comune per i documenti. | Belgeler için belediyeye gidiyorum.
+sindaco | belediye başkanı | isim | e | Il sindaco di Firenze. | Floransa belediye başkanı.
+polizia | polis (teşkilat) | isim | d | Chiamo la polizia. | Polisi arıyorum.
+sciopero | grev | isim | e | Domani c'è sciopero dei treni. | Yarın tren grevi var.
+crisi | kriz | isim | d | La crisi economica. | Ekonomik kriz. | değişmez
+economia | ekonomi | isim | d | L'economia cresce. | Ekonomi büyüyor.
+prezzi | fiyatlar | isim | e | I prezzi aumentano. | Fiyatlar artıyor. | çoğul
+aumentare | artmak; artırmak | fiil | | Le tasse aumentano. | Vergiler artıyor.
+diminuire | azalmak | fiil | | Il traffico diminuisce. | Trafik azalıyor. | -isc-
+tassa | vergi | isim | d | Pagare le tasse. | Vergi ödemek.
+problema sociale | toplumsal sorun | isim | e | La povertà è un problema sociale. | Yoksulluk toplumsal bir sorun.
+pace | barış | isim | d | Vogliamo la pace. | Barış istiyoruz.
+guerra | savaş | isim | d | Un film sulla guerra. | Savaş hakkında bir film.
+mondo | dünya | isim | e | Gira il mondo. | Dünyayı geziyor.
+paese straniero | yabancı ülke | isim | e | Vivere in un paese straniero. | Yabancı bir ülkede yaşamak.
+cultura | kültür | isim | d | La cultura italiana. | İtalyan kültürü.
+religione | din | isim | d | Rispetto tutte le religioni. | Bütün dinlere saygı duyarım.
+giornale radio | radyo haberleri | isim | e | Ascolto il giornale radio. | Radyo haberlerini dinliyorum.
+telegiornale | televizyon haberleri | isim | e | Guardo il telegiornale alle otto. | Sekizde haberleri izliyorum.
+articolo | makale | isim | e | Un articolo interessante. | İlginç bir makale.
+successo | başarı | isim | e | Il film ha avuto successo. | Film başarılı oldu.
+incidente | kaza | isim | e | Un incidente stradale. | Bir trafik kazası.
+volontario | gönüllü | isim | e | Faccio il volontario. | Gönüllü çalışıyorum.
+aiutare gli altri | başkalarına yardım etmek | ifade | | È bello aiutare gli altri. | Başkalarına yardım etmek güzel.

@@ -1,0 +1,33 @@
+# Okul, iş, öğrenme
+materia | ders (konu) | isim | d | La mia materia preferita è la storia. | En sevdiğim ders tarih.
+storia | tarih; hikâye | isim | d | Amo la storia italiana. | İtalyan tarihini severim.
+geografia | coğrafya | isim | d | Un libro di geografia. | Bir coğrafya kitabı.
+matematica | matematik | isim | d | La matematica è difficile. | Matematik zor.
+scienze | fen bilimleri | isim | d | Il professore di scienze. | Fen öğretmeni. | çoğul
+voto | not | isim | e | Ho preso un bel voto. | İyi bir not aldım.
+laurea | üniversite diploması | isim | d | Ha la laurea in ingegneria. | Mühendislik diploması var.
+laurearsi | mezun olmak | fiil | | Mi sono laureato nel 1985. | 1985'te mezun oldum.
+diploma | diploma | isim | e | Il diploma di liceo. | Lise diploması. | -a ile biter ama eril
+liceo | lise | isim | e | Mio cugino va al liceo. | Kuzenim liseye gidiyor.
+biblioteca | kütüphane | isim | d | Studio in biblioteca. | Kütüphanede çalışıyorum.
+dizionario | sözlük | isim | e | Cerco la parola nel dizionario. | Kelimeyi sözlükte arıyorum.
+grammatica | dilbilgisi | isim | d | La grammatica russa è difficile. | Rus dilbilgisi zor.
+pronuncia | telaffuz | isim | d | La tua pronuncia è buona. | Telaffuzun iyi.
+significato | anlam | isim | e | Qual è il significato di questa parola? | Bu kelimenin anlamı ne?
+traduzione | çeviri | isim | d | Una traduzione in turco. | Türkçeye bir çeviri.
+tradurre | çevirmek | fiil | | Puoi tradurre questa frase? | Bu cümleyi çevirebilir misin? | passato: tradotto
+ripasso | tekrar (ders) | isim | e | Faccio un ripasso della lezione. | Dersi tekrar ediyorum.
+ripassare | tekrar etmek (ders) | fiil | | Ripasso i verbi. | Fiilleri tekrar ediyorum.
+compiti | ödev | isim | e | I bambini fanno i compiti. | Çocuklar ödev yapıyor. | çoğul
+superare | geçmek (sınav) | fiil | | Ho superato l'esame! | Sınavı geçtim!
+bocciare | sınıfta bırakmak | fiil | | Lo hanno bocciato. | Onu bıraktılar.
+iscriversi | kaydolmak | fiil | | Mi sono iscritto a un corso. | Bir kursa kaydoldum.
+corso online | çevrimiçi kurs | isim | e | Seguo un corso online. | Çevrimiçi bir kursa katılıyorum.
+livello | seviye | isim | e | Il mio livello è A2. | Seviyem A2.
+progresso | ilerleme | isim | e | Faccio progressi. | İlerleme kaydediyorum.
+memoria | hafıza | isim | d | Ho una buona memoria. | Hafızam iyidir.
+ricordarsi | hatırlamak | fiil | | Non mi ricordo la parola. | Kelimeyi hatırlamıyorum.
+sapere a memoria | ezbere bilmek | ifade | | So la poesia a memoria. | Şiiri ezbere biliyorum.
+attento | dikkatli | sıfat | | Sii attento in classe. | Sınıfta dikkatli ol.
+chiaro | açık, anlaşılır; açık (renk) | sıfat | | La spiegazione è chiara. | Açıklama anlaşılır. | renk: azzurro chiaro
+progetto | proje | isim | e | Lavoro a un nuovo progetto. | Yeni bir proje üzerinde çalışıyorum.

@@ -1,0 +1,29 @@
+# Sayılar
+centinaio | yüz kadar | isim | e | Un centinaio di persone. | Yüz kadar kişi. | çoğul: le centinaia
+migliaio | bin kadar | isim | e | Migliaia di turisti. | Binlerce turist. | çoğul: le migliaia
+dozzina | düzine | isim | d | Una dozzina di uova. | Bir düzine yumurta.
+paio | çift | isim | e | Un paio di scarpe. | Bir çift ayakkabı. | çoğul: le paia
+metà | yarı | isim | d | La metà della torta. | Pastanın yarısı. | değişmez
+doppio | iki katı | isim | e | Costa il doppio. | İki katı tutuyor.
+quarto | çeyrek; dördüncü | sayı | | Un quarto d'ora. | Çeyrek saat.
+quinto | beşinci | sayı | | Il quinto piano. | Beşinci kat.
+sesto | altıncı | sayı | | Il sesto giorno. | Altıncı gün.
+settimo | yedinci | sayı | | Al settimo cielo. | Yedinci gökte (çok mutlu).
+ottavo | sekizinci | sayı | | L'ottavo posto. | Sekizinci sıra.
+nono | dokuzuncu | sayı | | Il nono mese. | Dokuzuncu ay.
+decimo | onuncu | sayı | | Il decimo compleanno. | Onuncu doğum günü.
+diciassette | on yedi | sayı | | Diciassette anni. | On yedi yaş.
+diciotto | on sekiz | sayı | | A diciotto anni. | On sekiz yaşında.
+diciannove | on dokuz | sayı | | Il diciannove marzo. | On dokuz mart.
+quattordici | on dört | sayı | | Quattordici giorni. | On dört gün.
+sedici | on altı | sayı | | Sedici euro. | On altı avro.
+duecento | iki yüz | sayı | | Duecento grammi. | İki yüz gram.
+cinquecento | beş yüz | sayı | | Cinquecento metri. | Beş yüz metre.
+miliardo | milyar | sayı | | Un miliardo di euro. | Bir milyar avro.
+percento | yüzde | isim | e | Il dieci percento. | Yüzde on. | eşi: per cento
+contare | saymak | fiil | | Conta fino a dieci. | Ona kadar say.
+calcolare | hesaplamak | fiil | | Calcolo il prezzo totale. | Toplam fiyatı hesaplıyorum.
+più | artı; daha | zarf | | Due più due fa quattro. | İki artı iki dört eder.
+meno | eksi; daha az | zarf | | Dieci meno tre fa sette. | On eksi üç yedi eder.
+diviso | bölü | sıfat | | Dieci diviso due fa cinque. | On bölü iki beş eder.
+pari | çift (sayı) | sıfat | | Quattro è un numero pari. | Dört çift sayıdır. | tek: dispari

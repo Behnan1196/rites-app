@@ -1,0 +1,29 @@
+# Hareket fiilleri
+avvicinarsi | yaklaşmak | fiil | | Il treno si avvicina. | Tren yaklaşıyor.
+allontanarsi | uzaklaşmak | fiil | | Non allontanarti troppo! | Fazla uzaklaşma!
+proseguire | devam etmek (yola) | fiil | | Prosegua dritto per cento metri. | Yüz metre düz devam edin.
+tornare indietro | geri dönmek | fiil | | Abbiamo sbagliato strada, torniamo indietro. | Yanlış yola girdik, geri dönelim.
+raggiungere | ulaşmak, yetişmek | fiil | | Ti raggiungo al bar. | Barda sana yetişirim. | passato: raggiunto
+accompagnare | eşlik etmek, götürmek | fiil | | Ti accompagno alla stazione. | Seni istasyona götüreyim.
+andare a prendere | almaya gitmek | fiil | | Vado a prendere mia moglie. | Eşimi almaya gidiyorum.
+fare un giro | bir tur atmak | ifade | | Facciamo un giro in centro? | Merkezde bir tur atalım mı?
+spostarsi | yer değiştirmek, ulaşım | fiil | | Mi sposto in autobus. | Otobüsle dolaşırım.
+saltare | atlamak | fiil | | Il cane salta il muro. | Köpek duvardan atlıyor.
+cadere | düşmek | fiil | | Sono caduto dalle scale. | Merdivenden düştüm. | passato: sono caduto
+volare | uçmak | fiil | | Gli uccelli volano. | Kuşlar uçuyor.
+viaggiare in aereo | uçakla seyahat etmek | ifade | | Non mi piace viaggiare in aereo. | Uçakla seyahat etmeyi sevmem.
+prendere l'autobus | otobüse binmek | ifade | | Prendo l'autobus numero 5. | 5 numaralı otobüse biniyorum.
+perdere il treno | treni kaçırmak | ifade | | Ho perso il treno! | Treni kaçırdım!
+fare in tempo | yetişmek, vaktinde olmak | ifade | | Facciamo in tempo? | Yetişir miyiz?
+andarsene | çekip gitmek | fiil | | Me ne vado. | Ben gidiyorum.
+camminata | yürüyüş | isim | d | Una lunga camminata. | Uzun bir yürüyüş.
+percorso | güzergâh | isim | e | Il percorso più breve. | En kısa güzergâh.
+distanza | mesafe | isim | d | A che distanza è? | Ne kadar uzakta?
+direzione | yön | isim | d | In che direzione? | Hangi yönde?
+nord | kuzey | isim | e | Milano è al nord. | Milano kuzeyde.
+sud | güney | isim | e | Napoli è al sud. | Napoli güneyde.
+est | doğu | isim | e | Il sole sorge a est. | Güneş doğudan doğar.
+ovest | batı | isim | e | Il vento viene da ovest. | Rüzgâr batıdan esiyor.
+in fondo | dibinde, sonunda | zarf | | Il bagno è in fondo a destra. | Tuvalet dipte sağda.
+all'inizio | başında | zarf | | All'inizio della strada. | Yolun başında.
+attraverso | içinden, boyunca | edat | | Passiamo attraverso il parco. | Parkın içinden geçelim.

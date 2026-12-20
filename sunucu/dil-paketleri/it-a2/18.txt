@@ -1,0 +1,32 @@
+# Günlük işler
+stirare | ütülemek | fiil | | Stiro le camicie. | Gömlekleri ütülüyorum.
+apparecchiare | sofrayı kurmak | fiil | | Apparecchio la tavola. | Sofrayı kuruyorum.
+sparecchiare | sofrayı toplamak | fiil | | Chi sparecchia stasera? | Bu akşam sofrayı kim toplayacak?
+annaffiare | sulamak | fiil | | Annaffio i fiori. | Çiçekleri suluyorum.
+buttare | atmak | fiil | | Butto la spazzatura. | Çöpü atıyorum.
+spazzatura | çöp | isim | d | Porta fuori la spazzatura. | Çöpü dışarı çıkar.
+raccolta differenziata | geri dönüşüm | isim | d | Facciamo la raccolta differenziata. | Çöpleri ayrıştırıyoruz.
+bucato | çamaşır | isim | e | Faccio il bucato il lunedì. | Pazartesi çamaşır yıkarım.
+stendere | asmak (çamaşır) | fiil | | Stendo i panni. | Çamaşırları asıyorum.
+riordinare | toplamak, düzene sokmak | fiil | | Riordino la camera. | Odayı topluyorum.
+spolverare | toz almak | fiil | | Spolvero i mobili. | Mobilyaların tozunu alıyorum.
+aspirapolvere | elektrikli süpürge | isim | e | Passo l'aspirapolvere. | Elektrikli süpürge çekiyorum. | değişmez
+radersi | tıraş olmak | fiil | | Mi rado ogni mattina. | Her sabah tıraş olurum.
+pettinarsi | taranmak | fiil | | Mi pettino davanti allo specchio. | Aynanın önünde taranıyorum.
+lavarsi i denti | dişlerini fırçalamak | fiil | | Mi lavo i denti dopo cena. | Akşam yemeğinden sonra dişlerimi fırçalarım.
+truccarsi | makyaj yapmak | fiil | | Si trucca in cinque minuti. | Beş dakikada makyaj yapıyor.
+addormentarsi | uykuya dalmak | fiil | | Mi addormento subito. | Hemen uykuya dalarım.
+fare un pisolino | şekerleme yapmak | ifade | | Dopo pranzo faccio un pisolino. | Öğle yemeğinden sonra şekerleme yaparım.
+prepararsi | hazırlanmak | fiil | | Mi preparo per uscire. | Çıkmak için hazırlanıyorum.
+sbrigarsi | acele etmek | fiil | | Sbrigati, è tardi! | Acele et, geç oldu!
+abitudine | alışkanlık | isim | d | È una mia abitudine. | Bu benim bir alışkanlığım.
+routine | rutin | isim | d | La mia routine mattutina. | Sabah rutinim. | değişmez
+faccende | ev işleri | isim | d | Dividiamo le faccende di casa. | Ev işlerini paylaşıyoruz. | çoğul
+sveglia | çalar saat | isim | d | La sveglia suona alle sei. | Çalar saat altıda çalıyor.
+pigiama | pijama | isim | e | Metto il pigiama. | Pijamamı giyiyorum.
+spesa | alışveriş (market) | isim | d | Ho fatto la spesa. | Market alışverişi yaptım.
+lista | liste | isim | d | La lista della spesa. | Alışveriş listesi.
+occuparsi | ilgilenmek | fiil | | Mi occupo io del cane. | Köpekle ben ilgilenirim.
+portare a spasso | gezdirmek | ifade | | Porto a spasso il cane. | Köpeği gezdiriyorum.
+uscire di casa | evden çıkmak | ifade | | Esco di casa alle otto. | Sekizde evden çıkarım.
+rientrare | eve dönmek | fiil | | Rientro tardi stasera. | Bu akşam eve geç dönüyorum.

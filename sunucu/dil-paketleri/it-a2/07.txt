@@ -1,0 +1,35 @@
+# Zaman ve takvim
+secolo | yüzyıl | isim | e | Nel diciannovesimo secolo. | On dokuzuncu yüzyılda.
+epoca | dönem, çağ | isim | d | All'epoca ero giovane. | O zamanlar gençtim.
+periodo | dönem | isim | e | È un periodo difficile. | Zor bir dönem.
+momento | an | isim | e | Un momento, per favore. | Bir dakika, lütfen.
+istante | an | isim | e | In un istante. | Bir anda.
+data | tarih | isim | d | Qual è la data di oggi? | Bugünün tarihi ne?
+calendario | takvim | isim | e | Guardo il calendario. | Takvime bakıyorum.
+orario | saat çizelgesi; mesai | isim | e | L'orario dei treni. | Tren saatleri.
+appuntamento | randevu | isim | e | Ho un appuntamento alle tre. | Saat üçte randevum var.
+ritardo | gecikme | isim | e | Il treno è in ritardo. | Tren gecikmeli.
+anticipo | erkenlik | isim | e | Sono arrivato in anticipo. | Erken geldim.
+puntuale | dakik | sıfat | | Marco è sempre puntuale. | Marco her zaman dakiktir.
+stamattina | bu sabah | zarf | | Stamattina ho camminato. | Bu sabah yürüdüm.
+stanotte | bu gece | zarf | | Stanotte ha piovuto. | Bu gece yağmur yağdı.
+dopodomani | öbür gün | zarf | | Parto dopodomani. | Öbür gün yola çıkıyorum.
+l'altro ieri | evvelsi gün | zarf | | L'altro ieri sono andato a Roma. | Evvelsi gün Roma'ya gittim.
+fa | önce | zarf | | Tre anni fa. | Üç yıl önce.
+fra poco | birazdan | zarf | | Arrivo fra poco. | Birazdan geliyorum.
+subito | hemen | zarf | | Vengo subito. | Hemen geliyorum.
+finalmente | nihayet | zarf | | Finalmente sei arrivato! | Nihayet geldin!
+ormai | artık | zarf | | Ormai è tardi. | Artık geç.
+intanto | bu arada | zarf | | Intanto preparo il caffè. | Bu arada kahveyi hazırlıyorum.
+nel frattempo | bu sırada | zarf | | Nel frattempo è arrivata Anna. | Bu sırada Anna geldi.
+raramente | nadiren | zarf | | Vado raramente al cinema. | Sinemaya nadiren giderim.
+di recente | son zamanlarda | zarf | | Di recente ho letto molto. | Son zamanlarda çok okudum.
+recente | yeni, son | sıfat | | Una foto recente. | Yeni bir fotoğraf.
+futuro | gelecek | isim | e | Nel futuro. | Gelecekte.
+passato | geçmiş | isim | e | Non pensare al passato. | Geçmişi düşünme.
+presente | şimdi, şimdiki zaman | isim | e | Vivi nel presente. | Şimdiki zamanda yaşa.
+Natale | Noel | isim | e | Buon Natale! | Mutlu Noeller!
+Capodanno | Yılbaşı | isim | e | Dove passi Capodanno? | Yılbaşını nerede geçiriyorsun?
+Pasqua | Paskalya | isim | d | A Pasqua vado dai miei. | Paskalya'da aileme gidiyorum.
+ferie | izin, tatil | isim | d | Sono in ferie fino a lunedì. | Pazartesiye kadar izindeyim. | çoğul
+durare | sürmek | fiil | | Il film dura due ore. | Film iki saat sürüyor.

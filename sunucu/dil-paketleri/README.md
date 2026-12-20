@@ -28,7 +28,13 @@ Eski paketler (`ru-deneme`, `ru-temel-1…3`, `ru-hal-1`) sunucuda kapalı (`akt
 - **Sözlük:** `it-a1/NN.txt`, aynı 20 konu, 613 kelime (cins yalnız `e` / `d`). Sunucuda `it-a1-NN` paketleri (`dil = 'it'`).
 - **Üniteler:** `it-a1-uniteler.txt`, 13 ünite, 208 alıştırma; biçim Rusçayla aynı.
 - **Denetim:** `python3 it_a1_sql.py kelime` ve `python3 it_a1_sql.py unite` (biçim, tür, cins, tekrar, Kiril harf, boşluk, seçenek; sorun varsa çıkış 1). Bu komutlar tam SQL de üretir.
-- **Yükleme (kısa sorgu):** `python3 it_a1_yukle_sql.py 01 10`, `… 11 20`, `python3 it_a1_unite_yukle_sql.py`: dosyalar `$t$…$t$` içinde gider, satırlar sunucuda ayrılır.
+- **Yükleme (kısa sorgu):** `python3 it_a1_yukle_sql.py a1 01 10`, `… a1 11 20`, `python3 it_a1_unite_yukle_sql.py a1`: dosyalar `$t$…$t$` içinde gider, satırlar sunucuda ayrılır.
+
+## İtalyanca A2 (P-152)
+
+- **Sözlük:** `it-a2/NN.txt`, 23 konu (A1'in 20'si ve Duygular ve kişilik, İletişim ve teknoloji, Toplum ve gündem), 761 kelime; sunucuda `it-a2-NN`.
+- **Üniteler:** `it-a2-uniteler.txt`, 12 ünite, 193 alıştırma.
+- **Betikler seviye alır** (adları `it_a1_…` kaldı): `python3 it_a1_sql.py kelime` (bütün seviyeler, seviyeler arası tekrar dahil), `python3 it_a1_sql.py unite a2`, `python3 it_a1_yukle_sql.py a2 01 12`, `python3 it_a1_unite_yukle_sql.py a2`.
 
 ## Konuşma konuları (P-151)
 

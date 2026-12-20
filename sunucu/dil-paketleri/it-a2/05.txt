@@ -1,0 +1,32 @@
+# Meslekler
+impiegato | memur, çalışan | isim | e | Lavora come impiegato in banca. | Bankada memur olarak çalışıyor. | dişil: impiegata
+operaio | işçi | isim | e | Gli operai lavorano in fabbrica. | İşçiler fabrikada çalışıyor.
+fabbrica | fabrika | isim | d | Una fabbrica di automobili. | Bir otomobil fabrikası.
+architetto | mimar | isim | e | L'architetto ha disegnato la casa. | Evi mimar çizdi.
+dentista | diş hekimi | isim | e | Ho appuntamento dal dentista. | Diş hekiminden randevum var. | kadın için de
+veterinario | veteriner | isim | e | Porto il cane dal veterinario. | Köpeği veterinere götürüyorum.
+idraulico | tesisatçı | isim | e | Chiamiamo l'idraulico. | Tesisatçı çağıralım.
+elettricista | elektrikçi | isim | e | L'elettricista arriva domani. | Elektrikçi yarın geliyor.
+meccanico | tamirci | isim | e | La macchina è dal meccanico. | Araba tamircide.
+parrucchiere | kuaför | isim | e | Vado dal parrucchiere. | Kuaföre gidiyorum.
+contadino | çiftçi | isim | e | Il contadino lavora nei campi. | Çiftçi tarlada çalışıyor.
+pescatore | balıkçı | isim | e | Il pescatore torna al porto. | Balıkçı limana dönüyor.
+scrittore | yazar | isim | e | È uno scrittore famoso. | Ünlü bir yazar. | kadın: scrittrice
+pittore | ressam | isim | e | Un pittore del Rinascimento. | Rönesans'tan bir ressam.
+musicista | müzisyen | isim | e | Mio cugino è musicista. | Kuzenim müzisyen.
+traduttore | çevirmen | isim | e | Lavora come traduttore. | Çevirmen olarak çalışıyor. | kadın: traduttrice
+segretaria | sekreter | isim | d | La segretaria risponde al telefono. | Sekreter telefona bakıyor.
+direttore | müdür | isim | e | Il direttore è in riunione. | Müdür toplantıda. | kadın: direttrice
+capo | şef, patron | isim | e | Il mio capo è simpatico. | Patronum sevimli.
+dipendente | çalışan | isim | e | L'azienda ha cento dipendenti. | Şirketin yüz çalışanı var.
+stipendio | maaş | isim | e | Lo stipendio arriva a fine mese. | Maaş ay sonunda yatar.
+colloquio | iş görüşmesi | isim | e | Domani ho un colloquio di lavoro. | Yarın bir iş görüşmem var.
+carriera | kariyer | isim | d | Ha fatto carriera in banca. | Bankada kariyer yaptı.
+esperienza | deneyim | isim | d | Ho molta esperienza. | Çok deneyimim var.
+pensione | emeklilik | isim | d | Sono in pensione da tre anni. | Üç yıldır emekliyim.
+disoccupato | işsiz | sıfat | | È disoccupato da un mese. | Bir aydır işsiz.
+riunione | toplantı | isim | d | La riunione è alle dieci. | Toplantı saat onda.
+turno | vardiya; sıra | isim | e | Lavora il turno di notte. | Gece vardiyasında çalışıyor.
+guadagnare | kazanmak (para) | fiil | | Guadagna bene. | İyi kazanıyor.
+assumere | işe almak | fiil | | L'azienda assume nuovi ingegneri. | Şirket yeni mühendisler alıyor. | passato: assunto
+licenziare | işten çıkarmak | fiil | | Lo hanno licenziato. | Onu işten çıkardılar.

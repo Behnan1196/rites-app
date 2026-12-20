@@ -476,6 +476,16 @@ export const GOCLER: readonly Goc[] = [
       );
     `,
   },
+  {
+    // P-152 (20 Aralık): İtalyanca A2. Kelimenin seviyesi (Sözlük'te A1 / A2 süzgeci). Seviye sunucu
+    // paketinin kimliğinden gelir; paket sürümleri silinir ki bütün paketler bir kez yeniden kurulsun
+    // ve var olan kelimelerin seviyesi yazılsın (yıldız ve ilerleme kalır). Kendi eklenenler seviyesiz.
+    surum: 39,
+    sql: `
+      ALTER TABLE dil_kelime ADD COLUMN seviye TEXT NOT NULL DEFAULT '';
+      DELETE FROM ayar WHERE anahtar = 'dil_paket_surumleri';
+    `,
+  },
 ];
 
 /** Göç listesi 1'den başlayıp birer birer artıyor mu? (Yazım hatasına karşı.) */

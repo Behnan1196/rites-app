@@ -96,6 +96,17 @@ describe('Kurs (P-147)', () => {
     expect((await kelimeler(oku, 'ru'))[0]).toMatchObject({ anlam: 'süt (içecek)', konu: 'Yiyecek', yildiz: true });
   });
 
+  it('seviye (P-152): sunucu paketinden gelir, kendi eklenende boş', async () => {
+    const p = { ...paketOku('#rites-dil ru | Yiyecek\nмолоко́ | süt | isim | n'), seviye: 'A2' };
+    await paketiEkle(kapi, p, BUGUN, idUret);
+    await paketiEkle(kapi, paketOku('#rites-dil ru\nхлеб | ekmek | isim | e'), BUGUN, idUret);
+    const l = await kelimeler(oku, 'ru');
+    expect(l.map((k) => [k.kelime, k.seviye])).toEqual([
+      ['молоко́', 'A2'],
+      ['хлеб', ''],
+    ]);
+  });
+
   it('üniteler eşitlenir: değişen yazılır, sonuç kalır, kalkan silinir', async () => {
     const birinci = {
       id: 'u1',

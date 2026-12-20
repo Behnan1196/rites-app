@@ -2,7 +2,7 @@
 // ilerleme (hangi kelime ne durumda) oturum açıksa kişinin kendi satırlarına yazılır.
 
 import { ilerlemeSatirlari, sunucuKelimesi, type DilKodu, type Kelime, type Paket } from '@/mantik/dil';
-import type { Alistirma, AlistirmaTuru, SunucuUnitesi } from '@/mantik/dilKurs';
+import { kelimeSeviyesi, type Alistirma, type AlistirmaTuru, type SunucuUnitesi } from '@/mantik/dilKurs';
 import type { Gun } from '@/mantik/tarih';
 
 import { sunucu, sunucuGerekli } from './istemci';
@@ -48,7 +48,13 @@ export async function paketIndir(p: SunucuPaketi): Promise<Paket> {
     .eq('paket', p.id)
     .order('sira');
   if (error) throw new Error(error.message);
-  return { dil: p.dil, ad: p.ad, kelimeler: (data ?? []).map(sunucuKelimesi), hatalar: [] };
+  return {
+    dil: p.dil,
+    ad: p.ad,
+    seviye: kelimeSeviyesi({ paket: p.id }),
+    kelimeler: (data ?? []).map(sunucuKelimesi),
+    hatalar: [],
+  };
 }
 
 /** Telefondaki dağarcığın tamamını yazar (telefonda olmayan sunucudan silinir). */

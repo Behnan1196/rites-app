@@ -1,0 +1,36 @@
+# Şehir ve yolculuk
+quartiere | mahalle, semt | isim | e | Un quartiere tranquillo. | Sakin bir mahalle.
+periferia | kenar semt | isim | d | Abitano in periferia. | Kenar semtte oturuyorlar.
+incrocio | kavşak | isim | e | All'incrocio giri a destra. | Kavşakta sağa dönün.
+semaforo | trafik ışığı | isim | e | Fermati al semaforo. | Trafik ışığında dur.
+marciapiede | kaldırım | isim | e | Cammina sul marciapiede. | Kaldırımda yürü.
+angolo | köşe | isim | e | Il bar all'angolo. | Köşedeki bar.
+traffico | trafik | isim | e | C'è molto traffico. | Çok trafik var.
+parcheggio | otopark | isim | e | Non trovo parcheggio. | Park yeri bulamıyorum.
+parcheggiare | park etmek | fiil | | Dove posso parcheggiare? | Nereye park edebilirim?
+binario | peron | isim | e | Il treno parte dal binario due. | Tren ikinci perondan kalkıyor.
+coincidenza | aktarma; tesadüf | isim | d | Ho perso la coincidenza. | Aktarmayı kaçırdım.
+andata | gidiş | isim | d | Solo andata. | Yalnız gidiş.
+ritorno | dönüş | isim | e | Andata e ritorno. | Gidiş dönüş.
+prenotazione | rezervasyon | isim | d | Ho una prenotazione. | Rezervasyonum var.
+prenotare | rezervasyon yapmak | fiil | | Prenoto un tavolo per due. | İki kişilik masa ayırtıyorum.
+porto | liman | isim | e | La nave arriva al porto. | Gemi limana varıyor.
+nave | gemi | isim | d | Andiamo in Sardegna in nave. | Sardinya'ya gemiyle gidiyoruz.
+traghetto | feribot | isim | e | Il traghetto parte alle nove. | Feribot dokuzda kalkıyor.
+volo | uçuş | isim | e | Il volo è cancellato. | Uçuş iptal edildi.
+bagaglio | bagaj | isim | e | Il bagaglio a mano. | El bagajı.
+dogana | gümrük | isim | d | Passiamo la dogana. | Gümrükten geçiyoruz.
+straniero | yabancı | sıfat | | Ci sono molti turisti stranieri. | Çok yabancı turist var.
+estero | yurt dışı | isim | e | Vivo all'estero. | Yurt dışında yaşıyorum.
+turista | turist | isim | e | Una guida per turisti. | Turistler için bir rehber.
+guida | rehber | isim | d | La guida parla inglese. | Rehber İngilizce konuşuyor.
+visita | ziyaret | isim | d | Una visita al museo. | Müze ziyareti.
+visitare | gezmek, ziyaret etmek | fiil | | Visitiamo Firenze. | Floransa'yı geziyoruz.
+monumento | anıt | isim | e | I monumenti di Roma. | Roma'nın anıtları.
+castello | kale, şato | isim | e | Un castello medievale. | Ortaçağ kalesi.
+fontana | çeşme | isim | d | La Fontana di Trevi. | Trevi Çeşmesi.
+noleggiare | kiralamak (araç) | fiil | | Noleggiamo una macchina. | Bir araba kiralıyoruz.
+perdersi | kaybolmak | fiil | | Mi sono perso in centro. | Merkezde kayboldum.
+cartello | tabela | isim | e | Segui i cartelli. | Tabelaları takip et.
+uscita | çıkış | isim | d | Dov'è l'uscita? | Çıkış nerede?
+entrata | giriş | isim | d | L'entrata è a sinistra. | Giriş solda.

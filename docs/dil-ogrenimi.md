@@ -130,6 +130,13 @@ Rusçayla aynı düzen, ayrı dil (`dil = 'it'`): Programlar → İtalyanca → 
 - **Konuşma konuları (P-151):** iki dilde ortak; bkz. §13.
 - **Ölçü:** Rusçayla yan yana ilerleme (ünite sayısı, yıldızlar) kendini değerlendirmek için; Claude dil başına okur.
 
+## 14. İtalyanca A2 (P-152)
+
+- **Neden:** A1 kelimelerinin çoğu zaten biliniyor; sözlük ve gramer genişlesin.
+- **İçerik:** 12 ünite (193 alıştırma) ve 761 yeni kelime (toplam 1374). Üniteler geçmiş zamanlar, gelecek, şart kipi, zamirler, emir kipi ve karşılaştırma; A2 hemen açık.
+- **Sözlük:** tek liste; Tümü · A1 · A2 süzgeci, A2 kelimelerinde etiket.
+- **Kaynak:** `sunucu/dil-paketleri/it-a2/`, `it-a2-uniteler.txt`.
+
 ## 13. Paralel konuşma konuları (P-151)
 
 Gramer her dilde kendi sırasıyla; günlük durumlar iki dilde aynı. Aynı Türkçe cümleyi iki dilde duymak hem karşılaştırma hem akılda kalma için.

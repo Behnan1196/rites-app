@@ -1,0 +1,31 @@
+# Konuşma, düşünce, duygu
+discutere | tartışmak | fiil | | Discutiamo del problema. | Sorunu tartışalım. | passato: discusso
+litigare | kavga etmek | fiil | | Non litigate! | Kavga etmeyin!
+consigliare | tavsiye etmek | fiil | | Mi consigli un buon libro? | Bana iyi bir kitap önerir misin?
+consiglio | tavsiye | isim | e | Ti do un consiglio. | Sana bir tavsiye vereyim.
+proporre | önermek | fiil | | Propongo di uscire. | Dışarı çıkmayı öneriyorum. | passato: proposto
+accettare | kabul etmek | fiil | | Accetto il tuo invito. | Davetini kabul ediyorum.
+rifiutare | reddetmek | fiil | | Ha rifiutato l'offerta. | Teklifi reddetti.
+invitare | davet etmek | fiil | | Ti invito a cena. | Seni yemeğe davet ediyorum.
+invito | davet | isim | e | Grazie dell'invito. | Davet için teşekkürler.
+lamentarsi | şikâyet etmek | fiil | | Si lamenta sempre. | Hep şikâyet ediyor.
+scherzare | şaka yapmak | fiil | | Stai scherzando? | Şaka mı yapıyorsun?
+ridere | gülmek | fiil | | Ridiamo insieme. | Birlikte gülüyoruz. | passato: riso
+piangere | ağlamak | fiil | | Il bambino piange. | Çocuk ağlıyor. | passato: pianto
+sorridere | gülümsemek | fiil | | Sorridi! | Gülümse!
+gridare | bağırmak | fiil | | Non gridare! | Bağırma!
+avere ragione | haklı olmak | ifade | | Hai proprio ragione. | Gerçekten haklısın.
+essere d'accordo | aynı fikirde olmak | ifade | | Non sono d'accordo. | Katılmıyorum.
+opinione | görüş | isim | d | Qual è la tua opinione? | Senin görüşün ne?
+dubbio | şüphe | isim | e | Ho un dubbio. | İçimde bir şüphe var.
+sicuramente | kesinlikle | zarf | | Sicuramente vengo. | Kesinlikle geliyorum.
+probabilmente | muhtemelen | zarf | | Probabilmente piove domani. | Yarın muhtemelen yağmur yağar.
+sognare | rüya görmek; hayal etmek | fiil | | Sogno di vivere in Italia. | İtalya'da yaşamayı hayal ediyorum.
+sogno | rüya; hayal | isim | e | Un sogno strano. | Garip bir rüya.
+immaginare | hayal etmek, düşünmek | fiil | | Immagina una casa al mare. | Deniz kenarında bir ev düşün.
+notare | fark etmek | fiil | | Hai notato qualcosa? | Bir şey fark ettin mi?
+accorgersi | farkına varmak | fiil | | Non me ne sono accorto. | Farkına varmadım. | passato: accorto
+preoccuparsi | endişelenmek | fiil | | Non preoccuparti! | Endişelenme!
+arrabbiarsi | sinirlenmek | fiil | | Non arrabbiarti! | Sinirlenme!
+emozione | duygu, heyecan | isim | d | Che emozione! | Ne heyecan!
+sorpresa | sürpriz | isim | d | Che bella sorpresa! | Ne güzel bir sürpriz!

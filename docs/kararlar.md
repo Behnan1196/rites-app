@@ -978,3 +978,10 @@ Kart modelinin bir sonraki adımı. Çeşitler alan alan tasarlanır; pilotta il
 - **Yer:** her dil ekranında ünitelerin altında "Konuşma" bölümü; konunun içinde "Aynı konu Rusçada / İtalyancada" düğmesi. Gramer ilerlemesine ve "Sıradaki"ye sayılmaz. — Ürün sahibi (P-151: önerilen)
 - **Konunun içi:** önce diyalog yazısız dinlenir (her replikte Göster, Anladım / Anlamadım), sonra kalıp cümleler ve diyaloğun metni, dokununca dinlenir. — Ürün sahibi (P-151: diyalog ve kalıplar)
 - **İlk 11 konu:** Tanışma · Günlük rutin · Aile · Hava ve saat · Yol tarifi · Ulaşım ve bilet · Otelde · Kafede, lokantada · Pazarda, markette · Eczanede, doktorda · Telefonda. Her birinde 8–9 kalıp, 8 replik, A1 düzeyinde. — Ürün sahibi (P-151: dört grup); konular ve replikler: Öneri
+
+## Dil: İtalyanca A2 (20 Aralık, P-152)
+
+- **A2 sözlüğü ~700 yeni kelime** (761; toplam 1374): aynı 20 konu, ayrıca Duygular ve kişilik · İletişim ve teknoloji · Toplum ve gündem. A1'deki kelime A2'de tekrar edilmez. — Ürün sahibi (P-152: önerilen)
+- **A2 üniteleri, tam set (12):** 1 Passato prossimo: bütün fiiller · 2 Imperfetto · 3 Passato prossimo mu, imperfetto mu? · 4 Futuro semplice · 5 Condizionale presente · 6 Doğrudan nesne zamirleri · 7 Dolaylı nesne zamirleri · 8 Ci ve ne · 9 Emir kipi · 10 Stare + gerundio · 11 Karşılaştırma ve üstünlük · 12 Si ve zaman ifadeleri (da, fa, tra, per). — Ürün sahibi (P-152: önerilen); sıra ve içerik: Öneri
+- **A2 hemen açık:** A1'in altında ikinci seviye; istenen üniteden başlanır. — Ürün sahibi (P-152: önerilen)
+- **Sözlük tek; Tümü · A1 · A2 süzgeci,** A2 kelimelerinde küçük "A2" etiketi. Süzgeç birden çok seviye varsa görünür (Rusçada şimdilik yok). — Ürün sahibi (P-152: önerilen)

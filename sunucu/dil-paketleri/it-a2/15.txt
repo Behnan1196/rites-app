@@ -1,0 +1,35 @@
+# Boş zaman ve kültür
+hobby | hobi | isim | e | Il mio hobby è la fotografia. | Hobim fotoğrafçılık. | değişmez
+fotografia | fotoğrafçılık | isim | d | Un corso di fotografia. | Bir fotoğrafçılık kursu.
+pittura | resim (sanat) | isim | d | La pittura italiana. | İtalyan resmi.
+quadro | tablo | isim | e | Un quadro di Caravaggio. | Bir Caravaggio tablosu.
+mostra | sergi | isim | d | Una mostra al museo. | Müzede bir sergi.
+spettacolo | gösteri | isim | e | Lo spettacolo comincia alle nove. | Gösteri dokuzda başlıyor.
+opera | opera; eser | isim | d | Andiamo all'opera. | Operaya gidelim.
+romanzo | roman | isim | e | Leggo un romanzo giallo. | Bir polisiye roman okuyorum.
+poesia | şiir | isim | d | Una poesia di Leopardi. | Leopardi'nin bir şiiri.
+racconto | öykü | isim | e | Un racconto breve. | Kısa bir öykü.
+autore | yazar | isim | e | Chi è l'autore? | Yazarı kim?
+regista | yönetmen | isim | e | Fellini è un grande regista. | Fellini büyük bir yönetmen.
+trama | konu (film, kitap) | isim | d | La trama è interessante. | Konusu ilginç.
+squadra | takım | isim | d | La mia squadra ha vinto. | Takımım kazandı.
+vincere | kazanmak | fiil | | Chi ha vinto la partita? | Maçı kim kazandı? | passato: vinto
+perdere | kaybetmek | fiil | | Abbiamo perso due a uno. | İkiye bir kaybettik. | passato: perso
+tifoso | taraftar | isim | e | Sono tifoso della Juventus. | Juventus taraftarıyım.
+allenarsi | antrenman yapmak | fiil | | Mi alleno tre volte a settimana. | Haftada üç kez antrenman yapıyorum.
+corsa | koşu | isim | d | Faccio una corsa al mattino. | Sabah koşu yapıyorum.
+bicicletta da corsa | yarış bisikleti | isim | d | Ho una bicicletta da corsa. | Yarış bisikletim var.
+sci | kayak | isim | e | Andiamo a sciare? | Kayağa gidelim mi? | değişmez
+andare a pesca | balığa gitmek | ifade | | Mio padre va a pesca la domenica. | Babam pazarları balığa gider.
+giardinaggio | bahçecilik | isim | e | Il giardinaggio mi rilassa. | Bahçecilik beni dinlendirir.
+scacchi | satranç | isim | e | Giochiamo a scacchi. | Satranç oynayalım. | çoğul
+carte | iskambil | isim | d | Una partita a carte. | Bir el iskambil. | çoğul
+divertirsi | eğlenmek | fiil | | Ci siamo divertiti molto. | Çok eğlendik.
+annoiarsi | sıkılmak | fiil | | Non mi annoio mai. | Hiç sıkılmam.
+rilassarsi | dinlenmek, rahatlamak | fiil | | Mi rilasso con la musica. | Müzikle rahatlarım.
+interessarsi | ilgilenmek | fiil | | Mi interesso di storia. | Tarihle ilgilenirim.
+divertente | eğlenceli | sıfat | | Un film divertente. | Eğlenceli bir film.
+noioso | sıkıcı | sıfat | | Il libro è noioso. | Kitap sıkıcı.
+interessante | ilginç | sıfat | | Una mostra interessante. | İlginç bir sergi.
+famoso | ünlü | sıfat | | Una piazza famosa. | Ünlü bir meydan.
+tradizione | gelenek | isim | d | Una tradizione italiana. | Bir İtalyan geleneği.

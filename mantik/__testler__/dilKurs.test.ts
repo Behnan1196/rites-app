@@ -3,6 +3,8 @@ import {
   dinlemeOgeleri,
   doluAlistirma,
   harfSirasiAdi,
+  kelimeSeviyesi,
+  sozlukSeviyeleri,
   kursUniteleri,
   oburDildeki,
   kuralBloklari,
@@ -165,5 +167,17 @@ describe('Konuşma konuları (P-151)', () => {
     expect(oburDildeki('it-k05', 'it')).toEqual({ dil: 'ru', id: 'ru-k05' });
     expect(oburDildeki('ru-k11', 'ru')).toEqual({ dil: 'it', id: 'it-k11' });
     expect(oburDildeki('it-a1-u01', 'it')).toBeNull();
+  });
+});
+
+describe('Sözlük seviyeleri (P-152)', () => {
+  it('paketten okunur; kendi eklenen kelimede boş', () => {
+    expect(kelimeSeviyesi({ paket: 'it-a2-05' })).toBe('A2');
+    expect(kelimeSeviyesi({ paket: 'ru-a1-01' })).toBe('A1');
+    expect(kelimeSeviyesi({ paket: 'benim' })).toBe('');
+    expect(sozlukSeviyeleri([{ paket: 'it-a2-01' }, { paket: 'it-a1-03' }, { paket: '' }])).toEqual(['A1', 'A2']);
+    // Telefondaki kelimede paket adı konu adıdır; seviye ayrı alanda.
+    expect(kelimeSeviyesi({ paket: 'Selamlaşma ve kalıplar', seviye: 'A2' })).toBe('A2');
+    expect(kelimeSeviyesi({ paket: 'Benim kelimelerim', seviye: '' })).toBe('');
   });
 });

@@ -772,3 +772,8 @@ Sonuç: Yapıldı. Programlar'da Rusça'nın altında İtalyanca; aynı kurs dü
 Ne dedi: "Güzel, italyancayı hatırlamak ve ilerlemek gayet rahat olacak, ancak burada beklediğim destekleme şu şekilde, Örneğin yol tarifi veya günlük rutinim konusunda paralel çalışabilirim. Gramer konusu çok farklı tabi, ya da italyancada andare venire ile hızlı geçtiğim bit konu rusçada bir kabus olabilir. O yüzden grameri farklı çalışmalıyım, ama pratik konuşma konuları sanki paralel olarak daha destekleyici ve hatta akılda kalıcı olabilir"
 Nerede: Rusça / İtalyanca
 Sonuç: Yapıldı. Her dilde "Konuşma" bölümü: aynı 11 konu (tanışma … telefonda), aynı Türkçe replikler; kalıplar ve yazısız dinlenen diyalog; konunun içinde "Aynı konu Rusçada / İtalyancada". Gramer üniteleri dile göre ayrı kalır. → kararlar.md (Dil: paralel konuşma konuları).
+
+### P-152 · 20 Aralık 2026 · Behnan
+Ne dedi: "Güzel, yalnız kelimelerin en az %80 ini biliyorum, sanırım genişletmekte yarar var. Belki İtalyanca için A2 düzeyini de hazırlarsak sözlük gelişebilir"
+Nerede: İtalyanca → Sözlük, üniteler
+Sonuç: Yapıldı. İtalyanca A2: 12 ünite (193 alıştırma), Sözlük'e 761 yeni kelime (toplam 1374; aynı 20 konu ve 3 yeni konu). A2 hemen açık; Sözlük'te Tümü · A1 · A2 süzgeci, A2 kelimelerinde küçük etiket. → kararlar.md (Dil: İtalyanca A2).

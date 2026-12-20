@@ -45,6 +45,7 @@ interface Satir {
   d_sonraki: string | null;
   d_ilk: string | null;
   yildiz: number | null;
+  seviye: string | null;
 }
 
 function satirdan(s: Satir): Kelime {
@@ -82,6 +83,7 @@ function satirdan(s: Satir): Kelime {
       ilk: (s.d_ilk ?? null) as Gun | null,
     },
     yildiz: s.yildiz === 1,
+    seviye: s.seviye ?? '',
   };
 }
 
@@ -121,15 +123,27 @@ export async function paketiEkle(
         atlanan++;
         if (guncelle)
           await y.calistir(
-            'UPDATE dil_kelime SET kelime = ?, anlam = ?, tur = ?, cins = ?, ornek = ?, ornek_anlam = ?, not_metni = ?, ipucu = ?, konu = ? WHERE id = ?',
-            [k.kelime, k.anlam, k.tur, k.cins, k.ornek, k.ornekAnlam, k.not, k.ipucu ?? '', k.konu ?? '', var_.id],
+            'UPDATE dil_kelime SET kelime = ?, anlam = ?, tur = ?, cins = ?, ornek = ?, ornek_anlam = ?, not_metni = ?, ipucu = ?, konu = ?, seviye = ? WHERE id = ?',
+            [
+              k.kelime,
+              k.anlam,
+              k.tur,
+              k.cins,
+              k.ornek,
+              k.ornekAnlam,
+              k.not,
+              k.ipucu ?? '',
+              k.konu ?? '',
+              paket.seviye ?? '',
+              var_.id,
+            ],
           );
         continue;
       }
       sira++;
       await y.calistir(
-        `INSERT INTO dil_kelime (id, dil, paket, sira, kelime, sade, anlam, tur, cins, ornek, ornek_anlam, not_metni, eklendi, ipucu, konu)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        `INSERT INTO dil_kelime (id, dil, paket, sira, kelime, sade, anlam, tur, cins, ornek, ornek_anlam, not_metni, eklendi, ipucu, konu, seviye)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
         [
           idUret(),
           paket.dil,
@@ -146,6 +160,7 @@ export async function paketiEkle(
           bugun,
           k.ipucu ?? '',
           k.konu ?? '',
+          paket.seviye ?? '',
         ],
       );
       eklenen++;

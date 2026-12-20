@@ -1,0 +1,407 @@
+# İtalyanca A2 üniteleri (P-152). Biçim Rusça a1-uniteler.txt ile aynı:
+# "=== kimlik | sıra | başlık | özet", bilgi kartı satırları, "---", alıştırmalar:
+#   bosluk | boşluklu cümle (___) | cevap | ipucu (mastar / yalın) | Türkçesi
+#   sec    | boşluklu cümle (___) | cevap | yanlış1; yanlış2 | Türkçesi
+#   kur    | cümle | Türkçesi
+#   dinle  | cümle | Türkçesi
+# Sıra "Profilo della lingua italiana" A2 dilbilgisine göre.
+
+=== it-a2-u01 | 1 | Passato prossimo: bütün fiiller | ho visto, sono andato, mi sono alzato
+## Hatırlatma: avere mı essere mi?
+Passato prossimo = avere / essere (şimdiki zaman) + geçmiş ortaç.
+| avere alanlar | essere alanlar |
+| nesne alan fiiller: mangiare, vedere, comprare | hareket: andare, venire, partire, arrivare, tornare, uscire, entrare |
+| çoğu nesnesiz fiil: dormire, lavorare, camminare | durum ve değişim: essere, stare, restare, nascere, morire, diventare, succedere |
+| | bütün dönüşlüler: alzarsi, svegliarsi, divertirsi |
+- Essere ile ortaç özneye uyar: Anna è partita, i ragazzi sono tornati, le amiche sono arrivate.
+- Dönüşlülerde zamir başta kalır: Mi sono alzato presto. Ci siamo divertiti.
+## Sık düzensiz ortaçlar
+| fare → fatto | dire → detto |
+| prendere → preso | mettere → messo |
+| vedere → visto | leggere → letto |
+| scrivere → scritto | aprire → aperto |
+| chiudere → chiuso | decidere → deciso |
+| perdere → perso | vincere → vinto |
+| venire → venuto | essere → stato |
+| nascere → nato | morire → morto |
+> Ieri mi sono svegliato tardi e ho perso il treno. | Dün geç uyandım ve treni kaçırdım.
+---
+sec | Stamattina ___ alzato alle sei. | mi sono | ho; mi ho | Bu sabah altıda kalktım.
+sec | Anna è ___ ieri sera. | partita | partito; partiti | Anna dün akşam yola çıktı.
+sec | Le ragazze sono ___ tardi. | tornate | tornati; tornata | Kızlar geç döndü.
+sec | Ieri ___ camminato per due ore. | ho | sono; mi sono | Dün iki saat yürüdüm.
+sec | Ci ___ divertiti molto alla festa. | siamo | abbiamo; sono | Partide çok eğlendik.
+sec | Cosa è ___? | successo | succeduto; succeso | Ne oldu?
+bosluk | Ho ___ la porta. | chiuso | chiudere | Kapıyı kapattım.
+bosluk | Mi hai ___ la verità? | detto | dire | Bana gerçeği söyledin mi?
+bosluk | Dove hai ___ le chiavi? | messo | mettere | Anahtarları nereye koydun?
+bosluk | Abbiamo ___ di partire domani. | deciso | decidere | Yarın gitmeye karar verdik.
+bosluk | Mio nonno è ___ nel 1930. | nato | nascere | Dedem 1930'da doğdu.
+bosluk | Mia moglie si è ___ presto. | svegliata | svegliarsi | Eşim erken uyandı.
+bosluk | Chi ha ___ la partita? | vinto | vincere | Maçı kim kazandı?
+kur | Ieri sera siamo usciti con gli amici. | Dün akşam arkadaşlarla çıktık.
+kur | Non ho ancora letto il giornale. | Gazeteyi henüz okumadım.
+dinle | Sabato mi sono alzato tardi, ho fatto colazione e poi sono andato al mare. | Cumartesi geç kalktım, kahvaltı yaptım ve sonra denize gittim.
+dinle | Mia moglie è rimasta a casa perché ha avuto molto lavoro. | Eşim evde kaldı çünkü çok işi vardı.
+
+=== it-a2-u02 | 2 | Imperfetto | da bambino giocavo, era bello, c'era
+## Imperfetto: geçmişte süreklilik ve alışkanlık
+Türkçedeki "-irdi / -iyordu" gibi: geçmişteki alışkanlıklar, betimlemeler, süren durumlar.
+| Kişi | parlare | leggere | dormire |
+| io | parlavo | leggevo | dormivo |
+| tu | parlavi | leggevi | dormivi |
+| lui / lei | parlava | leggeva | dormiva |
+| noi | parlavamo | leggevamo | dormivamo |
+| voi | parlavate | leggevate | dormivate |
+| loro | parlavano | leggevano | dormivano |
+- Ek hep aynı: kök + -av- / -ev- / -iv- + o, i, a, amo, ate, ano.
+## Düzensizler
+| essere | ero, eri, era, eravamo, eravate, erano |
+| fare | facevo, facevi, faceva… |
+| dire | dicevo, dicevi, diceva… |
+| bere | bevevo, bevevi, beveva… |
+- "Vardı": c'era / c'erano.
+> Da bambino abitavo a Izmir e andavo a scuola a piedi. | Çocukken İzmir'de otururdum ve okula yürüyerek giderdim.
+> Era una bella giornata e c'era molta gente. | Güzel bir gündü ve çok kalabalıktı.
+---
+sec | Da bambino ___ a calcio ogni giorno. | giocavo | giocava; giocavamo | Çocukken her gün futbol oynardım.
+sec | Quando ero giovane, mio padre ___ in fabbrica. | lavorava | lavoravo; lavoravano | Ben gençken babam fabrikada çalışırdı.
+sec | Noi ___ spesso al mare. | andavamo | andavate; andavano | Sık sık denize giderdik.
+sec | Ieri ___ freddo. | faceva | facevo; fava | Dün hava soğuktu.
+sec | ___ molta gente in piazza. | C'era | C'erano; Era | Meydanda çok insan vardı.
+sec | I miei nonni ___ in campagna. | vivevano | vivevamo; viveva | Dedemlerle ninemler kırda yaşardı.
+bosluk | Da piccolo ___ molto timido. | ero | essere | Küçükken çok utangaçtım.
+bosluk | Cosa ___ da giovane? | facevi | fare | Gençken ne yapardın?
+bosluk | La casa ___ grande e luminosa. | era | essere | Ev büyük ve aydınlıktı.
+bosluk | Mia madre ___ sempre il caffè turco. | beveva | bere | Annem hep Türk kahvesi içerdi.
+bosluk | Voi ___ in centro? | abitavate | abitare | Siz merkezde mi otururdunuz?
+bosluk | Ogni estate i bambini ___ fino a tardi. | dormivano | dormire | Her yaz çocuklar geç saate kadar uyurdu.
+kur | Da bambino leggevo molti fumetti. | Çocukken çok çizgi roman okurdum.
+kur | C'erano tanti turisti a Venezia. | Venedik'te çok turist vardı.
+dinle | Quando ero studente, studiavo la notte e dormivo poco. | Öğrenciyken geceleri çalışır, az uyurdum.
+dinle | Il paese era piccolo, tutti si conoscevano e nessuno chiudeva la porta. | Köy küçüktü, herkes birbirini tanırdı ve kimse kapısını kilitlemezdi.
+
+=== it-a2-u03 | 3 | Passato prossimo mu, imperfetto mu? | mentre leggevo, è squillato il telefono
+## İki geçmiş zaman birlikte
+| Passato prossimo | Imperfetto |
+| olup bitmiş, tek olay | arka plan, betimleme |
+| belli bir an, belli süre | alışkanlık, tekrar |
+| "Sonra ne oldu?" | "Ortam nasıldı?" |
+- Biri sürerken öbürü olur: Mentre leggevo, è squillato il telefono.
+- Aynı anda süren iki durum: imperfetto + imperfetto. Mentre io cucinavo, lui guardava la TV.
+- Ardışık olaylar: hepsi passato prossimo. Sono entrato, ho salutato e mi sono seduto.
+- Süre belliyse passato prossimo: Ho abitato a Roma per tre anni.
+> Era tardi e pioveva, quindi abbiamo preso un taxi. | Geç olmuştu ve yağmur yağıyordu, bu yüzden taksiye bindik.
+---
+sec | Mentre ___ la doccia, è arrivato Marco. | facevo | ho fatto; faccio | Duş alırken Marco geldi.
+sec | Ieri ___ alle sette. | mi sono alzato | mi alzavo; mi alzo | Dün yedide kalktım.
+sec | Da bambino ___ sempre dai nonni. | andavo | sono andato; vado | Çocukken hep dedemlere giderdim.
+sec | ___ tre anni a Milano. | Ho abitato | Abitavo; Abito | Üç yıl Milano'da oturdum.
+sec | Quando sono uscito, ___. | pioveva | è piovuto; piove | Çıktığımda yağmur yağıyordu.
+sec | Mentre io cucinavo, lei ___ la TV. | guardava | ha guardato; guarda | Ben yemek yaparken o TV izliyordu.
+bosluk | Mentre ___ al parco, ho incontrato Anna. | camminavo | camminare | Parkta yürürken Anna'ya rastladım.
+bosluk | La festa ___ bellissima. | era | essere | Parti çok güzeldi.
+bosluk | Ieri sera ___ un bel film. | abbiamo visto | vedere | Dün akşam güzel bir film izledik.
+bosluk | Non sono uscito perché ___ male. | stavo | stare | Kendimi iyi hissetmediğim için çıkmadım.
+bosluk | Ogni domenica mio padre ___ la pasta. | preparava | preparare | Babam her pazar makarna yapardı.
+bosluk | All'improvviso ___ la luce. | è andata via | andare via | Birden elektrik gitti.
+kur | Mentre dormivo, è squillato il telefono. | Ben uyurken telefon çaldı.
+kur | Era una bella giornata, così siamo andati al mare. | Güzel bir gündü, bu yüzden denize gittik.
+dinle | Quando sono arrivato a Roma, faceva caldo e c'erano turisti dappertutto. | Roma'ya vardığımda hava sıcaktı ve her yerde turist vardı.
+dinle | Da giovane lavoravo molto; poi, nel 2015, sono andato in pensione. | Gençken çok çalışırdım; sonra 2015'te emekli oldum.
+
+=== it-a2-u04 | 4 | Futuro semplice | domani partirò, sarà bello
+## Gelecek zaman
+| Kişi | parlare | prendere | partire |
+| io | parlerò | prenderò | partirò |
+| tu | parlerai | prenderai | partirai |
+| lui / lei | parlerà | prenderà | partirà |
+| noi | parleremo | prenderemo | partiremo |
+| voi | parlerete | prenderete | partirete |
+| loro | parleranno | prenderanno | partiranno |
+- -are fiillerinde a → e: parlare → parlerò, mangiare → mangerò.
+- Vurgulu son: partirò, sarà (yazımda işaret).
+## Düzensiz kökler
+| essere → sarò | avere → avrò |
+| fare → farò | andare → andrò |
+| venire → verrò | volere → vorrò |
+| potere → potrò | dovere → dovrò |
+| vedere → vedrò | sapere → saprò |
+| stare → starò | bere → berrò |
+- Yakın gelecekte günlük dilde şimdiki zaman da olur: Domani parto.
+- Tahmin için de: Sarà vero? (Doğru mudur acaba?) Dove sarà Marco? (Marco nerededir acaba?)
+> L'anno prossimo andremo in Italia e visiteremo Firenze. | Gelecek yıl İtalya'ya gideceğiz ve Floransa'yı gezeceğiz.
+---
+sec | Domani ___ a mio figlio. | telefonerò | telefonerà; telefonavo | Yarın oğluma telefon edeceğim.
+sec | L'anno prossimo ___ in pensione. | andrà | anderà; andava | Gelecek yıl emekli olacak.
+sec | Noi ___ il treno delle otto. | prenderemo | prendremo; prenderete | Sekiz trenine bineceğiz.
+sec | Domani ___ bel tempo. | farà | fera; fa | Yarın hava güzel olacak.
+sec | ___ a cena da noi sabato? | Verrete | Venirete; Verremo | Cumartesi bize yemeğe gelecek misiniz?
+sec | Dove ___ le chiavi? Non le trovo. | saranno | sarà; erano | Anahtarlar nerede acaba? Bulamıyorum.
+bosluk | Quando ___ tempo, leggerò quel libro. | avrò | avere | Vaktim olunca o kitabı okuyacağım.
+bosluk | Domani ___ alle sei. | partiremo | partire | Yarın altıda yola çıkacağız.
+bosluk | Ti ___ la risposta domani. | darò | dare | Cevabı sana yarın vereceğim.
+bosluk | I bambini ___ contenti. | saranno | essere | Çocuklar memnun olacak.
+bosluk | Non ___ venire alla festa. | potrò | potere | Partiye gelemeyeceğim.
+bosluk | Questa sera ___ la pizza. | mangeremo | mangiare | Bu akşam pizza yiyeceğiz.
+kur | Domani studierò l'italiano tutto il giorno. | Yarın bütün gün İtalyanca çalışacağım.
+kur | Fra un anno parlerò meglio. | Bir yıl sonra daha iyi konuşacağım.
+dinle | Quest'estate andremo in Sicilia e resteremo due settimane. | Bu yaz Sicilya'ya gideceğiz ve iki hafta kalacağız.
+dinle | Se domani farà bel tempo, faremo una passeggiata in montagna. | Yarın hava güzel olursa dağda yürüyüş yapacağız.
+
+=== it-a2-u05 | 5 | Condizionale presente | vorrei, potrei, sarebbe bello
+## Şart kipi: kibarlık, istek, öneri
+| Kişi | parlare | prendere | partire |
+| io | parlerei | prenderei | partirei |
+| tu | parleresti | prenderesti | partiresti |
+| lui / lei | parlerebbe | prenderebbe | partirebbe |
+| noi | parleremmo | prenderemmo | partiremmo |
+| voi | parlereste | prendereste | partireste |
+| loro | parlerebbero | prenderebbero | partirebbero |
+- Kök futuro ile aynı: sarò → sarei, avrò → avrei, andrò → andrei, vorrò → vorrei, potrò → potrei, dovrò → dovrei.
+## Ne zaman?
+| Kullanım | Örnek |
+| kibar istek | Vorrei un caffè. Potrebbe ripetere? |
+| öneri, tavsiye | Dovresti riposare. Al posto tuo, andrei dal medico. |
+| istek, hayal | Mi piacerebbe vivere in Italia. Sarebbe bello! |
+> Scusi, potrebbe dirmi dov'è la stazione? | Affedersiniz, istasyonun nerede olduğunu söyleyebilir misiniz?
+---
+sec | ___ un tavolo per due, per favore. | Vorrei | Voglio; Vorrò | İki kişilik bir masa istiyorum, lütfen.
+sec | ___ chiudere la finestra? | Potresti | Potrai; Puoi essere | Pencereyi kapatabilir misin?
+sec | Al posto tuo, ___ dal medico. | andrei | andrò; vado | Senin yerinde olsam doktora giderdim.
+sec | Mi ___ visitare Napoli. | piacerebbe | piacerei; piacerà | Napoli'yi gezmek isterdim.
+sec | Voi ___ riposare di più. | dovreste | dovremmo; dovete essere | Daha çok dinlenmelisiniz.
+sec | ___ bello vivere al mare. | Sarebbe | Sarei; Sarà | Deniz kenarında yaşamak güzel olurdu.
+bosluk | Signora, ___ ripetere, per favore? | potrebbe | potere | Hanımefendi, tekrar edebilir misiniz?
+bosluk | Noi ___ volentieri con voi. | verremmo | venire | Sizinle memnuniyetle gelirdik.
+bosluk | Tu cosa ___ al mio posto? | faresti | fare | Benim yerimde ne yapardın?
+bosluk | Ti ___ un consiglio. | darei | dare | Sana bir tavsiye verirdim.
+bosluk | I miei figli ___ venire, ma non possono. | vorrebbero | volere | Çocuklarım gelmek isterdi ama gelemiyorlar.
+bosluk | Con più tempo, ___ di più. | leggerei | leggere | Daha çok vaktim olsa daha çok okurdum.
+kur | Vorrei prenotare una camera doppia. | İki kişilik bir oda ayırtmak istiyorum.
+kur | Dovresti bere più acqua. | Daha çok su içmelisin.
+dinle | Mi piacerebbe passare un mese in Toscana e imparare a cucinare. | Toskana'da bir ay geçirip yemek yapmayı öğrenmek isterdim.
+dinle | Scusi, potrebbe consigliarmi un buon ristorante qui vicino? | Affedersiniz, bana yakınlarda iyi bir lokanta önerebilir misiniz?
+
+=== it-a2-u06 | 6 | Doğrudan nesne zamirleri | lo, la, li, le; l'ho visto
+## Onu, onları
+| | Tekil | Çoğul |
+| beni / bizi | mi | ci |
+| seni / sizi | ti | vi |
+| onu (eril) | lo | li |
+| onu (dişil); sizi (Lei) | la | le |
+- Zamir çekimli fiilden önce gelir: Il caffè? Lo prendo. Le chiavi? Le cerco.
+- Mastarla sona eklenebilir: Voglio vederlo = Lo voglio vedere.
+- Olumsuzda: Non lo so.
+## Passato prossimo ile
+- lo / la sesliden önce l' olur: L'ho visto. L'ho vista.
+- Ortaç zamire uyar: Il libro? L'ho letto. La pizza? L'ho mangiata. I biglietti? Li ho comprati. Le foto? Le ho fatte.
+> — Hai visto Anna? — Sì, l'ho vista ieri. | — Anna'yı gördün mü? — Evet, dün gördüm.
+---
+sec | Il giornale? ___ leggo ogni mattina. | Lo | La; Li | Gazete mi? Her sabah okurum.
+sec | La pizza? ___ prendo io. | La | Lo; Le | Pizza mı? Ben alıyorum.
+sec | I biglietti? ___ ho già comprati. | Li | Le; Lo | Biletler mi? Çoktan aldım.
+sec | Le chiavi? Non ___ trovo. | le | li; la | Anahtarlar mı? Bulamıyorum.
+sec | Anna? L'ho ___ ieri. | vista | visto; visti | Anna mı? Dün gördüm.
+sec | Ti chiamo stasera. ___ aspetti? | Mi | Ti; Lo | Bu akşam seni ararım. Beni bekler misin?
+bosluk | Il libro? L'ho ___ in una settimana. | letto | leggere | Kitap mı? Bir haftada okudum.
+bosluk | Le foto? Le ho ___ a Venezia. | fatte | fare | Fotoğraflar mı? Venedik'te çektim.
+bosluk | Questa parola? Non ___ so. | la | | Bu kelime mi? Bilmiyorum.
+bosluk | I tuoi amici? Voglio conoscer___. | li | | Arkadaşların mı? Onlarla tanışmak istiyorum.
+bosluk | La lettera? L'ho ___ ieri. | spedita | spedire | Mektup mu? Dün gönderdim.
+bosluk | Signora, ___ ringrazio. | la | | Hanımefendi, size teşekkür ederim.
+kur | Il caffè lo bevo senza zucchero. | Kahveyi şekersiz içerim.
+kur | Non li ho ancora visti. | Onları henüz görmedim.
+dinle | — Hai comprato il pane? — Sì, l'ho comprato stamattina. | — Ekmek aldın mı? — Evet, bu sabah aldım.
+dinle | Le chiavi? Le ho lasciate sul tavolo in cucina. | Anahtarlar mı? Mutfakta masanın üstünde bıraktım.
+
+=== it-a2-u07 | 7 | Dolaylı nesne zamirleri | gli scrivo, le telefono, ti dico
+## Ona, onlara
+| | Tekil | Çoğul |
+| bana / bize | mi | ci |
+| sana / size | ti | vi |
+| ona (erkek) | gli | gli |
+| ona (kadın); size (Lei) | le | gli |
+- Kime soran fiiller: dare, dire, scrivere, telefonare, mandare, regalare, chiedere, rispondere, piacere.
+- A Marco telefono → Gli telefono. A Anna scrivo → Le scrivo.
+- Passato prossimo'da ortaç değişmez: Le ho scritto. Gli ho telefonato.
+## İkisi birlikte (giriş)
+- gli / le + lo, la, li, le → glielo, gliela, glieli, gliele: Il libro? Glielo do.
+- mi, ti, ci, vi → me, te, ce, ve: Me lo dai? Te lo prometto.
+> — Hai scritto alla nonna? — Sì, le ho scritto una lettera. | — Nineye yazdın mı? — Evet, ona bir mektup yazdım.
+---
+sec | A Marco? ___ telefono stasera. | Gli | Le; Lo | Marco'ya mı? Bu akşam telefon ederim.
+sec | A mia moglie ___ regalo dei fiori. | le | gli; la | Eşime çiçek hediye ediyorum.
+sec | ___ dici la verità? | Mi | Me; Io | Bana doğruyu söyler misin?
+sec | Ai bambini ___ racconto una storia. | gli | le; li | Çocuklara bir hikâye anlatıyorum.
+sec | Il libro? ___ do domani. | Glielo | Gli lo; Le lo | Kitap mı? Ona yarın veririm.
+sec | Ti piace? Sì, ___ piace molto. | mi | me; io | Beğendin mi? Evet, çok beğendim.
+bosluk | Ho scritto ad Anna e ___ ho mandato una foto. | le | | Anna'ya yazdım ve ona bir fotoğraf gönderdim.
+bosluk | Cosa ___ hai detto? | gli | a lui | Ona ne dedin?
+bosluk | ___ lo prometto. | Te | | Sana söz veriyorum.
+bosluk | Signore, ___ posso offrire un caffè? | le | | Beyefendi, size bir kahve ikram edebilir miyim?
+bosluk | A noi ___ piace viaggiare. | ci | | Biz seyahat etmeyi severiz.
+bosluk | La penna? Me ___ presti? | la | la penna | Onu bana ödünç verir misin? (kalemi)
+kur | Domani gli mando un messaggio. | Yarın ona bir mesaj gönderirim.
+kur | Le ho chiesto un consiglio. | Ondan bir tavsiye istedim.
+dinle | Mio figlio mi telefona ogni domenica e mi racconta tutto. | Oğlum her pazar bana telefon eder ve bana her şeyi anlatır.
+dinle | Il regalo per la nonna? Gliel'ho già dato. | Ninenin hediyesi mi? Ona çoktan verdim.
+
+=== it-a2-u08 | 8 | Ci ve ne | ci vado, ne voglio due, ci vuole un'ora
+## Ci: oraya, orada; ona (bir şeye)
+- Yer yerine geçer: Vai a Roma? Sì, ci vado domani. Abiti a Istanbul? Sì, ci abito da trent'anni.
+- a + şey yerine: Pensi al viaggio? Sì, ci penso spesso. Credi ai fantasmi? No, non ci credo.
+- Kalıplar: ci vuole / ci vogliono (gerekir, sürer), ci sono (var), ce l'ho (bende var).
+> Ci vuole un'ora per arrivare. | Varmak bir saat sürer.
+## Ne: ondan, ondan biraz
+- Miktarla: Quante mele vuoi? Ne voglio tre. Quanti figli hai? Ne ho uno.
+- di + şey yerine: Cosa ne pensi? (Bu konuda ne düşünüyorsun?) Ne parliamo domani.
+- Hiç yoksa: Non ne ho.
+- Passato prossimo'da ortaç miktara uyar: Quante pizze hai mangiato? Ne ho mangiate due.
+---
+sec | Vai spesso al mare? Sì, ___ vado ogni estate. | ci | ne; lo | Sık sık denize gider misin? Evet, her yaz giderim.
+sec | Quanti caffè bevi? ___ bevo due al giorno. | Ne | Ci; Li | Kaç kahve içiyorsun? Günde iki tane içerim.
+sec | Per Firenze ___ due ore in treno. | ci vogliono | ci vuole; ne vogliono | Floransa'ya trenle iki saat sürer.
+sec | Hai una penna? Sì, ce ___. | l'ho | lo ho; ne ho | Kalemin var mı? Evet, var.
+sec | Cosa ___ pensi di questo film? | ne | ci; lo | Bu film hakkında ne düşünüyorsun?
+sec | Hai dei fratelli? No, non ___ ho. | ne | ci; li | Kardeşin var mı? Hayır, yok.
+bosluk | Pensi mai alla tua infanzia? Sì, ___ penso spesso. | ci | | Çocukluğunu düşünür müsün? Evet, sık sık düşünürüm.
+bosluk | Quante pagine hai letto? ___ ho lette venti. | Ne | | Kaç sayfa okudun? Yirmi tane okudum.
+bosluk | ___ vuole pazienza con i bambini. | Ci | | Çocuklarla sabır gerekir.
+bosluk | Sei mai stato a Napoli? No, non ___ sono mai stato. | ci | | Hiç Napoli'de bulundun mu? Hayır, hiç bulunmadım.
+bosluk | Vuoi del vino? Sì, ___ prendo un bicchiere. | ne | | Şarap ister misin? Evet, bir kadeh alayım.
+bosluk | Quante pizze avete mangiato? Ne abbiamo ___ tre. | mangiate | mangiare | Kaç pizza yediniz? Üç tane yedik.
+kur | Ci vuole molto tempo per imparare. | Öğrenmek için çok zaman gerekir.
+kur | Ne parliamo domani a cena. | Yarın akşam yemeğinde konuşuruz.
+dinle | — Vieni in Italia con noi? — Ci penso e ti rispondo domani. | — Bizimle İtalya'ya gelir misin? — Düşüneyim, yarın cevap veririm.
+dinle | — Quante lingue parli? — Ne parlo tre, ma ne sto imparando altre due. | — Kaç dil konuşuyorsun? — Üç tane konuşuyorum ama iki tane daha öğreniyorum.
+
+=== it-a2-u09 | 9 | Emir kipi | parla!, prenda!, non fumare!
+## Tu, noi, voi
+| | -are: parlare | -ere: prendere | -ire: sentire |
+| tu | parla! | prendi! | senti! |
+| noi | parliamo! | prendiamo! | sentiamo! |
+| voi | parlate! | prendete! | sentite! |
+- Olumsuz tu: non + mastar. Non parlare! Non toccare!
+- Düzensiz tu: va' (andare), fa' (fare), da' (dare), di' (dire), sta' (stare); essere → sii, avere → abbi.
+## Lei (resmî)
+| -are | -ere / -ire |
+| parli! | prenda! senta! |
+- Düzensiz: vada, faccia, venga, dica, stia, sia.
+## Zamirlerle
+- Tu / noi / voi: sona eklenir. Dimmi! Aspettami! Alzati! Andiamoci!
+- Lei: önde kalır. Mi dica! Si accomodi!
+> Scusi, mi dica: dov'è il museo? — Vada dritto e giri a destra. | Affedersiniz, söyler misiniz: müze nerede? — Düz gidin ve sağa dönün.
+---
+sec | Marco, ___ la porta, per favore! | chiudi | chiude; chiuda | Marco, kapıyı kapat lütfen!
+sec | Bambini, ___ attenzione! | fate | fa'; faccia | Çocuklar, dikkat edin!
+sec | Non ___ così forte! | gridare | gridi; grida | Böyle bağırma!
+sec | Signora, ___ pure! | entri | entra; entrate | Hanımefendi, buyurun girin!
+sec | Scusi, mi ___: dov'è la farmacia? | dica | di'; dici | Affedersiniz, söyler misiniz: eczane nerede?
+sec | ___ paziente, per favore! | Sii | Sei; Essere | Sabırlı ol, lütfen!
+bosluk | ___ dritto fino al semaforo. | Vada | andare, Lei | Trafik ışığına kadar düz gidin.
+bosluk | Non ___ preoccuparti! | devi | dovere | Endişelenmemelisin!
+bosluk | ___ la verità! | Dimmi | dire + mi, tu | Bana doğruyu söyle!
+bosluk | ___, è tardi! | Svegliati | svegliarsi, tu | Uyan, geç oldu!
+bosluk | Signore, si ___! | accomodi | accomodarsi | Beyefendi, buyurun oturun!
+bosluk | ___ una pausa! | Facciamo | fare, noi | Bir mola verelim!
+kur | Prenda la seconda strada a sinistra. | Soldan ikinci sokağa sapın.
+kur | Non dimenticare le chiavi! | Anahtarları unutma!
+dinle | Senti, aspettami davanti al bar e non andare via! | Bak, beni barın önünde bekle ve gitme!
+dinle | Signora, prenda questa medicina e torni fra una settimana. | Hanımefendi, bu ilacı alın ve bir hafta sonra tekrar gelin.
+
+=== it-a2-u10 | 10 | Stare + gerundio | sto leggendo, stavo uscendo, sto per partire
+## Şu anda yapılan iş
+stare (şimdiki) + gerundio = "-yor" (tam şu anda).
+| -are → -ando | -ere / -ire → -endo |
+| parlare → parlando | leggere → leggendo |
+| mangiare → mangiando | dormire → dormendo |
+- Düzensiz: fare → facendo, dire → dicendo, bere → bevendo.
+> — Cosa stai facendo? — Sto cucinando. | — Ne yapıyorsun? — Yemek yapıyorum.
+## Geçmişte süren
+stare (imperfetto) + gerundio: Stavo uscendo quando hai chiamato. (Sen aradığında çıkıyordum.)
+## Stare per + mastar: üzere olmak
+> Il treno sta per partire. | Tren kalkmak üzere.
+> Stavo per chiamarti! | Seni aramak üzereydim!
+---
+sec | Non posso parlare, sto ___. | guidando | guidendo; guidato | Konuşamam, araba kullanıyorum.
+sec | I bambini stanno ___. | dormendo | dormando; dormiti | Çocuklar uyuyor.
+sec | Cosa stai ___? | facendo | fando; fatto | Ne yapıyorsun?
+sec | ___ per uscire quando è arrivata Anna. | Stavo | Sto; Sono stato | Anna geldiğinde çıkmak üzereydim.
+sec | Il film sta ___ cominciare. | per | a; di | Film başlamak üzere.
+sec | Mia moglie sta ___ un caffè. | bevendo | bendo; bevuto | Eşim kahve içiyor.
+bosluk | Sto ___ un libro interessante. | leggendo | leggere | İlginç bir kitap okuyorum.
+bosluk | Cosa ___ dicendo? | stai | stare, tu | Ne diyorsun?
+bosluk | Mentre stavo ___, è suonato il telefono. | mangiando | mangiare | Yemek yerken telefon çaldı.
+bosluk | Noi ___ per partire. | stiamo | stare | Yola çıkmak üzereyiz.
+bosluk | Sta ___ a piovere. | cominciando | cominciare | Yağmur başlıyor.
+bosluk | Loro stanno ___ la partita. | guardando | guardare | Onlar maçı izliyor.
+kur | Sto imparando l'italiano e il russo. | İtalyanca ve Rusça öğreniyorum.
+kur | Stavo per chiamarti. | Seni aramak üzereydim.
+dinle | — Pronto? Ti disturbo? — No, sto solo guardando la TV. | — Alo? Rahatsız ediyor muyum? — Hayır, sadece TV izliyorum.
+dinle | Sbrigati, il treno sta per partire! | Acele et, tren kalkmak üzere!
+
+=== it-a2-u11 | 11 | Karşılaştırma ve üstünlük | più alto di, meno caro, bellissimo, il migliore
+## Karşılaştırma
+| Kalıp | Örnek |
+| più … di | Roma è più grande di Firenze. |
+| meno … di | Il treno è meno caro dell'aereo. |
+| tanto … quanto / così … come | Anna è alta come me. |
+- İki sıfat ya da fiil karşılaştırılırken di yerine che: È più bello che utile. Meglio tardi che mai.
+## En: il più / il meno
+> È la città più bella d'Italia. | İtalya'nın en güzel şehri.
+## Çok: -issimo
+- bello → bellissimo, buono → buonissimo, caro → carissimo, facile → facilissimo.
+## Düzensizler
+| buono → migliore (daha iyi), il migliore (en iyi) | bene → meglio |
+| cattivo → peggiore, il peggiore | male → peggio |
+| grande → maggiore | piccolo → minore |
+- Sıfat: Questo vino è migliore. Zarf: Oggi sto meglio.
+---
+sec | Roma è più grande ___ Firenze. | di | che; come | Roma Floransa'dan büyük.
+sec | Il treno è ___ caro dell'aereo. | meno | più poco; meno di | Tren uçaktan daha ucuz.
+sec | Oggi mi sento ___ di ieri. | meglio | migliore; più bene | Bugün dünden daha iyi hissediyorum.
+sec | È il ___ ristorante della città. | migliore | meglio; più buono di | Şehrin en iyi lokantası.
+sec | Questa torta è ___! | buonissima | buonissimo; molto buonissima | Bu pasta çok güzel!
+sec | Mio fratello è alto ___ me. | come | di; che | Kardeşim benim kadar uzun.
+bosluk | Il russo è più difficile ___ italiano. | dell' | di + l' | Rusça İtalyancadan daha zor.
+bosluk | È più facile leggere ___ parlare. | che | | Okumak konuşmaktan daha kolay.
+bosluk | Venezia è la città più romantica ___ mondo. | del | di + il | Venedik dünyanın en romantik şehri.
+bosluk | Il tempo oggi è ___ di ieri. | peggiore | cattivo | Hava bugün dünden daha kötü.
+bosluk | Questo film è ___. | bellissimo | bello + -issimo | Bu film çok güzel.
+bosluk | Mia sorella ___ ha quarant'anni. | maggiore | grande | Ablam kırk yaşında.
+kur | L'estate è la stagione più bella. | Yaz en güzel mevsim.
+kur | Meglio tardi che mai. | Geç olsun güç olmasın.
+dinle | Milano è più moderna di Roma, ma secondo me Roma è più affascinante. | Milano Roma'dan daha modern ama bence Roma daha büyüleyici.
+dinle | Questa pizza è buonissima, è la migliore che ho mangiato in Italia. | Bu pizza çok lezzetli, İtalya'da yediğim en iyisi.
+
+=== it-a2-u12 | 12 | Si ve zaman ifadeleri | si mangia bene, da tre anni, tre anni fa
+## Si: genel özne ("insan", "-ilir")
+- si + 3. tekil: In Italia si mangia bene. (İtalya'da iyi yenir.) Come si dice? (Nasıl denir?)
+- Çoğul nesneyle fiil çoğul: Qui si vendono biglietti. (Burada bilet satılır.)
+- Tabelalarda: Si parla inglese. Vietato fumare.
+## Zaman: da, fa, tra / fra, per
+| Kalıp | Anlam | Örnek |
+| da + süre (şimdiki zaman) | -dır, -den beri | Studio l'italiano da due mesi. |
+| süre + fa | önce | Sono andato in pensione tre anni fa. |
+| tra / fra + süre | sonra (gelecekte) | Arrivo tra dieci minuti. |
+| per + süre | boyunca (bitmiş) | Ho abitato a Roma per due anni. |
+- Dikkat: "İki yıldır burada oturuyorum" İtalyancada şimdiki zamanla: Abito qui da due anni.
+> Da quanto tempo aspetti? — Da mezz'ora! | Ne zamandır bekliyorsun? — Yarım saattir!
+---
+sec | In Italia ___ cena tardi. | si | ci; se | İtalya'da akşam yemeği geç yenir.
+sec | Qui si ___ giornali stranieri. | vendono | vende; vendiamo | Burada yabancı gazeteler satılır.
+sec | Studio l'italiano ___ due mesi. | da | fa; per | İki aydır İtalyanca çalışıyorum.
+sec | Sono arrivato due ore ___. | fa | da; tra | İki saat önce geldim.
+sec | Il treno parte ___ cinque minuti. | tra | fa; da | Tren beş dakika sonra kalkıyor.
+sec | Ho lavorato in banca ___ dieci anni. | per | da; fa | On yıl bankada çalıştım.
+bosluk | Come ___ dice "teşekkürler" in italiano? | si | | İtalyancada "teşekkürler" nasıl denir?
+bosluk | Abito a Istanbul ___ sempre. | da | | Hep İstanbul'da oturuyorum.
+bosluk | Da quanto tempo ___ qui? | sei | essere, tu | Ne zamandır buradasın?
+bosluk | Ci vediamo ___ una settimana. | tra | | Bir hafta sonra görüşürüz.
+bosluk | Mio figlio è partito un mese ___. | fa | | Oğlum bir ay önce gitti.
+bosluk | In questo ristorante si ___ bene. | mangia | mangiare | Bu lokantada iyi yenir.
+kur | In estate si va al mare. | Yazın denize gidilir.
+kur | Conosco Marco da vent'anni. | Marco'yu yirmi yıldır tanıyorum.
+dinle | In Italia si beve il caffè in piedi al bar, in un minuto. | İtalya'da kahve barda ayakta, bir dakikada içilir.
+dinle | Sono in pensione da due anni e da sei mesi studio due lingue. | İki yıldır emekliyim ve altı aydır iki dil çalışıyorum.

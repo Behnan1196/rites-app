@@ -1,0 +1,36 @@
+# Alışveriş ve para
+sconto | indirim | isim | e | C'è uno sconto del venti percento. | Yüzde yirmi indirim var.
+saldi | indirim sezonu | isim | e | A gennaio ci sono i saldi. | Ocakta indirimler var. | çoğul
+offerta | kampanya, teklif | isim | d | Questo vino è in offerta. | Bu şarap kampanyada.
+cassa | kasa | isim | d | Paghi alla cassa. | Kasada ödeyin.
+cassiere | kasiyer | isim | e | Il cassiere è gentile. | Kasiyer nazik.
+resto | para üstü | isim | e | Ecco il resto. | İşte para üstü.
+spiccioli | bozuk para | isim | e | Non ho spiccioli. | Bozuk param yok. | çoğul
+bancomat | bankamatik; banka kartı | isim | e | C'è un bancomat qui vicino? | Yakında bankamatik var mı? | değişmez
+conto corrente | vadesiz hesap | isim | e | Apro un conto corrente. | Bir banka hesabı açıyorum.
+ricevuta | makbuz | isim | d | Mi serve la ricevuta. | Makbuza ihtiyacım var.
+garanzia | garanti | isim | d | Due anni di garanzia. | İki yıl garanti.
+cambiare | değiştirmek; bozdurmak | fiil | | Posso cambiare questa maglia? | Bu kazağı değiştirebilir miyim?
+restituire | iade etmek | fiil | | Vorrei restituire queste scarpe. | Bu ayakkabıları iade etmek istiyorum. | -isc-
+spendere | harcamak | fiil | | Ho speso troppo. | Çok harcadım. | passato: speso
+risparmiare | biriktirmek, tasarruf etmek | fiil | | Risparmiamo per le vacanze. | Tatil için para biriktiriyoruz.
+prestare | ödünç vermek | fiil | | Mi presti la penna? | Kalemini ödünç verir misin?
+gratis | bedava | zarf | | L'ingresso è gratis. | Giriş bedava.
+gratuito | ücretsiz | sıfat | | Il parcheggio è gratuito. | Otopark ücretsiz.
+taglia unica | tek beden | ifade | | Questa maglia è taglia unica. | Bu kazak tek beden.
+maglia | kazak, tişört | isim | d | Una maglia di lana. | Yün bir kazak.
+gonna | etek | isim | d | Una gonna lunga. | Uzun bir etek.
+cappotto | palto | isim | e | Metti il cappotto, fa freddo. | Paltonu giy, hava soğuk.
+cappello | şapka | isim | e | Un cappello di paglia. | Hasır bir şapka.
+calze | çorap | isim | d | Un paio di calze. | Bir çift çorap. | çoğul
+cintura | kemer | isim | d | Una cintura di pelle. | Deri bir kemer.
+occhiali | gözlük | isim | e | Ho perso gli occhiali. | Gözlüğümü kaybettim. | çoğul
+ombrello | şemsiye | isim | e | Prendi l'ombrello. | Şemsiyeni al.
+portafoglio | cüzdan | isim | e | Il portafoglio è nella borsa. | Cüzdan çantada.
+orologio | saat (kol, duvar) | isim | e | Un orologio nuovo. | Yeni bir saat.
+negozio di alimentari | bakkal | isim | e | Il negozio di alimentari sotto casa. | Evin altındaki bakkal.
+macelleria | kasap | isim | d | Compro la carne in macelleria. | Eti kasaptan alırım.
+pescheria | balıkçı dükkânı | isim | d | Il pesce fresco della pescheria. | Balıkçının taze balığı.
+libreria | kitapçı | isim | d | Vado in libreria. | Kitapçıya gidiyorum.
+edicola | gazete bayii | isim | d | Compro il giornale in edicola. | Gazeteyi bayiden alırım.
+vetrina | vitrin | isim | d | Guardo le vetrine. | Vitrinlere bakıyorum.

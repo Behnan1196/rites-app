@@ -1,0 +1,36 @@
+# Vücut ve sağlık
+viso | yüz | isim | e | Lavati il viso. | Yüzünü yıka.
+collo | boyun | isim | e | Mi fa male il collo. | Boynum ağrıyor.
+spalla | omuz | isim | d | Ho dolore alla spalla. | Omzumda ağrı var.
+dito | parmak | isim | e | Mi sono tagliato un dito. | Parmağımı kestim. | çoğul: le dita
+ginocchio | diz | isim | e | Mi fa male il ginocchio. | Dizim ağrıyor. | çoğul: le ginocchia
+stomaco | mide | isim | e | Ho mal di stomaco. | Midem ağrıyor.
+pelle | deri, cilt | isim | d | La pelle secca. | Kuru cilt.
+sangue | kan | isim | e | Le analisi del sangue. | Kan tahlili.
+osso | kemik | isim | e | Un osso rotto. | Kırık bir kemik. | çoğul: le ossa
+gola | boğaz | isim | d | Ho mal di gola. | Boğazım ağrıyor.
+tosse | öksürük | isim | d | Ho la tosse da una settimana. | Bir haftadır öksürüyorum.
+influenza | grip | isim | d | Ho preso l'influenza. | Grip oldum.
+dolore | ağrı | isim | e | Un dolore forte. | Şiddetli bir ağrı.
+ferita | yara | isim | d | Una piccola ferita. | Küçük bir yara.
+allergia | alerji | isim | d | Ho un'allergia ai gatti. | Kedilere alerjim var.
+pressione | tansiyon; basınç | isim | d | Misuro la pressione. | Tansiyonumu ölçüyorum.
+visita medica | muayene | isim | d | Ho una visita medica domani. | Yarın muayenem var.
+pronto soccorso | acil servis | isim | e | Andiamo al pronto soccorso. | Acil servise gidelim.
+ambulanza | ambulans | isim | d | Chiamate un'ambulanza! | Ambulans çağırın!
+pillola | hap | isim | d | Prendo una pillola la sera. | Akşam bir hap alıyorum.
+sciroppo | şurup | isim | e | Sciroppo per la tosse. | Öksürük şurubu.
+cerotto | yara bandı | isim | e | Mi serve un cerotto. | Bir yara bandına ihtiyacım var.
+guarire | iyileşmek | fiil | | Spero di guarire presto. | Umarım çabuk iyileşirim. | -isc-
+curare | tedavi etmek | fiil | | Il medico cura i pazienti. | Doktor hastaları tedavi eder.
+paziente | hasta (kişi) | isim | e | Il paziente aspetta. | Hasta bekliyor.
+sano | sağlıklı | sıfat | | Mangiare sano. | Sağlıklı beslenmek.
+grasso | şişman; yağlı | sıfat | | Cibo grasso. | Yağlı yemek.
+magro | zayıf | sıfat | | È molto magro. | Çok zayıf.
+peso | ağırlık, kilo | isim | e | Ho perso peso. | Kilo verdim.
+dieta | diyet | isim | d | Sono a dieta. | Diyetteyim.
+respirare | nefes almak | fiil | | Respira profondamente. | Derin nefes al.
+tossire | öksürmek | fiil | | Il bambino tossisce. | Çocuk öksürüyor. | -isc-
+sentirsi | kendini hissetmek | fiil | | Mi sento meglio. | Daha iyi hissediyorum.
+farsi male | yaralanmak, canı yanmak | fiil | | Mi sono fatto male al piede. | Ayağımı incittim.
+rompersi | kırılmak | fiil | | Si è rotto una gamba. | Bacağını kırdı.

@@ -1,0 +1,31 @@
+# İnsanlar ve aile
+parente | akraba | isim | e | Ho molti parenti a Izmir. | İzmir'de çok akrabam var.
+cugino | kuzen | isim | e | Mio cugino vive in Germania. | Kuzenim Almanya'da yaşıyor. | kız: cugina
+suocera | kayınvalide | isim | d | Mia suocera cucina benissimo. | Kayınvalidem çok güzel yemek yapar. | kayınpeder: suocero
+cognato | kayınbirader; enişte | isim | e | Mio cognato è medico. | Kayınbiraderim doktor. | dişil: cognata
+nipotino | küçük torun | isim | e | Il mio nipotino ha tre anni. | Küçük torunum üç yaşında.
+gemelli | ikizler | isim | e | Hanno due gemelli. | İkizleri var. | çoğul
+fidanzato | nişanlı, sevgili | isim | e | Lei ha un fidanzato italiano. | Onun İtalyan bir sevgilisi var. | dişil: fidanzata
+coppia | çift | isim | d | Sono una bella coppia. | Güzel bir çiftler.
+matrimonio | düğün; evlilik | isim | e | Il matrimonio è a giugno. | Düğün haziranda.
+nozze | düğün | isim | d | Anniversario di nozze. | Evlilik yıldönümü. | çoğul
+anniversario | yıldönümü | isim | e | Oggi è il nostro anniversario. | Bugün yıldönümümüz.
+divorziato | boşanmış | sıfat | | È divorziato da due anni. | İki yıldır boşanmış.
+vedovo | dul (erkek) | sıfat | | Mio zio è vedovo. | Amcam dul. | kadın: vedova
+single | bekâr | sıfat | | È ancora single. | Hâlâ bekâr. | değişmez
+nascere | doğmak | fiil | | Sono nato a Istanbul. | İstanbul'da doğdum. | passato: sono nato
+crescere | büyümek | fiil | | I bambini crescono in fretta. | Çocuklar çabuk büyüyor.
+sposarsi | evlenmek | fiil | | Si sono sposati nel 1990. | 1990'da evlendiler.
+morire | ölmek | fiil | | Il nonno è morto l'anno scorso. | Dedem geçen yıl öldü. | passato: è morto
+nascita | doğum | isim | d | Data di nascita. | Doğum tarihi.
+infanzia | çocukluk | isim | d | Ho un bel ricordo della mia infanzia. | Çocukluğumdan güzel bir anım var.
+gioventù | gençlik | isim | d | In gioventù giocavo a calcio. | Gençliğimde futbol oynardım.
+anziano | yaşlı | sıfat | | Mio padre è anziano ma attivo. | Babam yaşlı ama hareketli.
+adulto | yetişkin | isim | e | Biglietto per adulti. | Yetişkin bileti.
+ospite | misafir | isim | e | Stasera abbiamo ospiti. | Bu akşam misafirimiz var.
+conoscente | tanıdık | isim | e | È solo un conoscente. | Sadece bir tanıdık.
+compagno | arkadaş; partner | isim | e | Un compagno di scuola. | Bir okul arkadaşı. | dişil: compagna
+bambina | kız çocuk | isim | d | La bambina gioca con il cane. | Kız çocuk köpekle oynuyor.
+assomigliare | benzemek | fiil | | Assomigli a tuo padre. | Babana benziyorsun.
+somigliare | benzemek | fiil | | Mio figlio mi somiglia. | Oğlum bana benziyor.
+abbracciare | sarılmak | fiil | | Abbraccia la nonna! | Nineye sarıl!

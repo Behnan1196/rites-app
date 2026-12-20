@@ -1,0 +1,28 @@
+# Soru sözcükleri ve zamirler
+mi | beni; bana | zamir | | Mi chiami stasera? | Bu akşam beni arar mısın?
+ti | seni; sana | zamir | | Ti aspetto davanti al bar. | Seni barın önünde bekliyorum.
+lo | onu (eril) | zamir | | Il libro? Lo leggo stasera. | Kitap mı? Bu akşam okuyorum onu.
+la | onu (dişil); sizi | zamir | | La pizza? La prendo io. | Pizza mı? Onu ben alıyorum.
+gli | ona (erkeğe); onlara | zamir | | Gli scrivo una mail. | Ona bir e-posta yazıyorum.
+le | ona (kadına); onları (dişil) | zamir | | Le telefono domani. | Ona yarın telefon ediyorum.
+ci | bize; oraya | zamir | | A Roma? Ci vado a maggio. | Roma'ya mı? Oraya mayısta gidiyorum.
+ne | ondan; ondan biraz | zamir | | Quante mele vuoi? Ne voglio tre. | Kaç elma istiyorsun? Üç tane istiyorum.
+me | ben (vurgulu) | zamir | | Questo regalo è per me? | Bu hediye benim için mi?
+con te | seninle | ifade | | Vengo volentieri con te. | Seninle memnuniyetle gelirim.
+da sé | kendi kendine | ifade | | Il bambino mangia da sé. | Çocuk kendi kendine yiyor.
+ognuno | herkes, her biri | zamir | | Ognuno paga per sé. | Herkes kendi hesabını öder.
+qualche | birkaç, bazı | sıfat | | Ho qualche domanda. | Birkaç sorum var. | tekil isimle
+alcuni | bazıları | zamir | | Alcuni amici vengono stasera. | Bazı arkadaşlar bu akşam geliyor. | dişil: alcune
+parecchio | epey | zamir | | C'è parecchia gente. | Epey kalabalık.
+altro | başka, diğer | zamir | | Vuoi un altro caffè? | Bir kahve daha ister misin?
+entrambi | ikisi de | zamir | | Parlo entrambe le lingue. | İki dili de konuşuyorum. | dişil: entrambe
+chiunque | kim olursa | zamir | | Chiunque può imparare. | Herkes öğrenebilir.
+dovunque | her yerde | zarf | | Ti seguo dovunque. | Seni her yere takip ederim. | eşi: ovunque
+qualsiasi | herhangi | sıfat | | Chiamami a qualsiasi ora. | Beni herhangi bir saatte ara.
+che | ki, -en | zamir | | Il libro che leggo è bello. | Okuduğum kitap güzel.
+cui | ki (edatla) | zamir | | La città in cui abito è piccola. | Oturduğum şehir küçük.
+come mai? | nasıl oluyor da? neden? | ifade | | Come mai sei qui? | Neden buradasın?
+quanto tempo? | ne kadar zaman? | ifade | | Quanto tempo ci vuole? | Ne kadar sürer?
+a che ora? | saat kaçta? | ifade | | A che ora apre il museo? | Müze kaçta açılıyor?
+da quanto tempo? | ne zamandır? | ifade | | Da quanto tempo studi l'italiano? | Ne zamandır İtalyanca çalışıyorsun?
+in che senso? | ne anlamda? | ifade | | In che senso è difficile? | Ne anlamda zor?

@@ -73,6 +73,8 @@ export interface Kelime extends KelimeBilgisi {
   dinleme: TekrarAlanlari;
   /** P-147: Sözlük'te yıldızlı (zorlandığı). */
   yildiz?: boolean;
+  /** P-152: A1, A2… (kendi eklenenlerde boş). */
+  seviye?: string;
 }
 
 /** Hangi takvim: anlam (dinle, göster), yazım (dinle, yaz) ya da dinleme (cümleyi dinle, anla). */
@@ -349,6 +351,8 @@ export function siraIlerlet(sira: readonly string[], id: string, biliyorum: bool
 export interface Paket {
   dil: DilKodu;
   ad: string;
+  /** P-152: sunucu paketinin seviyesi ('A1', 'A2'); kendi eklenenlerde yok. */
+  seviye?: string;
   kelimeler: KelimeBilgisi[];
   /** Okunamayan satırlar (satır numarası ve sebebi). */
   hatalar: string[];

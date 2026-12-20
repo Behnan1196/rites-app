@@ -24,10 +24,12 @@ import {
   dinlemeOgeleri,
   EKLENEBILIR_TURLER,
   harfSirasiAdi,
+  kelimeSeviyesi,
   SOZLUK_SIRASI_ADI,
   sozlukAra,
   sozlukBolumleri,
   sozlukKelimeleri,
+  sozlukSeviyeleri,
   type SozlukSirasi,
 } from '@/mantik/dilKurs';
 import { kelimeler, kelimeyiSil, paketiEkle, yildizYaz } from '@/veri/dil';
@@ -61,6 +63,9 @@ export default function Sozluk() {
   const [aranan, setAranan] = useState('');
   const [sira, setSira] = useState<SozlukSirasi>('konu');
   const [yalnizYildiz, setYalnizYildiz] = useState(false);
+  // P-152: Tümü · A1 · A2 (birden çok seviye varsa).
+  const [seviye, setSeviye] = useState('');
+  const seviyeler = sozlukSeviyeleri(hepsi);
   const [acikId, setAcikId] = useState<string | null>(null);
   const [silOnayi, setSilOnayi] = useState(false);
   const [ekleAcik, setEkleAcik] = useState(false);
@@ -68,7 +73,10 @@ export default function Sozluk() {
 
   const acik = hepsi.find((k) => k.id === acikId) ?? null;
   const yildizlilar = hepsi.filter((k) => k.yildiz).length;
-  const gorunen = sozlukAra(yalnizYildiz ? hepsi.filter((k) => k.yildiz) : hepsi, aranan);
+  const gorunen = sozlukAra(
+    hepsi.filter((k) => (!yalnizYildiz || k.yildiz) && (!seviye || kelimeSeviyesi(k) === seviye)),
+    aranan,
+  );
   const bolumler = sozlukBolumleri(gorunen, sira);
   const cumleler = dinlemeOgeleri(gorunen);
 
@@ -160,6 +168,20 @@ export default function Sozluk() {
         />
       </View>
 
+      {seviyeler.length > 1 && (
+        <View style={stiller.cipler}>
+          {['', ...seviyeler].map((s) => (
+            <SecenekHapi
+              key={s || 'tumu'}
+              etiket={s || 'Tümü'}
+              erisimEtiketi={s ? `Yalnız ${s} kelimeleri` : 'Bütün seviyeler'}
+              secili={seviye === s}
+              onPress={() => setSeviye(s)}
+            />
+          ))}
+        </View>
+      )}
+
       <Dugme
         tur="ikincil"
         etiket={cumleler.length > 0 ? `Görünenleri dinle (${cumleler.length} cümle)` : 'Dinlenecek cümle yok'}
@@ -185,6 +207,7 @@ export default function Sozluk() {
               onAc={() => setAcikId(k.id)}
               onYildiz={() => void yildizYaz(kapi, k.id, !k.yildiz)}
               dil={DIL}
+              seviyeGoster={seviyeler.length > 1}
             />
           ))}
         </View>
@@ -341,18 +364,23 @@ function KelimeSatiri({
   onAc,
   onYildiz,
   dil: DIL,
+  seviyeGoster,
 }: {
   k: Kelime;
   onAc: () => void;
   onYildiz: () => void;
   dil: DilKodu;
+  seviyeGoster: boolean;
 }) {
+  // A1 en kalabalık seviye; yalnız üsttekiler etiketlenir.
+  const sv = seviyeGoster ? kelimeSeviyesi(k) : '';
+  const etiket = sv && sv !== 'A1' ? sv : '';
   return (
     <View style={stiller.satir}>
       <Pressable
         onPress={onAc}
         accessibilityRole="button"
-        accessibilityLabel={`${k.kelime}, ${k.anlam}`}
+        accessibilityLabel={`${k.kelime}, ${k.anlam}${etiket ? `, ${etiket}` : ''}`}
         style={({ pressed }) => [stiller.satirIci, pressed && { opacity: 0.7 }]}
       >
         <RusYazi boyut={19} kalin style={stiller.kelime} accessibilityLanguage={DIL}>
@@ -361,6 +389,13 @@ function KelimeSatiri({
         <Yazi tur="ikincil" style={stiller.esnek} numberOfLines={1}>
           {k.anlam}
         </Yazi>
+        {!!etiket && (
+          <View style={stiller.seviyeEtiketi}>
+            <Yazi tur="etiket" renk={renk.anaKoyu}>
+              {etiket}
+            </Yazi>
+          </View>
+        )}
       </Pressable>
       <Pressable
         onPress={onYildiz}
@@ -421,6 +456,7 @@ const stiller = StyleSheet.create({
   },
   aramaGirisi: { flex: 1, fontSize: 17, color: renk.yazi, paddingVertical: 10 },
   cipler: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
+  seviyeEtiketi: { backgroundColor: renk.anaAcik, borderRadius: 6, paddingHorizontal: 6, paddingVertical: 2 },
   grup: { gap: 0 },
   grupBasi: { marginTop: 12, marginBottom: 4 },
   satir: {

@@ -1,0 +1,31 @@
+# Küçük sözcükler
+però | ama, ancak | bağlaç | | È bello, però costa troppo. | Güzel ama çok pahalı.
+quindi | bu yüzden | bağlaç | | Piove, quindi resto a casa. | Yağmur yağıyor, bu yüzden evde kalıyorum.
+allora | o zaman; peki | zarf | | Allora, cosa facciamo? | Peki, ne yapıyoruz?
+infatti | nitekim, gerçekten de | zarf | | Ero stanco, infatti sono andato a letto presto. | Yorgundum, nitekim erken yattım.
+invece | oysa, onun yerine | zarf | | Io bevo tè, lei invece caffè. | Ben çay içerim, o ise kahve.
+mentre | -iken | bağlaç | | Ascolto la radio mentre cucino. | Yemek yaparken radyo dinlerim.
+finché | -e kadar | bağlaç | | Aspetto finché arrivi. | Sen gelene kadar beklerim.
+anzi | hatta, aksine | zarf | | Non è caro, anzi è economico. | Pahalı değil, aksine ucuz.
+cioè | yani | zarf | | Arrivo domani, cioè sabato. | Yarın geliyorum, yani cumartesi.
+comunque | her neyse; yine de | zarf | | Comunque, ci vediamo domani. | Her neyse, yarın görüşürüz.
+neanche | -de değil | zarf | | Non lo so neanche io. | Ben de bilmiyorum.
+nemmeno | bile değil | zarf | | Non ho nemmeno un euro. | Bir avrom bile yok.
+appena | -ir -irmez; ancak | zarf | | Ti chiamo appena arrivo. | Varır varmaz seni ararım.
+almeno | en azından | zarf | | Mangia almeno un po'. | En azından biraz ye.
+circa | aşağı yukarı | zarf | | Ci vogliono circa due ore. | Aşağı yukarı iki saat sürer.
+quasi | neredeyse | zarf | | Ho quasi finito. | Neredeyse bitirdim.
+abbastanza | yeterince; oldukça | zarf | | Parlo abbastanza bene. | Oldukça iyi konuşuyorum.
+piuttosto | daha çok; oldukça | zarf | | Preferisco piuttosto il mare. | Daha çok denizi tercih ederim.
+davanti | önünde | zarf | | Ci vediamo davanti alla chiesa. | Kilisenin önünde görüşürüz.
+dietro | arkasında | zarf | | Il giardino è dietro la casa. | Bahçe evin arkasında.
+sopra | üstünde | zarf | | Le chiavi sono sopra il tavolo. | Anahtarlar masanın üstünde.
+sotto | altında | zarf | | Il gatto è sotto il letto. | Kedi yatağın altında.
+dentro | içinde | zarf | | Cosa c'è dentro la scatola? | Kutunun içinde ne var?
+fuori | dışarıda | zarf | | Mangiamo fuori stasera. | Bu akşam dışarıda yiyelim.
+accanto | yanında | zarf | | La farmacia è accanto alla banca. | Eczane bankanın yanında.
+di fronte | karşısında | zarf | | Abito di fronte al parco. | Parkın karşısında oturuyorum.
+verso | -e doğru | edat | | Arrivo verso le otto. | Sekize doğru gelirim.
+durante | sırasında | edat | | Durante il viaggio ho letto molto. | Yolculuk sırasında çok okudum.
+contro | -e karşı | edat | | Sono contro questa idea. | Bu fikre karşıyım.
+oltre | ötesinde; -den başka | edat | | Oltre all'inglese parlo il russo. | İngilizcenin yanında Rusça da konuşuyorum.

@@ -1,0 +1,47 @@
+# Yiyecek ve içecek
+antipasto | meze, başlangıç | isim | e | Per antipasto, bruschetta. | Başlangıç olarak bruschetta.
+primo piatto | ilk yemek (makarna, çorba) | isim | e | Come primo piatto prendo la pasta. | İlk yemek olarak makarna alıyorum.
+secondo piatto | ana yemek | isim | e | Come secondo piatto, pesce. | Ana yemek olarak balık.
+contorno | garnitür | isim | e | Un contorno di verdure. | Sebze garnitürü.
+spuntino | ara öğün | isim | e | Faccio uno spuntino alle cinque. | Beşte ara öğün yaparım.
+merenda | ikindi kahvaltısı | isim | d | La merenda dei bambini. | Çocukların ikindi atıştırması.
+prosciutto | jambon | isim | e | Prosciutto e melone. | Jambon ve kavun.
+salsiccia | sucuk, sosis | isim | d | Pasta con salsiccia. | Sosisli makarna.
+manzo | sığır eti | isim | e | Una bistecca di manzo. | Bir sığır bifteği.
+maiale | domuz | isim | e | Non mangio maiale. | Domuz eti yemem.
+agnello | kuzu | isim | e | Agnello al forno. | Fırında kuzu.
+gamberi | karides | isim | e | Spaghetti ai gamberi. | Karidesli spagetti. | çoğul
+tonno | ton balığı | isim | e | Insalata con tonno. | Ton balıklı salata.
+legumi | baklagiller | isim | e | I legumi fanno bene. | Baklagiller sağlıklıdır. | çoğul
+fagioli | fasulye | isim | e | Pasta e fagioli. | Fasulyeli makarna. | çoğul
+lenticchie | mercimek | isim | d | Zuppa di lenticchie. | Mercimek çorbası. | çoğul
+cipolla | soğan | isim | d | Taglio la cipolla. | Soğanı doğruyorum.
+aglio | sarımsak | isim | e | Uno spicchio d'aglio. | Bir diş sarımsak.
+peperone | biber | isim | e | Peperoni rossi. | Kırmızı biberler.
+melanzana | patlıcan | isim | d | Melanzane alla parmigiana. | Parmesanlı patlıcan.
+zucchina | kabak | isim | d | Zucchine grigliate. | Izgara kabak.
+carota | havuç | isim | d | Una carota cruda. | Çiğ bir havuç.
+fungo | mantar | isim | e | Risotto ai funghi. | Mantarlı risotto. | çoğul: funghi
+limone | limon | isim | e | Tè al limone. | Limonlu çay.
+fragola | çilek | isim | d | Gelato alla fragola. | Çilekli dondurma.
+uva | üzüm | isim | d | Un grappolo d'uva. | Bir salkım üzüm.
+pesca | şeftali | isim | d | Pesche mature. | Olgun şeftaliler.
+noce | ceviz | isim | d | Biscotti alle noci. | Cevizli bisküvi.
+miele | bal | isim | e | Pane e miele. | Ekmek ve bal.
+marmellata | reçel | isim | d | Marmellata di albicocche. | Kayısı reçeli.
+farina | un | isim | d | Un chilo di farina. | Bir kilo un.
+pepe | karabiber | isim | e | Sale e pepe. | Tuz ve karabiber.
+aceto | sirke | isim | e | Olio e aceto. | Yağ ve sirke.
+torta | pasta, kek | isim | d | Una torta di compleanno. | Doğum günü pastası.
+biscotto | bisküvi | isim | e | Un biscotto con il caffè. | Kahveyle bir bisküvi.
+cornetto | kruvasan | isim | e | Cappuccino e cornetto. | Kapuçino ve kruvasan.
+cucchiaino | çay kaşığı | isim | e | Un cucchiaino di zucchero. | Bir çay kaşığı şeker.
+bollire | kaynamak | fiil | | L'acqua bolle. | Su kaynıyor.
+friggere | kızartmak | fiil | | Friggo le patate. | Patatesleri kızartıyorum.
+assaggiare | tadına bakmak | fiil | | Assaggia questo formaggio! | Bu peynirin tadına bak!
+ordinare | sipariş vermek | fiil | | Avete già ordinato? | Sipariş verdiniz mi?
+crudo | çiğ | sıfat | | Pesce crudo. | Çiğ balık.
+cotto | pişmiş | sıfat | | La pasta è cotta. | Makarna pişti.
+piccante | acı (baharatlı) | sıfat | | Mi piace il cibo piccante. | Acı yemeği severim.
+salato | tuzlu | sıfat | | La zuppa è salata. | Çorba tuzlu.
+amaro | acı (tat) | sıfat | | Il caffè amaro. | Şekersiz (acı) kahve.

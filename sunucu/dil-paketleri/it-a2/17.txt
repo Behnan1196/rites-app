@@ -1,0 +1,32 @@
+# Temel fiiller
+decidere | karar vermek | fiil | | Hai deciso? | Karar verdin mi? | passato: deciso
+scegliere | seçmek | fiil | | Scegli tu il ristorante. | Lokantayı sen seç. | scelgo, scegli…; passato: scelto
+succedere | olmak, meydana gelmek | fiil | | Cosa è successo? | Ne oldu? | passato: è successo
+sembrare | görünmek | fiil | | Sembra facile. | Kolay görünüyor.
+diventare | olmak (dönüşmek) | fiil | | È diventato nonno. | Dede oldu.
+lasciare | bırakmak | fiil | | Lascia la borsa qui. | Çantayı burada bırak.
+tenere | tutmak | fiil | | Tieni la mano. | Elini tut. | tengo, tieni, tiene…
+ricevere | almak (gelen) | fiil | | Ho ricevuto la tua lettera. | Mektubunu aldım.
+mandare | göndermek | fiil | | Ti mando un messaggio. | Sana bir mesaj gönderiyorum.
+spedire | postalamak | fiil | | Spedisco un pacco. | Bir paket gönderiyorum. | -isc-
+servire | yaramak; servis etmek | fiil | | A cosa serve? | Ne işe yarar?
+bastare | yetmek | fiil | | Basta un'ora. | Bir saat yeter.
+mancare | eksik olmak; özlenmek | fiil | | Mi manchi. | Seni özlüyorum.
+riuscire | başarmak | fiil | | Non riesco ad aprire la porta. | Kapıyı açamıyorum. | riesco, riesci…
+continuare | devam etmek | fiil | | Continua a studiare! | Çalışmaya devam et!
+smettere | bırakmak (alışkanlık) | fiil | | Ho smesso di fumare. | Sigarayı bıraktım. | passato: smesso
+fermarsi | durmak | fiil | | Il treno si ferma a Bologna. | Tren Bologna'da duruyor.
+muoversi | hareket etmek | fiil | | Non muoverti! | Kımıldama!
+alzare | kaldırmak | fiil | | Alza la mano. | Elini kaldır.
+tirare | çekmek | fiil | | Tira la porta. | Kapıyı çek.
+spingere | itmek | fiil | | Spingi forte! | Sertçe it!
+toccare | dokunmak | fiil | | Non toccare! | Dokunma!
+rompere | kırmak | fiil | | Ho rotto un bicchiere. | Bir bardak kırdım. | passato: rotto
+nascondere | saklamak | fiil | | Dove hai nascosto le chiavi? | Anahtarları nereye sakladın? | passato: nascosto
+mostrare | göstermek | fiil | | Ti mostro la casa. | Sana evi göstereyim.
+offrire | ikram etmek; sunmak | fiil | | Ti offro un caffè. | Sana bir kahve ısmarlıyorum. | passato: offerto
+permettere | izin vermek | fiil | | Permette? | İzin verir misiniz? | passato: permesso
+promettere | söz vermek | fiil | | Te lo prometto. | Sana söz veriyorum. | passato: promesso
+seguire | takip etmek | fiil | | Seguimi! | Beni takip et!
+salutare | selamlamak | fiil | | Saluta tutti da parte mia. | Herkese benden selam söyle.
+incontrare | karşılaşmak, buluşmak | fiil | | Ho incontrato Marco al bar. | Barda Marco'ya rastladım.

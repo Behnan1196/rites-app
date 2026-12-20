@@ -1,0 +1,39 @@
+# İletişim ve teknoloji
+cellulare | cep telefonu | isim | e | Ho dimenticato il cellulare. | Cep telefonumu unuttum.
+messaggio | mesaj | isim | e | Ti ho mandato un messaggio. | Sana mesaj gönderdim.
+chiamata | arama, çağrı | isim | d | Una chiamata persa. | Cevapsız arama.
+squillare | çalmak (telefon) | fiil | | Il telefono squilla. | Telefon çalıyor.
+richiamare | geri aramak | fiil | | Ti richiamo tra un'ora. | Bir saat sonra seni geri ararım.
+numero di telefono | telefon numarası | isim | e | Mi dai il tuo numero di telefono? | Telefon numaranı verir misin?
+posta elettronica | e-posta | isim | d | Ti scrivo per posta elettronica. | Sana e-postayla yazarım. | eşi: email
+indirizzo email | e-posta adresi | isim | e | Qual è il tuo indirizzo email? | E-posta adresin ne?
+allegato | ek (dosya) | isim | e | Trovi il file in allegato. | Dosyayı ekte bulabilirsin.
+lettera | mektup; harf | isim | d | Ho ricevuto una lettera. | Bir mektup aldım.
+francobollo | pul | isim | e | Un francobollo per la Turchia. | Türkiye için bir pul.
+busta | zarf; poşet | isim | d | Metti la lettera nella busta. | Mektubu zarfa koy.
+pacco | paket, koli | isim | e | È arrivato un pacco. | Bir paket geldi.
+ufficio postale | postane | isim | e | Vado all'ufficio postale. | Postaneye gidiyorum.
+internet | internet | isim | e | Non c'è internet. | İnternet yok. | değişmez
+sito | site | isim | e | Il sito del museo. | Müzenin sitesi.
+schermo | ekran | isim | e | Lo schermo è rotto. | Ekran kırık.
+tastiera | klavye | isim | d | La tastiera italiana. | İtalyanca klavye.
+password | parola, şifre | isim | d | Ho dimenticato la password. | Şifremi unuttum. | değişmez
+applicazione | uygulama | isim | d | Un'applicazione per imparare le lingue. | Dil öğrenme uygulaması. | kısaca: app
+scaricare | indirmek | fiil | | Scarico l'applicazione. | Uygulamayı indiriyorum.
+caricare | yüklemek; şarj etmek | fiil | | Devo caricare il telefono. | Telefonu şarj etmem lazım.
+batteria | pil, batarya | isim | d | La batteria è scarica. | Şarj bitti.
+cercare su internet | internette aramak | ifade | | Lo cerco su internet. | İnternette arıyorum.
+collegarsi | bağlanmak | fiil | | Non riesco a collegarmi. | Bağlanamıyorum.
+videochiamata | görüntülü arama | isim | d | Facciamo una videochiamata. | Görüntülü konuşalım.
+foto digitale | dijital fotoğraf | isim | d | Stampo le foto digitali. | Dijital fotoğrafları basıyorum.
+stampante | yazıcı | isim | d | La stampante non funziona. | Yazıcı çalışmıyor.
+stampare | yazdırmak | fiil | | Stampo il biglietto. | Bileti yazdırıyorum.
+funzionare | çalışmak (cihaz) | fiil | | Il wi-fi non funziona. | Wi-fi çalışmıyor.
+spegnersi | kapanmak | fiil | | Il computer si è spento. | Bilgisayar kapandı.
+aggiornare | güncellemek | fiil | | Aggiorno l'applicazione. | Uygulamayı güncelliyorum.
+salvare | kaydetmek | fiil | | Salva il documento! | Belgeyi kaydet!
+documento | belge | isim | e | Un documento importante. | Önemli bir belge.
+notizia | haber | isim | d | Ho una bella notizia. | Güzel bir haberim var.
+rete sociale | sosyal ağ | isim | d | Non uso le reti sociali. | Sosyal ağları kullanmıyorum. | eşi: social
+modulo | form | isim | e | Compili questo modulo. | Bu formu doldurun.
+compilare | doldurmak (form) | fiil | | Compilo il modulo online. | Formu çevrimiçi dolduruyorum.

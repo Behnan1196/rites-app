@@ -266,7 +266,26 @@ export const KONU_SIRASI = [
   'Günlük işler',
   'Hareket fiilleri',
   'Konuşma, düşünce, duygu',
+  // P-152: A2'de eklenen konular.
+  'Duygular ve kişilik',
+  'İletişim ve teknoloji',
+  'Toplum ve gündem',
 ];
+
+/**
+ * P-152: seviye sunucu paketinin kimliğinden okunur (`it-a2-05` → 'A2'); telefondaki kelimede
+ * `seviye` alanı (kendi eklenenlerde '').
+ */
+export function kelimeSeviyesi(k: { paket: string; seviye?: string }): string {
+  if (k.seviye !== undefined) return k.seviye;
+  const m = /-(a\d|b\d)-/i.exec(k.paket);
+  return m?.[1] ? m[1].toUpperCase() : '';
+}
+
+/** Sözlükteki seviyeler (A1, A2…), sıralı; tek seviye varsa süzgeç gösterilmez. */
+export function sozlukSeviyeleri(kelimeler: readonly { paket: string; seviye?: string }[]): string[] {
+  return [...new Set(kelimeler.map(kelimeSeviyesi).filter(Boolean))].sort();
+}
 
 /** Dizilmiş bölümler: harfte tek bölüm; türde ve konuda gruplar, içleri А–Я. */
 export function sozlukBolumleri(kelimeler: readonly Kelime[], sira: SozlukSirasi): SozlukBolumu[] {

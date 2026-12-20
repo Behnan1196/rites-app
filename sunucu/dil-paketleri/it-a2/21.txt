@@ -1,0 +1,39 @@
+# Duygular ve kişilik
+carattere | karakter | isim | e | Ha un buon carattere. | İyi bir karakteri var.
+personalità | kişilik | isim | d | Una personalità forte. | Güçlü bir kişilik. | değişmez
+allegro | neşeli | sıfat | | È sempre allegro. | Hep neşeli.
+serio | ciddi | sıfat | | Parlo sul serio. | Ciddi konuşuyorum.
+timido | utangaç | sıfat | | Da bambino ero timido. | Çocukken utangaçtım.
+socievole | sosyal, girişken | sıfat | | Anna è molto socievole. | Anna çok girişken.
+impaziente | sabırsız | sıfat | | Sono impaziente di partire. | Gitmek için sabırsızlanıyorum.
+generoso | cömert | sıfat | | Un uomo generoso. | Cömert bir adam.
+egoista | bencil | sıfat | | Non essere egoista. | Bencil olma. | değişmez cins
+pigro | tembel | sıfat | | Oggi sono pigro. | Bugün tembelim.
+curioso | meraklı | sıfat | | I gatti sono curiosi. | Kediler meraklıdır.
+onesto | dürüst | sıfat | | È una persona onesta. | Dürüst biri.
+sincero | samimi, içten | sıfat | | Sii sincero. | Dürüst ol.
+nervoso | gergin, sinirli | sıfat | | Prima dell'esame sono nervoso. | Sınavdan önce gerginim.
+calmo | sakin | sıfat | | Resta calmo. | Sakin kal.
+preoccupato | endişeli | sıfat | | Sei preoccupato? | Endişeli misin?
+arrabbiato | kızgın | sıfat | | Perché sei arrabbiato? | Neden kızgınsın?
+deluso | hayal kırıklığına uğramış | sıfat | | Sono deluso dal film. | Filmden hayal kırıklığına uğradım.
+sorpreso | şaşırmış | sıfat | | Sono sorpreso di vederti. | Seni gördüğüme şaşırdım.
+stufo | bıkmış | sıfat | | Sono stufo della pioggia. | Yağmurdan bıktım.
+emozionato | heyecanlı | sıfat | | Sono emozionato per il viaggio. | Yolculuk için heyecanlıyım.
+orgoglioso | gururlu | sıfat | | Sono orgoglioso di mio figlio. | Oğlumla gurur duyuyorum.
+geloso | kıskanç | sıfat | | Non essere geloso. | Kıskanç olma.
+felicità | mutluluk | isim | d | La felicità è semplice. | Mutluluk basittir. | değişmez
+tristezza | hüzün | isim | d | Una grande tristezza. | Büyük bir hüzün.
+rabbia | öfke | isim | d | Piangere di rabbia. | Öfkeden ağlamak.
+gioia | sevinç | isim | d | Che gioia vederti! | Seni görmek ne sevinç!
+nostalgia | özlem | isim | d | Ho nostalgia di casa. | Evimi özlüyorum.
+vergogna | utanç | isim | d | Che vergogna! | Ne ayıp!
+fiducia | güven | isim | d | Ho fiducia in te. | Sana güveniyorum.
+rispetto | saygı | isim | e | Con rispetto. | Saygıyla.
+coraggio | cesaret | isim | e | Coraggio, ce la fai! | Cesaret, başarırsın!
+pazienza | sabır | isim | d | Ci vuole pazienza. | Sabır gerekir.
+odiare | nefret etmek | fiil | | Odio aspettare. | Beklemekten nefret ederim.
+fidarsi | güvenmek | fiil | | Mi fido di te. | Sana güveniyorum.
+vergognarsi | utanmak | fiil | | Non vergognarti! | Utanma!
+innamorarsi | âşık olmak | fiil | | Si sono innamorati a Venezia. | Venedik'te âşık oldular.
+mancare a | özlenmek (birine) | ifade | | Mi manca mia madre. | Annemi özlüyorum.

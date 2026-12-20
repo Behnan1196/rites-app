@@ -1,0 +1,34 @@
+# Ev ve eşyalar
+affitto | kira | isim | e | L'affitto è alto. | Kira yüksek.
+affittare | kiralamak | fiil | | Affittiamo una casa al mare. | Deniz kenarında bir ev kiralıyoruz.
+proprietario | ev sahibi | isim | e | Il proprietario abita al piano di sotto. | Ev sahibi alt katta oturuyor.
+trasloco | taşınma | isim | e | Il trasloco è sabato. | Taşınma cumartesi.
+traslocare | taşınmak | fiil | | Traslochiamo in centro. | Merkeze taşınıyoruz.
+mobili | mobilya | isim | e | Mobili nuovi. | Yeni mobilyalar. | çoğul
+scaffale | raf | isim | e | I libri sono sullo scaffale. | Kitaplar rafta.
+cassetto | çekmece | isim | e | Le forbici sono nel cassetto. | Makas çekmecede.
+specchio | ayna | isim | e | Mi guardo allo specchio. | Aynada kendime bakıyorum.
+tappeto | halı | isim | e | Un tappeto turco. | Bir Türk halısı.
+tenda | perde; çadır | isim | d | Chiudi le tende. | Perdeleri kapat.
+cuscino | yastık | isim | e | Un cuscino morbido. | Yumuşak bir yastık.
+coperta | battaniye | isim | d | Fa freddo, prendi una coperta. | Hava soğuk, bir battaniye al.
+lenzuolo | çarşaf | isim | e | Cambio le lenzuola. | Çarşafları değiştiriyorum. | çoğul: le lenzuola
+asciugamano | havlu | isim | e | Un asciugamano pulito. | Temiz bir havlu.
+doccia | duş | isim | d | La doccia è rotta. | Duş bozuk.
+vasca | küvet | isim | d | Faccio il bagno nella vasca. | Küvette banyo yapıyorum.
+lavandino | lavabo | isim | e | Il lavandino perde acqua. | Lavabo su kaçırıyor.
+forno | fırın | isim | e | La torta è nel forno. | Pasta fırında.
+lavatrice | çamaşır makinesi | isim | d | Metto i vestiti in lavatrice. | Giysileri çamaşır makinesine koyuyorum.
+lavastoviglie | bulaşık makinesi | isim | d | La lavastoviglie è piena. | Bulaşık makinesi dolu. | değişmez
+pentola | tencere | isim | d | Una pentola d'acqua. | Bir tencere su.
+padella | tava | isim | d | Friggo le uova in padella. | Yumurtaları tavada kızartıyorum.
+riscaldamento | ısıtma, kalorifer | isim | e | Accendi il riscaldamento. | Kaloriferi aç.
+luce | ışık | isim | d | Spegni la luce. | Işığı kapat.
+cantina | kiler, bodrum | isim | d | Il vino è in cantina. | Şarap kilerde.
+garage | garaj | isim | e | La macchina è in garage. | Araba garajda. | değişmez
+tetto | çatı | isim | e | Il gatto è sul tetto. | Kedi çatıda.
+pavimento | zemin, döşeme | isim | e | Il pavimento è di legno. | Zemin ahşap.
+rotto | bozuk, kırık | sıfat | | Il frigorifero è rotto. | Buzdolabı bozuk.
+comodo | rahat | sıfat | | Un divano comodo. | Rahat bir kanepe.
+riparare | tamir etmek | fiil | | Devo riparare la porta. | Kapıyı tamir etmem lazım.
+sistemare | düzenlemek, yerleştirmek | fiil | | Sistemo i libri. | Kitapları düzenliyorum.

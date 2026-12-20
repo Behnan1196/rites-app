@@ -1,0 +1,36 @@
+# Nitelikler ve renkler
+largo | geniş; bol | sıfat | | Una strada larga. | Geniş bir yol.
+stretto | dar | sıfat | | I pantaloni sono stretti. | Pantolon dar.
+pesante | ağır | sıfat | | Una valigia pesante. | Ağır bir valiz.
+leggero | hafif | sıfat | | Un pranzo leggero. | Hafif bir öğle yemeği.
+morbido | yumuşak | sıfat | | Un letto morbido. | Yumuşak bir yatak.
+duro | sert | sıfat | | Il pane è duro. | Ekmek sert.
+forte | güçlü; sert | sıfat | | Un caffè forte. | Sert bir kahve.
+debole | zayıf | sıfat | | Mi sento debole. | Kendimi zayıf hissediyorum.
+ricco | zengin | sıfat | | Un uomo ricco. | Zengin bir adam.
+povero | fakir; zavallı | sıfat | | Povero gatto! | Zavallı kedi!
+antico | eski, antik | sıfat | | Una città antica. | Antik bir şehir.
+moderno | modern | sıfat | | Un palazzo moderno. | Modern bir bina.
+tranquillo | sakin | sıfat | | Un posto tranquillo. | Sakin bir yer.
+rumoroso | gürültülü | sıfat | | La strada è rumorosa. | Sokak gürültülü.
+pericoloso | tehlikeli | sıfat | | È pericoloso attraversare qui. | Burada karşıya geçmek tehlikeli.
+sicuro | güvenli; emin | sıfat | | Sei sicuro? | Emin misin?
+possibile | mümkün | sıfat | | È possibile prenotare? | Rezervasyon yapmak mümkün mü?
+impossibile | imkânsız | sıfat | | È impossibile! | İmkânsız!
+necessario | gerekli | sıfat | | Non è necessario. | Gerekli değil.
+libero | serbest, boş | sıfat | | Sei libero stasera? | Bu akşam boş musun?
+occupato | meşgul; dolu | sıfat | | Il bagno è occupato. | Tuvalet dolu.
+diverso | farklı | sıfat | | Siamo molto diversi. | Çok farklıyız.
+uguale | aynı, eşit | sıfat | | Per me è uguale. | Benim için fark etmez.
+vero | doğru, gerçek | sıfat | | È vero. | Doğru.
+falso | yanlış, sahte | sıfat | | Una notizia falsa. | Sahte bir haber.
+perfetto | mükemmel | sıfat | | Perfetto, grazie! | Mükemmel, teşekkürler!
+ottimo | çok iyi | sıfat | | Un'ottima idea. | Çok iyi bir fikir.
+pessimo | çok kötü | sıfat | | Un pessimo servizio. | Çok kötü bir hizmet.
+migliore | daha iyi; en iyi | sıfat | | Il migliore ristorante. | En iyi lokanta.
+peggiore | daha kötü | sıfat | | La situazione è peggiore. | Durum daha kötü.
+scuro | koyu | sıfat | | Verde scuro. | Koyu yeşil.
+viola | mor | sıfat | | Un fiore viola. | Mor bir çiçek. | değişmez
+d'oro | altından | ifade | | Un anello d'oro. | Altın bir yüzük.
+rotondo | yuvarlak | sıfat | | Un tavolo rotondo. | Yuvarlak bir masa.
+quadrato | kare | sıfat | | Una piazza quadrata. | Kare bir meydan.
